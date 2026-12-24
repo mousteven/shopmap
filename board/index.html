@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>提案看板｜店家地圖 SHOP MAP</title>
+<style>
+:root{--navy:#142B4A;--blue:#356AE6;--ink:#151A23;--mute:#697386;--bg:#EEF2F8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif}
+html{scroll-behavior:smooth}.wrap{max-width:760px;margin:0 auto;padding:22px 18px 60px}
+header h1{font-size:28px;line-height:1.25;margin:0 0 4px;font-weight:900;color:var(--navy)}
+header p{margin:0;color:var(--mute);font-size:14px}
+.tally{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:16px 0 0}
+.tally li{display:flex;align-items:center;gap:6px;background:#fff;border-radius:999px;padding:5px 12px 5px 6px;font-size:14px;color:var(--mute)}
+.tally b{background:var(--c);color:#fff;min-width:24px;height:24px;border-radius:999px;display:grid;place-items:center;font-size:14px}
+.map{background:var(--navy);border-radius:22px;margin:18px 0 26px;padding:6px;overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.land{fill:#2B4C7A;stroke:#5C80B4;stroke-width:.8}.ring{fill:none;stroke:#fff;stroke-width:1.2}
+.lead{stroke:#9FB6D9;stroke-width:1;stroke-dasharray:3 3}.lens{fill:#1C3A63;stroke:#9FB6D9;stroke-width:1.2}
+.grid{fill:none;stroke:#2E5285;stroke-width:.8}.lt{fill:#C9D7EC;font-size:11px;text-anchor:middle;font-weight:700}
+.dist{fill:#5F82B6;font-size:9px;text-anchor:middle}
+.pn{fill:#fff;font-size:10px;font-weight:900;text-anchor:middle}.pl{fill:#fff;font-size:10px;font-weight:700}
+.map a:focus-visible path{stroke:#FFD34D;stroke-width:3}
+.cards{display:grid;gap:14px}
+.card{display:grid;grid-template-columns:112px 1fr;background:#fff;border-radius:18px;overflow:hidden;scroll-margin-top:16px;border-left:6px solid var(--c)}
+.card:target{outline:3px solid var(--c);outline-offset:2px}
+.card img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.cb{padding:12px 14px 14px}.top{display:flex;align-items:center;gap:8px}
+.no{width:24px;height:24px;border-radius:999px;background:var(--c);color:#fff;display:grid;place-items:center;font-size:13px}
+.st{color:var(--c);font-weight:700;font-size:14px}
+h3{margin:6px 0 0;font-size:19px;line-height:1.3}.area{margin:0;color:var(--mute);font-size:13px}
+dl{margin:8px 0 10px;font-size:14px}dl div{display:flex;gap:8px}dt{color:var(--mute);flex:none;width:3.2em}dd{margin:0}
+.open{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;border-radius:999px;padding:7px 16px;font-size:14px;font-weight:700}
+.open:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+footer{color:var(--mute);font-size:12px;margin-top:22px}
+@media (min-width:700px){.card{grid-template-columns:180px 1fr}}
+</style></head><body><div class="wrap">
+<header><h1>提案看板</h1><p>共 8 家 demo。點地圖上的圖釘跳到那一家。</p>
+<ul class="tally"><li style="--c:#8E98A8"><b>7</b>做好還沒傳</li><li style="--c:#356AE6"><b>1</b>已傳給店家</li><li style="--c:#E8831C"><b>0</b>店家要修改</li><li style="--c:#16A05D"><b>0</b>已簽約</li><li style="--c:#D3423A"><b>0</b>婉拒</li></ul></header>
+<div class="map"><svg viewBox="0 0 372 372" role="img" aria-label="台灣地圖與各店位置"><path d="M109.0,281.0 L103.3,292.7 L98.7,305.1 L96.9,316.8 L97.0,328.8 L95.7,339.7 L93.5,350.5 L84.6,347.4 L79.8,339.7 L78.7,327.0 L72.3,311.7 L69.8,307.4 L60.5,298.8 L52.1,294.5 L45.5,288.2 L46.4,288.8 L41.6,280.3 L37.9,271.2 L30.3,245.5 L27.8,239.3 L24.2,233.6 L23.2,228.0 L24.5,221.8 L27.7,212.5 L29.7,203.1 L28.0,190.3 L28.7,177.7 L31.1,172.1 L74.3,95.1 L85.9,78.8 L93.2,70.7 L99.2,61.7 L104.9,50.2 L111.9,39.7 L116.9,36.5 L141.6,27.1 L149.4,18.1 L155.5,15.3 L162.6,15.5 L167.1,19.8 L171.1,24.8 L175.3,27.6 L186.3,32.6 L191.1,37.4 L193.3,45.6 L186.6,53.5 L183.3,60.5 L182.7,68.4 L183.8,78.9 L184.0,89.6 L175.7,114.5 L166.7,130.0 L164.3,137.7 L161.6,156.9 L156.4,176.2 L151.9,200.6 L144.5,225.7 L140.4,236.3 L135.3,246.3 L122.9,265.4 L109.0,281.0Z" class="land"/><circle cx="78.0" cy="127.7" r="5" class="ring"/><line x1="83.0" y1="127.7" x2="156" y2="236" class="lead"/><circle cx="262" cy="236" r="106" class="lens"/><circle cx="262" cy="236" r="70" class="grid"/><circle cx="262" cy="236" r="35" class="grid"/><text x="262" y="124" class="lt">台中市區放大</text><text x="307.0" y="185.0" class="dist">北屯</text><text x="210.8" y="203.7" class="dist">西屯</text><text x="280.6" y="227.5" class="dist">北區</text><text x="237.2" y="258.1" class="dist">西區</text><text x="319.4" y="288.7" class="dist">太平</text><text x="257.3" y="278.5" class="dist">南區</text><a href="#s-bandeng" aria-label="1"><path d="M151.4,40.9 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#356AE6" stroke="#fff" stroke-width="1.6"/><text x="151.4" y="27.4" class="pn">1</text><text x="162.4" y="30.9" class="pl">板凳麵</text></a><a href="#s-gongwan" aria-label="2"><path d="M255.6,196.0 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#8E98A8" stroke="#fff" stroke-width="1.6"/><text x="255.6" y="182.5" class="pn">2</text></a><a href="#s-yijing" aria-label="3"><path d="M279.4,207.1 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#8E98A8" stroke="#fff" stroke-width="1.6"/><text x="279.4" y="193.6" class="pn">3</text></a><a href="#s-shinybeauty" aria-label="4"><path d="M314.0,219.0 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#8E98A8" stroke="#fff" stroke-width="1.6"/><text x="314.0" y="205.5" class="pn">4</text></a><a href="#s-jingchu" aria-label="5"><path d="M189.5,241.9 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#8E98A8" stroke="#fff" stroke-width="1.6"/><text x="189.5" y="228.4" class="pn">5</text></a><a href="#s-bashu" aria-label="6"><path d="M243.4,245.9 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#8E98A8" stroke="#fff" stroke-width="1.6"/><text x="243.4" y="232.4" class="pn">6</text></a><a href="#s-yufeng" aria-label="8"><path d="M334.9,278.5 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#8E98A8" stroke="#fff" stroke-width="1.6"/><text x="334.9" y="265.0" class="pn">8</text></a><a href="#s-heshe" aria-label="7"><path d="M49.3,280.3 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#8E98A8" stroke="#fff" stroke-width="1.6"/><text x="49.3" y="266.8" class="pn">7</text><text x="60.3" y="270.3" class="pl">He&She 百元美容</text></a></svg></div>
+<section class="cards"><article class="card" id="s-bandeng" style="--c:#356AE6">
+  <img src="../bandeng/img/hero.jpg" alt="" loading="lazy">
+  <div class="cb"><div class="top"><b class="no">1</b><span class="st">已傳給店家</span></div>
+  <h3>板凳麵</h3><p class="area">新北 板橋</p>
+  <dl><div><dt>傳出</dt><dd>—</dd></div><div><dt>下一步</dt><dd>等店家回覆要修改或簽約</dd></div></dl>
+  <a class="open" href="https://shopmap.tw/bandeng/">打開 demo</a></div></article><article class="card" id="s-gongwan" style="--c:#8E98A8">
+  <img src="../gongwan/img/stall.jpg" alt="" loading="lazy">
+  <div class="cb"><div class="top"><b class="no">2</b><span class="st">做好還沒傳</span></div>
+  <h3>手工噴水貢丸赤肉羹</h3><p class="area">台中 水湳市場</p>
+  <dl><div><dt>傳出</dt><dd>—</dd></div><div><dt>下一步</dt><dd>問價格、肉羹和赤肉羹是不是同一種</dd></div></dl>
+  <a class="open" href="https://shopmap.tw/gongwan/">打開 demo</a></div></article><article class="card" id="s-yijing" style="--c:#8E98A8">
+  <img src="../yijing/img/hero4.jpg" alt="" loading="lazy">
+  <div class="cb"><div class="top"><b class="no">3</b><span class="st">做好還沒傳</span></div>
+  <h3>宜靜精品童裝店</h3><p class="area">台中 中清路</p>
+  <dl><div><dt>傳出</dt><dd>—</dd></div><div><dt>下一步</dt><dd>確認哪個地址才對；孫女照片要同意</dd></div></dl>
+  <a class="open" href="https://shopmap.tw/yijing/">打開 demo</a></div></article><article class="card" id="s-shinybeauty" style="--c:#8E98A8">
+  <img src="../shinybeauty/img/store2.jpg" alt="" loading="lazy">
+  <div class="cb"><div class="top"><b class="no">4</b><span class="st">做好還沒傳</span></div>
+  <h3>光之遇見·美</h3><p class="area">台中 北區</p>
+  <dl><div><dt>傳出</dt><dd>—</dd></div><div><dt>下一步</dt><dd>他們已有網站，要講清楚我們多了什麼</dd></div></dl>
+  <a class="open" href="https://shopmap.tw/shinybeauty/">打開 demo</a></div></article><article class="card" id="s-jingchu" style="--c:#8E98A8">
+  <img src="../jingchu/img/hero_front.jpg" alt="" loading="lazy">
+  <div class="cb"><div class="top"><b class="no">5</b><span class="st">做好還沒傳</span></div>
+  <h3>丼閦居酒屋</h3><p class="area">台中 西區</p>
+  <dl><div><dt>傳出</dt><dd>—</dd></div><div><dt>下一步</dt><dd>營業時間兩種說法，要問</dd></div></dl>
+  <a class="open" href="https://shopmap.tw/jingchu/">打開 demo</a></div></article><article class="card" id="s-bashu" style="--c:#8E98A8">
+  <img src="../bashu/img/sanbao.jpg" alt="" loading="lazy">
+  <div class="cb"><div class="top"><b class="no">6</b><span class="st">做好還沒傳</span></div>
+  <h3>巴蜀牛滷</h3><p class="area">台中 向上市場</p>
+  <dl><div><dt>傳出</dt><dd>—</dd></div><div><dt>下一步</dt><dd>LINE 是群組不是官方帳號，要問</dd></div></dl>
+  <a class="open" href="https://shopmap.tw/bashu/">打開 demo</a></div></article><article class="card" id="s-heshe" style="--c:#8E98A8">
+  <img src="../heshe/img/hero1.jpg" alt="" loading="lazy">
+  <div class="cb"><div class="top"><b class="no">7</b><span class="st">做好還沒傳</span></div>
+  <h3>He&She 百元美容</h3><p class="area">高雄 鳳山（7 間）</p>
+  <dl><div><dt>傳出</dt><dd>—</dd></div><div><dt>下一步</dt><dd>6 間門市同一支電話；南華店時間要問</dd></div></dl>
+  <a class="open" href="https://shopmap.tw/heshe/">打開 demo</a></div></article><article class="card" id="s-yufeng" style="--c:#8E98A8">
+  <img src="../yufeng/img/night.jpg" alt="" loading="lazy">
+  <div class="cb"><div class="top"><b class="no">8</b><span class="st">做好還沒傳</span></div>
+  <h3>宇豐逍遙遊</h3><p class="area">台中 太平</p>
+  <dl><div><dt>傳出</dt><dd>—</dd></div><div><dt>下一步</dt><dd>價目表和線上預約價格對不上</dd></div></dl>
+  <a class="open" href="https://shopmap.tw/yufeng/">打開 demo</a></div></article></section>
+<footer>這一頁不公開、不被搜尋，只有拿到網址的人看得到。圖釘位置是大約的區域，不是門牌。</footer>
+</div></body></html>
