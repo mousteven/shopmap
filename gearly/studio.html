@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>（工作室名稱）｜企業網站建置服務（提案示範）</title>
+<meta name="description" content="為台灣各行各業規劃與建置專業網站：品牌形象、網站設計、預約與 LINE 導流、上線前品質檢查。三種方案：品牌入門、商業成長、企業旗艦。">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="（工作室名稱）｜企業網站建置服務">
+<meta property="og:description" content="讓客戶更容易認識你、信任你，並採取行動。">
+<meta property="og:image" content="img/scr_desk.jpg">
+<meta name="theme-color" content="#F7F8FA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"（工作室名稱）","description":"企業網站規劃、設計與建置服務","areaServed":"TW"}</script>
+<style>
+:root{
+  --bg:#F7F8FA;--card:#FFFFFF;--ink:#151A23;--ink2:#697386;--navy:#142B4A;--blue:#356AE6;--line:#E7EAF0;
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;--s9:104px;
+  --r1:6px;--r2:12px;
+  --f:"Inter","Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{font-family:var(--f);background:var(--bg);color:var(--ink);font-size:16px;line-height:1.7;letter-spacing:.01em;padding-bottom:84px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:700;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+p{text-wrap:pretty}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.ph{display:inline-block;border:1px dashed #9AA6BA;border-radius:4px;padding:0 .35em;color:var(--ink2);font-weight:500;background:#fff}
+.note{font-size:13px;color:var(--ink2)}
+section{padding-block:var(--s8)}
+.h2{font-size:clamp(26px,6.4vw,40px);font-weight:900}
+.lede{color:var(--ink2);margin-top:var(--s3);max-width:38em}
+.lab{font:600 13px/1 var(--f);color:var(--blue);letter-spacing:.02em;display:block;margin-bottom:var(--s3)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.on{border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:var(--s4)}
+.logo{font-weight:900;font-size:17px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:22px;height:22px;border-radius:6px;background:var(--navy);display:inline-grid;place-items:center}
+.logo i:after{content:"";width:8px;height:8px;border-radius:2px;background:var(--blue)}
+.nav ul{display:none;list-style:none;gap:var(--s5);font-size:14px;color:var(--ink2)}
+.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 22px;border-radius:999px;font:600 15px/1 var(--f);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s var(--ease),background .15s}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:var(--navy);color:#fff}.btn.pri:hover{background:#0d1f38}
+.btn.sec{background:#fff;color:var(--ink);border-color:var(--line)}.btn.sec:hover{border-color:#cfd5df}
+.btn.sm{height:38px;padding:0 16px;font-size:14px}
+
+/* hero */
+.hero{padding-top:var(--s7);padding-bottom:var(--s8);overflow:hidden}
+.hero h1{font-size:clamp(34px,9.6vw,64px);font-weight:900;letter-spacing:-.02em}
+.hero .sub{font-size:17px;color:var(--ink2);margin-top:var(--s4);max-width:30em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s5)}
+.stage{position:relative;margin-top:var(--s7);height:430px}
+.dev{position:absolute;border-radius:28px;background:#0f141c;padding:7px;box-shadow:0 30px 60px -30px rgba(20,43,74,.45),0 0 0 1px rgba(20,43,74,.06)}
+.dev img{border-radius:22px;width:100%;height:100%;object-fit:cover;object-position:left top}
+.dev.p1{width:188px;height:400px;left:50%;transform:translateX(-50%);z-index:3}
+.dev.p2{width:140px;height:300px;left:calc(50% - 158px);top:60px;z-index:2}
+.dev.p3{width:140px;height:300px;left:calc(50% + 18px);top:60px;z-index:2}
+.stage figcaption{position:absolute;bottom:-28px;left:0;right:0;text-align:center}
+@media (prefers-reduced-motion:no-preference){
+  .hero h1,.hero .sub,.hero .cta{animation:up .7s var(--ease) both}
+  .hero .sub{animation-delay:.08s}.hero .cta{animation-delay:.16s}
+  .dev{animation:rise .9s var(--ease) both}.dev.p2{animation-delay:.25s}.dev.p3{animation-delay:.35s}.dev.p1{animation-delay:.15s}
+}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes rise{from{opacity:0;translate:0 40px}}
+
+/* capability strip */
+.caps{padding-block:var(--s6);border-block:1px solid var(--line);background:#fff}
+.caps ul{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s4) var(--s5)}
+.caps li{font-size:14px;display:flex;flex-direction:column}
+.caps b{font:600 14px/1.3 var(--f)}
+.caps span{color:var(--ink2);font-size:13px}
+
+/* industries */
+.ind{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s5)}
+.ind button{font:500 15px/1 var(--f);height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.ind button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.indp{margin-top:var(--s4);background:#fff;border:1px solid var(--line);border-radius:var(--r2);padding:var(--s5)}
+.indp h3{font-size:19px}
+.indp ol{margin:var(--s3) 0 0 1.2em;color:var(--ink);font-size:15px}
+.indp ol li+li{margin-top:4px}
+.indp .tagd{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;margin-top:var(--s4)}
+.tagd.y{background:#E8EFFD;color:var(--blue)}.tagd.n{background:#F0F2F5;color:var(--ink2)}
+
+/* showcase */
+.show{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:var(--s4);overflow-x:auto;scroll-snap-type:x mandatory;margin-top:var(--s5);padding-bottom:var(--s3);scrollbar-width:none}
+.show::-webkit-scrollbar{display:none}
+.case{scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r2);overflow:hidden;display:flex;flex-direction:column}
+.case .shot{aspect-ratio:390/480;overflow:hidden;background:#eef1f5}
+.case .shot img{width:100%;object-fit:cover;object-position:top}
+.case .meta{padding:var(--s4) var(--s4) var(--s5)}
+.case h3{font-size:17px}
+.case dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13px;margin-top:var(--s2)}
+.case dt{color:var(--ink2)}
+.case a{font-size:14px;font-weight:600;color:var(--blue);text-decoration:none;display:inline-block;margin-top:var(--s3)}
+
+/* plans */
+.plans{display:grid;gap:var(--s4);margin-top:var(--s6)}
+.plan{background:#fff;border:1px solid var(--line);border-radius:var(--r2);padding:var(--s5);display:flex;flex-direction:column}
+.plan.rec{border:2px solid var(--navy);position:relative}
+.plan.rec .badge{position:absolute;top:-12px;left:var(--s5);background:var(--navy);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.plan .en{font:600 13px/1 var(--f);color:var(--ink2)}
+.plan h3{font-size:24px;margin-top:6px}
+.plan .val{color:var(--ink2);margin-top:var(--s2);font-size:15px}
+.plan .price{margin-top:var(--s4);font-size:15px;font-weight:600}
+.plan .price small{display:block;font-weight:400;color:var(--ink2);font-size:13px}
+.plan h4{font-size:13px;color:var(--ink2);font-weight:600;margin-top:var(--s5)}
+.plan ul{list-style:none;margin-top:6px;font-size:15px}
+.plan li{padding:5px 0 5px 26px;position:relative;border-bottom:1px dashed var(--line)}
+.plan li:last-child{border-bottom:0}
+.plan li:before{content:"";position:absolute;left:2px;top:12px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.plan .not li:before{border:0;width:12px;height:2px;top:16px;background:#B8C0CC;transform:none}
+.plan .not li{color:var(--ink2)}
+.plan .for{font-size:14px;color:var(--ink)}
+.plan .facts{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;margin-top:var(--s4)}
+.plan .facts dt{color:var(--ink2)}
+.plan .btn{margin-top:var(--s5);width:100%}
+.inc{font-size:14px;color:var(--navy);font-weight:600;margin-top:var(--s4);padding:8px 12px;background:#EEF2F8;border-radius:var(--r1)}
+
+/* compare */
+.seg{display:grid;grid-template-columns:repeat(3,1fr);background:#E9EDF3;border-radius:999px;padding:4px;margin-top:var(--s5);position:sticky;top:68px;z-index:5}
+.seg button{height:40px;border:0;background:transparent;border-radius:999px;font:600 14px/1 var(--f);color:var(--ink2);cursor:pointer}
+.seg button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(20,26,35,.12)}
+.cmp{margin-top:var(--s4);background:#fff;border:1px solid var(--line);border-radius:var(--r2);overflow:hidden}
+.cmp table{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:12px var(--s4);border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.cmp tr.g th{background:#F3F5F8;font-size:13px;color:var(--ink2);font-weight:600;padding-block:9px}
+.cmp tr:last-child td{border-bottom:0}
+.cmp td.v{text-align:right;white-space:nowrap;font-size:14px;width:1%}
+.cmp .col{display:none}
+.st{display:inline-flex;align-items:center;gap:6px;font-weight:600}
+.st.y{color:var(--navy)}.st.o{color:#8A5A00}.st.n{color:#A3ACB9;font-weight:500}
+.st.y:before{content:"";width:10px;height:6px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg) translateY(-2px)}
+.st.o:before{content:"+";font-weight:700}
+.st.n:before{content:"";width:10px;height:2px;background:currentColor}
+.legend{display:flex;gap:var(--s4);flex-wrap:wrap;margin-top:var(--s3);font-size:13px;color:var(--ink2)}
+
+/* process */
+.steps{list-style:none;margin-top:var(--s6);position:relative}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:var(--s3);padding-bottom:var(--s5);position:relative}
+.steps li:not(:last-child):after{content:"";position:absolute;left:21px;top:44px;bottom:4px;width:1px;background:var(--line)}
+.steps .n{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;font:600 14px/1 var(--f);color:var(--navy)}
+.steps h3{font-size:18px;padding-top:9px}
+.steps h3 small{font:500 13px var(--f);color:var(--ink2);margin-left:6px}
+.steps p{color:var(--ink2);font-size:15px;margin-top:2px}
+.steps .out{font-size:13px;color:var(--navy);margin-top:6px}
+.roles{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:var(--s6)}
+.roles div{padding:var(--s4) var(--s2) var(--s4) 0;border-bottom:1px solid var(--line)}
+.roles b{font:600 14px/1.3 var(--f);display:block}
+.roles span{font-size:13px;color:var(--ink2)}
+
+/* QA */
+.dark{background:var(--navy);color:#E9EEF6}
+.dark .lede,.dark .note{color:#A9B6CB}
+.dark .lab{color:#8DB0FF}
+.qa{list-style:none;margin-top:var(--s5);display:grid;gap:1px;background:rgba(255,255,255,.1);border-radius:var(--r2);overflow:hidden}
+.qa li{background:var(--navy);padding:var(--s4);display:grid;grid-template-columns:24px 1fr;gap:var(--s3)}
+.qa li:before{content:"";width:18px;height:18px;border-radius:50%;border:1.5px solid #8DB0FF;margin-top:3px;background:radial-gradient(circle,#8DB0FF 0 4px,transparent 5px)}
+.qa b{display:block;font-weight:600}
+.qa span{font-size:14px;color:#A9B6CB}
+
+/* why */
+.why{margin-top:var(--s5);display:grid;gap:var(--s3)}
+.why div{background:#fff;border:1px solid var(--line);border-radius:var(--r2);padding:var(--s4) var(--s5)}
+.why h3{font-size:17px}
+.why p{font-size:15px;color:var(--ink2);margin-top:4px}
+
+/* case study */
+.study{margin-top:var(--s5);background:#fff;border:1px solid var(--line);border-radius:var(--r2);overflow:hidden}
+.study .top{padding:var(--s5)}
+.study .flag{display:inline-block;font-size:12px;font-weight:600;color:#8A5A00;background:#FFF4DB;border-radius:999px;padding:3px 10px}
+.study h3{font-size:21px;margin-top:var(--s3)}
+.study dl{margin-top:var(--s4)}
+.study dt{font-weight:600;font-size:14px;margin-top:var(--s4)}
+.study dd{color:var(--ink2);font-size:15px}
+.study .imgs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:0 var(--s5) var(--s5)}
+.study .imgs img{border-radius:8px;border:1px solid var(--line);aspect-ratio:390/560;object-fit:cover;object-position:top}
+.study .links{display:flex;gap:var(--s3);flex-wrap:wrap;padding:0 var(--s5) var(--s5)}
+
+/* faq */
+.faq{margin-top:var(--s5);border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;font-weight:600;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";position:absolute;right:6px;top:26px;width:9px;height:9px;border-right:2px solid var(--ink2);border-bottom:2px solid var(--ink2);transform:rotate(45deg);transition:transform .2s var(--ease)}
+.faq details[open] summary:after{transform:rotate(-135deg);top:30px}
+.faq p{padding:0 0 18px;color:var(--ink2);font-size:15px}
+
+/* final */
+.final{text-align:left}
+.final .h2{font-size:clamp(28px,7.4vw,48px)}
+.final .cta{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s5)}
+footer{padding:var(--s6) 0;border-top:1px solid var(--line);font-size:13px;color:var(--ink2)}
+
+/* mobile sticky CTA */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,#fff 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.4fr;gap:10px;transition:transform .25s var(--ease)}
+.dock.hide{transform:translateY(110%)}
+.dock .btn{width:100%}
+
+@media (min-width:768px){
+  .caps ul{grid-template-columns:repeat(4,1fr)}
+  .show{grid-auto-columns:calc((100% - 32px)/3);overflow:visible}
+  .roles{grid-template-columns:repeat(3,1fr)}
+  .qa{grid-template-columns:1fr 1fr}
+  .qa li:last-child{grid-column:1/-1}
+  .why{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .nav ul{display:flex}
+  section{padding-block:var(--s9)}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:var(--s7);align-items:center}
+  .stage{margin-top:0;height:520px}
+  .dev.p1{width:220px;height:470px}
+  .dev.p2,.dev.p3{width:190px;height:400px;top:60px}
+  .dev.p2{left:calc(50% - 230px)}.dev.p3{left:calc(50% + 40px)}
+  .plans{grid-template-columns:repeat(3,1fr);align-items:start}
+  .seg{display:none}
+  .cmp .col{display:table-cell}
+  .cmp td.v{display:none}
+  .cmp td.c,.cmp th.c{text-align:center;width:17%}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s5) var(--s6)}
+  .steps li:after{display:none}
+  .study{display:grid;grid-template-columns:1.1fr 1fr}
+  .study .imgs{padding:var(--s5)}
+  .study .links{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><i></i><span class="ph">工作室名稱</span></a>
+    <ul>
+      <li><a href="#industries">產業應用</a></li>
+      <li><a href="#showcase">設計案例</a></li>
+      <li><a href="#plans">建置方案</a></li>
+      <li><a href="#process">製作流程</a></li>
+      <li><a href="#faq">常見問題</a></li>
+    </ul>
+    <a class="btn pri sm" href="#contact">免費諮詢</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>你的品牌，值得更好的數位門面。</h1>
+      <p class="sub">從品牌形象、網站設計到商業功能，我們為不同產業打造專業網站，讓客戶更容易認識你、信任你，並採取行動。</p>
+      <div class="cta">
+        <a class="btn pri" href="#plans">查看建置方案</a>
+        <a class="btn sec" href="#contact">免費諮詢需求</a>
+      </div>
+    </div>
+    <figure class="stage" aria-label="三種網站風格的手機畫面">
+      <div class="dev p2"><img src="img/scr_b.jpg" alt="生活品牌風格的手機版網站畫面" loading="eager" width="390" height="656"></div>
+      <div class="dev p3"><img src="img/scr_c.jpg" alt="商業轉換風格的手機版網站畫面" loading="eager" width="390" height="656"></div>
+      <div class="dev p1"><img src="img/scr_a.jpg" alt="企業專業風格的手機版網站畫面" loading="eager" width="390" height="656"></div>
+      <figcaption class="note">畫面為概念設計（以 Gearly 裝備力為範例），非已上線網站</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="caps">
+  <div class="wrap">
+    <ul>
+      <li><b>品牌策略規劃</b><span>先釐清你要對誰說什麼</span></li>
+      <li><b>UI/UX 視覺設計</b><span>依品牌調性設計，不套版</span></li>
+      <li><b>響應式網站開發</b><span>手機、平板、電腦都好用</span></li>
+      <li><b>上線與維護</b><span>部署、測試、交付一次到位</span></li>
+    </ul>
+  </div>
+</div>
+
+<section id="industries">
+  <div class="wrap">
+    <span class="lab">產業應用</span>
+    <h2 class="h2">不同行業，相同的專業標準。</h2>
+    <p class="lede">每個產業的客人在意的事情不一樣。選一個產業，看看網站會先把什麼放在前面。</p>
+    <div class="ind" role="group" aria-label="選擇產業" id="ind"></div>
+    <div class="indp" id="indp" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="showcase" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <span class="lab">設計案例</span>
+    <h2 class="h2">同樣是一頁式網站，可以有完全不同的質感。</h2>
+    <p class="lede">同一個品牌，三種設計方向。左右滑動看看。</p>
+    <div class="show" tabindex="0" aria-label="三種設計風格">
+      <article class="case">
+        <div class="shot"><img src="img/scr_a.jpg" alt="企業專業風格畫面" loading="lazy" width="390" height="656"></div>
+        <div class="meta">
+          <h3>企業專業風（Corporate）</h3>
+          <dl><dt>產業</dt><dd>設備租賃</dd><dt>目標</dt><dd>第一眼就能填單預約</dd><dt>性質</dt><dd>概念設計（Demo）</dd></dl>
+          <a href="index.html">開啟預覽</a>
+        </div>
+      </article>
+      <article class="case">
+        <div class="shot"><img src="img/scr_b.jpg" alt="生活品牌風格畫面" loading="lazy" width="390" height="656"></div>
+        <div class="meta">
+          <h3>生活品牌風（Lifestyle）</h3>
+          <dl><dt>產業</dt><dd>設備租賃</dd><dt>目標</dt><dd>用情境讓人想租</dd><dt>性質</dt><dd>概念設計（Demo）</dd></dl>
+          <a href="index.html">開啟預覽</a>
+        </div>
+      </article>
+      <article class="case">
+        <div class="shot"><img src="img/scr_c.jpg" alt="商業轉換風格畫面" loading="lazy" width="390" height="656"></div>
+        <div class="meta">
+          <h3>商業轉換風（Commerce）</h3>
+          <dl><dt>產業</dt><dd>設備租賃</dd><dt>目標</dt><dd>價格清楚、快速詢問</dd><dt>性質</dt><dd>概念設計（Demo）</dd></dl>
+          <a href="index.html">開啟預覽</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <span class="lab">建置方案</span>
+    <h2 class="h2">選擇適合你現在階段的方案。</h2>
+    <p class="lede">三個方案對應企業的三個階段：先建立形象、再讓網站幫你接客、最後整合營運流程。</p>
+
+    <div class="plans">
+      <article class="plan">
+        <span class="en">Essential</span>
+        <h3>品牌入門方案</h3>
+        <p class="val">讓客戶找到你時，第一眼就感受到你的專業。</p>
+        <p class="price">報價洽詢<small>依頁面內容與素材準備程度報價</small></p>
+        <h4>適合</h4>
+        <p class="for">個人工作室、新創品牌、小型店家、剛開始經營的企業</p>
+        <h4>包含</h4>
+        <ul>
+          <li>專業一頁式網站</li><li>品牌風格與色彩配置</li><li>首屏主視覺與核心訴求</li>
+          <li>品牌介紹、主要服務展示</li><li>電話、LINE、社群聯絡方式</li><li>手機、平板、電腦響應式</li>
+          <li>基礎 SEO 設定</li><li>正式網站上線</li>
+        </ul>
+        <h4>不包含</h4>
+        <ul class="not"><li>價目表、作品集、評價區</li><li>預約與詢價表單</li><li>數據追蹤</li></ul>
+        <dl class="facts"><dt>製作時間</dt><dd><span class="ph">待確認</span></dd><dt>維護</dt><dd>依合約約定</dd></dl>
+        <a class="btn sec" href="#contact" data-plan="品牌入門方案">諮詢這個方案</a>
+      </article>
+
+      <article class="plan rec">
+        <span class="badge">最多人選擇的起點</span>
+        <span class="en">Professional</span>
+        <h3>商業成長方案</h3>
+        <p class="val">讓網站從品牌門面，升級成持續幫你接觸客戶的業務工具。</p>
+        <p class="price">報價洽詢<small>依服務項目數量與功能報價</small></p>
+        <p class="inc">包含品牌入門方案全部內容，另外增加：</p>
+        <h4>適合</h4>
+        <p class="for">已有穩定客戶、需要持續獲客、有多項服務、需要預約或詢價的業者</p>
+        <h4>增加</h4>
+        <ul>
+          <li>商品／價目表：客人不用一直問價格</li><li>作品集：直接看到你的實力</li>
+          <li>顧客評價區：建立購買信心</li><li>常見問題：減少重複回答</li>
+          <li>活動專區：主動推廣優惠</li><li>預約／詢價表單：減少來回溝通</li>
+          <li>LINE 整合：把客人導進 LINE</li><li>進階 SEO 與 GA4 數據追蹤</li>
+        </ul>
+        <h4>不包含</h4>
+        <ul class="not"><li>客製化 UI/UX 與多頁式架構</li><li>後台管理功能</li></ul>
+        <dl class="facts"><dt>製作時間</dt><dd><span class="ph">待確認</span></dd><dt>維護</dt><dd>依合約約定</dd></dl>
+        <a class="btn pri" href="#contact" data-plan="商業成長方案">諮詢這個方案</a>
+      </article>
+
+      <article class="plan">
+        <span class="en">Enterprise</span>
+        <h3>企業旗艦方案</h3>
+        <p class="val">企業數位形象與營運工具的完整規劃。</p>
+        <p class="price">專案報價<small>需求訪談後提出企劃與報價</small></p>
+        <p class="inc">包含商業成長方案全部內容，另外增加：</p>
+        <h4>適合</h4>
+        <p class="for">中大型企業、多據點或連鎖品牌、有複雜業務流程的公司</p>
+        <h4>增加</h4>
+        <ul>
+          <li>深度品牌企劃</li><li>客製化 UI/UX 設計</li><li>多頁式網站架構</li>
+          <li>多據點資訊</li><li>依業務流程設計的進階表單</li><li>第三方服務串接</li>
+          <li>專屬專案窗口與交付流程</li>
+        </ul>
+        <h4>選配</h4>
+        <ul class="not"><li>後台管理功能（依需求評估）</li><li>進階互動功能開發</li></ul>
+        <dl class="facts"><dt>製作時間</dt><dd>依專案範圍排定</dd><dt>維護</dt><dd>依合約約定</dd></dl>
+        <a class="btn sec" href="#contact" data-plan="企業旗艦方案">諮詢這個方案</a>
+      </article>
+    </div>
+    <p class="note" style="margin-top:var(--s4)">想直接看三個方案做出來差在哪？<a href="plans.html" style="color:var(--blue);font-weight:600">打開互動示範，切換 A／B／C</a></p>
+  </div>
+</section>
+
+<section id="compare" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2" style="font-size:clamp(22px,5.4vw,30px)">完整功能比較</h2>
+    <div class="seg" role="tablist" aria-label="選擇方案">
+      <button role="tab" aria-selected="false" data-i="0">品牌入門</button>
+      <button role="tab" aria-selected="true" data-i="1">商業成長</button>
+      <button role="tab" aria-selected="false" data-i="2">企業旗艦</button>
+    </div>
+    <div class="cmp"><table id="cmp"></table></div>
+    <div class="legend"><span class="st y">包含</span><span class="st o">選配</span><span class="st n">不包含</span></div>
+  </div>
+</section>
+
+<section id="process" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <span class="lab">製作流程</span>
+    <h2 class="h2">每一個專業網站，都有一套完整的製作流程。</h2>
+    <p class="lede">不是拿模板改顏色。每個階段都有明確的交付成果，你確認過才進下一步。</p>
+    <ol class="steps">
+      <li><span class="n">01</span><div><h3>需求訪談<small>Discovery</small></h3><p>了解你的生意、客人與競爭對手。</p><p class="out">交付：需求摘要</p></div></li>
+      <li><span class="n">02</span><div><h3>內容企劃<small>Strategy</small></h3><p>決定網站要放什麼、先講什麼。</p><p class="out">交付：網站架構圖與文案方向</p></div></li>
+      <li><span class="n">03</span><div><h3>視覺設計<small>Creative</small></h3><p>依品牌調性設計手機與電腦畫面。</p><p class="out">交付：設計稿，確認後才開發</p></div></li>
+      <li><span class="n">04</span><div><h3>網站開發<small>Development</small></h3><p>建置網站，串接 LINE、表單、地圖等功能。</p><p class="out">交付：測試網址</p></div></li>
+      <li><span class="n">05</span><div><h3>品質驗收<small>QA</small></h3><p>多種裝置與瀏覽器實測，逐項檢查。</p><p class="out">交付：檢查清單結果</p></div></li>
+      <li><span class="n">06</span><div><h3>正式上線<small>Launch</small></h3><p>部署上線、設定網域，交付使用說明。</p><p class="out">交付：正式網站與交付文件</p></div></li>
+    </ol>
+
+    <h3 style="font-size:19px;margin-top:var(--s7)">一個網站背後，需要這些專業。</h3>
+    <p class="lede" style="font-size:15px">以下是製作過程涵蓋的職能分工，依專案規模由團隊成員與合作夥伴分工負責。</p>
+    <div class="roles">
+      <div><b>品牌策略</b><span>定位與溝通重點</span></div>
+      <div><b>專案管理</b><span>時程與窗口</span></div>
+      <div><b>UI/UX 設計</b><span>使用流程與介面</span></div>
+      <div><b>視覺設計</b><span>色彩、字體、畫面</span></div>
+      <div><b>前端開發</b><span>網站建置</span></div>
+      <div><b>資料整合</b><span>表單與第三方串接</span></div>
+      <div><b>搜尋與行銷</b><span>SEO 與數據追蹤</span></div>
+      <div><b>品質測試</b><span>多裝置驗收</span></div>
+      <div><b>技術支援</b><span>上線後協助</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="qa">
+  <div class="wrap">
+    <span class="lab">品質控管</span>
+    <h2 class="h2">上線前，每一項都實際測過。</h2>
+    <p class="lede">不是「應該可以」，是實際打開、實際點過、實際量過。</p>
+    <ul class="qa">
+      <li><div><b>多尺寸測試</b><span>375、390、430px 手機到 1440px 桌面，不出現左右滑動</span></div></li>
+      <li><div><b>瀏覽器相容</b><span>Chrome、Safari、Edge 實際開啟檢查</span></div></li>
+      <li><div><b>載入效能</b><span>圖片壓縮與延遲載入，手機網路也順</span></div></li>
+      <li><div><b>表單實測</b><span>每個表單真的送出一次，確認收得到</span></div></li>
+      <li><div><b>連結檢查</b><span>電話、LINE、地圖、按鈕逐一點過</span></div></li>
+      <li><div><b>SEO 檢查</b><span>標題、描述、分享預覽圖設定完成</span></div></li>
+      <li><div><b>部署確認</b><span>上線後用未登入的狀態再開一次正式網址</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <span class="lab">我們的做法</span>
+    <h2 class="h2">網站不只要好看，還要能幫你做生意。</h2>
+    <div class="why">
+      <div><h3>先規劃，再設計</h3><p>先弄清楚你的客人是誰、他們在猶豫什麼，再決定畫面怎麼排。</p></div>
+      <div><h3>設計和轉換一起考慮</h3><p>每個區塊都要讓客人更接近下一步：詢問、預約或來店。</p></div>
+      <div><h3>網站和接客管道整合</h3><p>電話、LINE、地圖、表單串成同一條路，客人不會在中間迷路。</p></div>
+      <div><h3>交付有清單，不是做完就結束</h3><p>上線時附檢查結果與交付文件，後續維護方式寫在合約裡。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cases" style="padding-top:0">
+  <div class="wrap">
+    <span class="lab">案例</span>
+    <h2 class="h2">設備租賃品牌的網站提案</h2>
+    <article class="study">
+      <div class="top">
+        <span class="flag">概念提案・尚未上線，沒有成效數據</span>
+        <h3>Gearly 裝備力（3C 與活動設備租借）</h3>
+        <dl>
+          <dt>挑戰</dt><dd>台北、台中多個取件點，採預約制；客人最想知道的是「那天有沒有貨、多少錢、在哪裡拿」。</dd>
+          <dt>策略</dt><dd>把價格與取件點放在第一屏，用 LINE 預約取代來回詢問。</dd>
+          <dt>執行</dt><dd>提出三種視覺風格，並做出 A／B／C 三種功能方案的互動示範，含評價區與 LINE 預約表單。</dd>
+          <dt>成果</dt><dd>目前為提案階段，尚無上線成效。</dd>
+        </dl>
+      </div>
+      <div class="imgs">
+        <img src="img/scr_a.jpg" alt="提案畫面一" loading="lazy" width="390" height="656">
+        <img src="img/scr_b.jpg" alt="提案畫面二" loading="lazy" width="390" height="656">
+        <img src="img/scr_c.jpg" alt="提案畫面三" loading="lazy" width="390" height="656">
+      </div>
+      <div class="links"><a class="btn sec sm" href="index.html">看三種風格</a><a class="btn sec sm" href="plans.html">看三方案互動示範</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap" style="max-width:760px">
+    <span class="lab">常見問題</span>
+    <h2 class="h2">開始之前，你可能想知道。</h2>
+    <div class="faq">
+      <details><summary>網站製作需要多久？</summary><p>依方案與素材準備程度而定。需求訪談後會給你一份含每個階段日期的時程表。</p></details>
+      <details><summary>我沒有網站內容怎麼辦？</summary><p>可以。內容企劃階段會依訪談整理文案方向與架構，你只要確認是否符合實際情況。</p></details>
+      <details><summary>我沒有品牌 LOGO，可以製作嗎？</summary><p>可以先用文字標誌上線，LOGO 設計是否包含在報價中，會在報價單上分開列明。</p></details>
+      <details><summary>網站可以自己更新嗎？</summary><p>依方案而定。需要經常自己更新的內容，會在企劃階段一起規劃更新方式。</p></details>
+      <details><summary>網域及主機費用包含嗎？</summary><p>網域與主機屬於每年的固定費用，是否包含、由誰持有，會在報價單與合約中寫清楚。</p></details>
+      <details><summary>網站完成後可以修改嗎？</summary><p>可以。上線前的修改次數與上線後的修改方式，都會在合約中約定。</p></details>
+      <details><summary>可以串接 LINE 嗎？</summary><p>可以。商業成長方案起，包含 LINE 導流與「填好表單、直接帶入 LINE 訊息」的預約方式。</p></details>
+      <details><summary>可以增加預約或詢價功能嗎？</summary><p>可以。商業成長方案包含預約／詢價表單；需要依業務流程設計的進階表單，屬於企業旗艦方案。</p></details>
+      <details><summary>後續維護怎麼計費？</summary><p>維護內容與費用依合約約定，簽約前會先說明哪些屬於維護範圍。</p></details>
+      <details><summary>可以依照我的產業客製化嗎？</summary><p>可以。每個網站都從你的產業與客人開始規劃，企業旗艦方案另提供客製化介面設計。</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <h2 class="h2">你的下一個專業網站，從一次對話開始。</h2>
+    <p class="lede">告訴我們你的產業、服務與需求，我們會協助你找到適合的網站建置方案。</p>
+    <div class="cta">
+      <a class="btn pri" href="#contact" id="ctaMain">免費諮詢網站需求</a>
+    </div>
+    <p class="note" style="margin-top:var(--s3)">聯絡方式：<span class="ph">LINE／電話／Email 待填</span><span id="chosen"></span></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span class="ph">工作室名稱</span>　本頁為提案示範。案例畫面為概念設計，Gearly 裝備力為範例客戶，非本服務之經營者。</div>
+</footer>
+
+<nav class="dock" id="dock" aria-label="快速動作">
+  <a class="btn sec" href="#plans">看方案</a>
+  <a class="btn pri" href="#contact">免費諮詢需求</a>
+</nav>
+
+<script>
+// 產業應用：只有「租賃設備」有已完成的概念示範，其他標「規劃中」，不放假圖
+const IND=[
+ ['餐飲美食',['招牌菜與店內氛圍照片','菜單與價格','訂位與外帶方式','營業時間與地圖'],0],
+ ['工程裝修',['完工案例與施工前後對比','服務範圍與流程','證照與保固說明','估價詢問表單'],0],
+ ['美容美髮',['作品照與設計師介紹','服務項目與價目表','線上預約','顧客評價'],0],
+ ['企業服務',['服務項目與解決的問題','合作流程','案例與客戶產業','詢問表單'],0],
+ ['教育培訓',['課程內容與適合對象','師資介紹','上課時間與費用','報名表單'],0],
+ ['設備租賃',['價格與取件點放第一屏','可租設備清單','LINE 預約、帶入日期與品項','常見問題（押金、取件）'],1],
+ ['婚禮攝影',['大圖作品集','方案與價格','檔期詢問','合作流程'],0],
+ ['零售電商',['主打商品','購買方式與運送','退換貨說明','顧客評價'],0]
+];
+const ind=document.getElementById('ind'),indp=document.getElementById('indp');
+function showInd(i){
+  [...ind.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+  const [n,pts,has]=IND[i];
+  indp.innerHTML=`<h3>${n}網站，先放這些</h3><ol>${pts.map(p=>`<li>${p}</li>`).join('')}</ol>`+
+   (has?`<a class="tagd y" href="index.html" style="text-decoration:none">已有概念示範，點我預覽</a>`:`<span class="tagd n">此產業示範規劃中</span>`);
+}
+IND.forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.textContent=d[0];b.onclick=()=>showInd(i);ind.appendChild(b)});
+showInd(5);
+
+// 功能比較：y 包含／o 選配／n 不包含
+const G=[
+ ['品牌與視覺',[['品牌主視覺','yyy'],['響應式設計','yyy'],['客製化 UI/UX 設計','noy'],['多頁式架構','noy']]],
+ ['內容與行銷',[['品牌介紹、服務展示','yyy'],['商品／價目表','nyy'],['作品集','nyy'],['活動專區','nyy'],['基礎 SEO 設定','yyy'],['進階 SEO','nyy']]],
+ ['客戶互動',[['電話、LINE、社群聯絡','yyy'],['LINE 整合導流','nyy'],['預約／詢價表單','nyy'],['顧客評價區','nyy'],['常見問題','nyy'],['多據點資訊','noy']]],
+ ['技術與管理',[['網站部署上線','yyy'],['網域設定','yyy'],['GA4 數據追蹤','nyy'],['第三方服務串接','noy'],['後台管理功能','nno'],['專屬專案窗口','nny']]]
+];
+const L={y:'包含',o:'選配',n:'不包含'},P=['品牌入門','商業成長','企業旗艦'];
+const tb=document.getElementById('cmp');let cur=1;
+function drawCmp(){
+  let h=`<thead><tr><th>項目</th>${P.map(p=>`<th class="col c">${p}</th>`).join('')}<th class="v" aria-hidden="true"></th></tr></thead><tbody>`;
+  for(const [g,rows] of G){
+    h+=`<tr class="g"><th colspan="5">${g}</th></tr>`;
+    for(const [n,s] of rows){
+      h+=`<tr><td>${n}</td>${[...s].map(c=>`<td class="col c"><span class="st ${c}">${L[c]}</span></td>`).join('')}<td class="v"><span class="st ${s[cur]}">${L[s[cur]]}</span></td></tr>`;
+    }
+  }
+  tb.innerHTML=h+'</tbody>';
+}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{
+  cur=+b.dataset.i;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-selected',x===b));drawCmp();
+});
+drawCmp();
+
+// 方案卡的「諮詢這個方案」：記下選了哪個方案
+document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{
+  document.getElementById('chosen').textContent='　你選的是：'+a.dataset.plan;
+}));
+
+// 導覽列底線、手機底部按鈕在最後一區隱藏
+const nav=document.getElementById('nav'),dock=document.getElementById('dock'),fin=document.getElementById('contact');
+addEventListener('scroll',()=>nav.classList.toggle('on',scrollY>8),{passive:true});
+new IntersectionObserver(([e])=>dock.classList.toggle('hide',e.isIntersecting)).observe(fin);
+</script>
+</body>
+</html>

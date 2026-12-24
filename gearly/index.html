@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gearly 裝備力｜一頁式網頁 三種風格 Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@500;900&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%}
+:focus-visible{outline:3px solid #FFB800;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ===== 切換列（只有 demo 用） ===== */
+.switch{display:flex;gap:6px;padding:8px;background:#fff;border-bottom:1px solid #ddd;font-size:14px;overflow-x:auto}
+.switch button{flex:1;min-width:92px;border:1px solid #bbb;background:#f4f4f4;border-radius:999px;padding:8px 10px;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
+.switch button[aria-pressed=true]{background:#1a1a1a;color:#fff;border-color:#1a1a1a}
+.note{font-size:12px;color:#666;background:#fff;padding:4px 12px 8px;border-bottom:1px solid #ddd}
+.demo{display:none}
+.demo.on{display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* =========================================================
+   A｜租借單：鈷藍＋訊號黃，像一張可以直接填的取件單
+   ========================================================= */
+#a{--blue:#1C3FD9;--deep:#10257F;--yel:#FFD23F;--paper:#F6F5EF;--ink:#15171C;background:var(--paper);color:var(--ink)}
+#a .hero{background:var(--blue);color:#fff;padding:56px 0 72px}
+#a .hero .wrap{display:grid;gap:36px;grid-template-columns:1fr}
+@media(min-width:860px){#a .hero .wrap{grid-template-columns:1.1fr 1fr;align-items:center}}
+#a .logo{font-family:"Bricolage Grotesque";font-weight:800;font-size:20px;letter-spacing:-.01em;margin-bottom:28px;display:flex;gap:10px;align-items:baseline}
+#a .logo small{font-family:"Noto Sans TC";font-weight:500;font-size:13px;opacity:.75}
+#a h1{font-size:clamp(38px,8vw,68px);font-weight:900;line-height:1.12;letter-spacing:-.01em}
+#a .lead{margin-top:18px;font-size:17px;max-width:30em;opacity:.9}
+#a .slip{background:var(--paper);color:var(--ink);border-radius:6px;padding:26px 24px 22px;position:relative;box-shadow:0 18px 0 -6px var(--deep)}
+#a .slip::before,#a .slip::after{content:"";position:absolute;left:-10px;top:96px;width:20px;height:20px;border-radius:50%;background:var(--blue)}
+#a .slip::after{left:auto;right:-10px}
+#a .slip h2{font-size:15px;font-weight:700;display:flex;justify-content:space-between;border-bottom:2px dashed #c9c6b8;padding-bottom:14px;margin-bottom:16px}
+#a .slip h2 span:last-child{font-family:"Bricolage Grotesque";color:var(--blue)}
+#a label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px;color:#555}
+#a select,#a input{width:100%;font:inherit;font-size:16px;padding:12px;border:2px solid var(--ink);border-radius:4px;background:#fff}
+#a .btn{display:block;text-align:center;margin-top:18px;background:var(--yel);color:var(--ink);font-weight:900;font-size:18px;padding:15px;border-radius:4px;text-decoration:none;border:2px solid var(--ink)}
+#a .btn:hover{background:#ffe27a}
+#a .slip .fine{font-size:12px;color:#666;margin-top:10px;text-align:center}
+#a section{padding:64px 0}
+#a h3{font-size:clamp(26px,5vw,36px);font-weight:900;margin-bottom:24px;line-height:1.25}
+#a .menu{border-top:3px solid var(--ink)}
+#a .row{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:18px 0;border-bottom:1px solid #d6d3c4}
+#a .row b{font-size:19px}
+#a .row .p{font-family:"Bricolage Grotesque";font-weight:800;font-size:22px;color:var(--blue);text-align:right}
+#a .row .p.ask{font-family:"Noto Sans TC";font-size:15px;color:#666;font-weight:700}
+#a .row span{grid-column:1/-1;color:#555;font-size:15px}
+#a .steps{display:grid;gap:14px}
+@media(min-width:760px){#a .steps{grid-template-columns:repeat(3,1fr)}}
+#a .step{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:22px}
+#a .step i{font-style:normal;font-family:"Bricolage Grotesque";font-weight:800;font-size:40px;color:var(--blue);line-height:1}
+#a .step b{display:block;font-size:19px;margin:8px 0 4px}
+#a .tags{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+#a .tag{background:var(--yel);border-radius:4px 14px 14px 4px;padding:16px 18px 16px 30px;position:relative}
+#a .tag::before{content:"";position:absolute;left:11px;top:50%;width:9px;height:9px;margin-top:-5px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 2px var(--ink)}
+#a .tag b{display:block;font-size:18px}
+#a .tag span{font-size:14px}
+#a .proof{background:var(--ink);color:#fff}
+#a .proof .big{font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(64px,14vw,120px);line-height:1;color:var(--yel)}
+#a .proof p{max-width:34em;margin-top:10px;opacity:.85}
+#a details{border-bottom:1px solid #d6d3c4;padding:16px 0}
+#a summary{font-weight:700;font-size:17px;cursor:pointer}
+#a details p{margin-top:8px;color:#444}
+#a .end{background:var(--blue);color:#fff;text-align:center}
+#a .end .btn{display:inline-block;padding:16px 40px}
+#a footer{font-size:13px;color:#666;padding:28px 0 90px}
+
+/* =========================================================
+   B｜投影光：暗房裡一道光打在牆上，主角就是「投影出來的字」
+   ========================================================= */
+#b{--room:#14152B;--wall:#ECE6D6;--beam:#FFE9B8;--warm:#FFB547;--mute:#9EA0C2;background:var(--room);color:#E9E8F4}
+#b .hero{min-height:92vh;position:relative;overflow:hidden;display:flex;align-items:center;padding:60px 0 120px}
+#b .beam{position:absolute;left:-10%;bottom:-6%;width:130%;height:110%;background:conic-gradient(from 32deg at 6% 96%,transparent 0deg,rgba(255,233,184,.0) 2deg,rgba(255,233,184,.20) 9deg,rgba(255,233,184,.08) 22deg,transparent 26deg);pointer-events:none}
+#b .proj{position:absolute;left:3%;bottom:6%;width:74px;height:40px;border-radius:8px;background:#2B2D50;box-shadow:inset 0 0 0 2px #3c3f6e}
+#b .proj::after{content:"";position:absolute;right:-6px;top:9px;width:20px;height:20px;border-radius:50%;background:radial-gradient(var(--beam),var(--warm) 60%,#7a5420);box-shadow:0 0 24px 6px rgba(255,200,110,.6)}
+#b .screen{position:relative;margin-left:auto;width:min(640px,90%);background:var(--wall);color:#1C1B26;padding:38px 32px;border-radius:3px;box-shadow:0 0 0 10px #22244a,0 40px 80px rgba(0,0,0,.5);animation:on 1.6s ease-out both}
+@keyframes on{0%{filter:brightness(.15)}40%{filter:brightness(1.4)}100%{filter:none}}
+#b .brand{font-family:"Bricolage Grotesque";font-weight:800;font-size:15px;color:#6b5a2a;margin-bottom:14px}
+#b h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(36px,7.4vw,64px);line-height:1.18}
+#b .screen p{margin-top:14px;font-size:16px;color:#3d3b4a}
+#b .cta{display:inline-block;margin-top:22px;background:#1C1B26;color:var(--beam);text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px}
+#b .cta:hover{background:#000}
+#b section{padding:72px 0}
+#b h2{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(26px,5vw,40px);line-height:1.3;margin-bottom:10px}
+#b .sub{color:var(--mute);margin-bottom:28px}
+#b .reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+#b .scene{flex:0 0 min(78%,300px);scroll-snap-align:start;background:#1E2040;border-radius:10px;overflow:hidden}
+#b .scene .frame{height:150px;display:flex;align-items:flex-end;padding:14px;font-family:"Noto Serif TC";font-weight:900;font-size:26px;color:#1C1B26}
+#b .scene .body{padding:16px}
+#b .scene b{color:var(--beam)}
+#b .scene ul{list-style:none;margin-top:8px;font-size:15px;color:#c9c9e0}
+#b .scene li::before{content:"＋ ";color:var(--warm)}
+#b .f1{background:linear-gradient(160deg,#FFE9B8,#F7B267)}
+#b .f2{background:linear-gradient(160deg,#F4D6E4,#C9A7EB)}
+#b .f3{background:linear-gradient(160deg,#D7F0E4,#8FD1B5)}
+#b .f4{background:linear-gradient(160deg,#DDE6FF,#9DB2F5)}
+#b .gear{display:grid;gap:1px;background:#2b2d52;border-radius:10px;overflow:hidden;grid-template-columns:1fr}
+@media(min-width:700px){#b .gear{grid-template-columns:1fr 1fr}}
+#b .gear div{background:var(--room);padding:20px}
+#b .gear b{font-size:18px;display:block}
+#b .gear span{color:var(--mute);font-size:15px}
+#b .gear em{font-style:normal;color:var(--beam);font-weight:700}
+#b .quote{font-family:"Noto Serif TC";font-size:clamp(22px,4.4vw,32px);line-height:1.5;max-width:22em}
+#b .quote small{display:block;font-family:"Noto Sans TC";font-size:14px;color:var(--mute);margin-top:14px}
+#b .stores{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+#b .stores div{border:1px solid #34366a;border-radius:10px;padding:16px}
+#b .stores b{color:var(--beam)}
+#b .stores span{display:block;font-size:14px;color:var(--mute)}
+#b .end{text-align:center;background:radial-gradient(ellipse at 50% 120%,rgba(255,200,110,.28),transparent 60%)}
+#b .end .cta{background:var(--beam);color:#1C1B26;font-size:18px;padding:16px 36px}
+#b footer{font-size:13px;color:var(--mute);padding:28px 0 90px}
+
+/* =========================================================
+   C｜價目板：像店門口的價目看板，價格與 LINE 一眼看到
+   ========================================================= */
+#c{--g:#06C755;--ink:#111418;--line:#E3E5E8;--soft:#F3F5F4;--hot:#FF5A36;background:#fff;color:var(--ink)}
+#c .top{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+#c .top b{font-family:"Bricolage Grotesque";font-size:22px;font-weight:800}
+#c .top a{background:var(--g);color:#fff;text-decoration:none;font-weight:700;padding:8px 16px;border-radius:999px;font-size:14px}
+#c .hero{padding:24px 0 40px}
+#c h1{font-size:clamp(40px,10vw,86px);font-weight:900;line-height:1.05;letter-spacing:-.02em}
+#c h1 .n{font-family:"Bricolage Grotesque";font-weight:800}
+#c .hero p{font-size:18px;margin-top:16px;max-width:30em;color:#444}
+#c .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+#c .chips span{background:var(--soft);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+#c .board{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);padding-bottom:40px}
+@media(min-width:820px){#c .board{grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(150px,auto)}}
+#c .cell{background:var(--soft);border-radius:18px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;min-height:150px}
+#c .cell b{font-size:18px}
+#c .cell .p{font-family:"Bricolage Grotesque";font-weight:800;font-size:30px;line-height:1}
+#c .cell .p small{font-family:"Noto Sans TC";font-size:14px;font-weight:500;color:#555}
+#c .cell span{font-size:14px;color:#555}
+#c .cell.big{grid-column:span 2;background:var(--ink);color:#fff}
+#c .cell.big .p{font-size:56px}
+#c .cell.big span,#c .cell.big .p small{color:#bbb}
+@media(min-width:820px){#c .cell.big{grid-row:span 2}}
+#c .cell.hot{background:#FFF0EB}
+#c .cell.hot .p{color:var(--hot)}
+#c .cell.wide{grid-column:span 2}
+#c section{padding:56px 0;border-top:1px solid var(--line)}
+#c h2{font-size:clamp(26px,5vw,38px);font-weight:900;margin-bottom:22px;line-height:1.25}
+#c .packs{display:grid;gap:12px}
+@media(min-width:760px){#c .packs{grid-template-columns:repeat(3,1fr)}}
+#c .pack{border:2px solid var(--ink);border-radius:18px;padding:20px}
+#c .pack b{font-size:20px}
+#c .pack p{color:#555;font-size:15px;margin:6px 0 12px}
+#c .pack a{font-weight:700;color:var(--g);text-decoration:none}
+#c .how{display:grid;gap:10px}
+@media(min-width:760px){#c .how{grid-template-columns:repeat(3,1fr)}}
+#c .how div{display:flex;gap:14px;align-items:flex-start}
+#c .how i{font-style:normal;flex:0 0 40px;height:40px;border-radius:50%;background:var(--g);color:#fff;font-weight:900;display:grid;place-items:center;font-family:"Bricolage Grotesque";font-size:20px}
+#c .how b{display:block;font-size:18px}
+#c .how span{color:#555;font-size:15px}
+#c .rate{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+#c .rate .p{font-family:"Bricolage Grotesque";font-weight:800;font-size:72px;line-height:1}
+#c .rate .stars{color:#FFB400;font-size:24px;letter-spacing:2px}
+#c table{width:100%;border-collapse:collapse;font-size:15px}
+#c td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+#c td:first-child{font-weight:700;width:6.5em}
+/* ===== 照片 ===== */
+.ph{display:block;width:100%;height:100%;object-fit:cover}
+#a .row{grid-template-columns:76px 1fr auto}
+#a .row img{grid-row:span 2;width:76px;height:76px;object-fit:cover;border-radius:4px;border:2px solid var(--ink)}
+#a .row span{grid-column:2/-1}
+#a .row .p{font-size:18px;white-space:nowrap}
+#a .hero{background:linear-gradient(rgba(28,63,217,.88),rgba(28,63,217,.94)),url(img/event.jpg) center/cover}
+#b .hero{background:linear-gradient(rgba(20,21,43,0) 22%,rgba(20,21,43,.8) 45%,var(--room) 60%),url(img/projector.jpg) 38% 0/auto 62% no-repeat,var(--room);align-items:flex-end}
+@media(min-width:860px){#b .hero{align-items:center;background:linear-gradient(90deg,rgba(20,21,43,.1),rgba(20,21,43,.7) 55%,rgba(20,21,43,.95)),url(img/projector.jpg) 20% center/cover}}
+#b .scene .frame{position:relative;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6);background-size:cover;background-position:center}
+#b .scene .frame::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.65))}
+#b .scene .frame span{position:relative}
+#c .cell{overflow:hidden}
+#c .cell img{width:calc(100% + 36px);margin:-18px -18px 12px;aspect-ratio:3/2;object-fit:cover}
+#c .cell.big img{aspect-ratio:16/9}
+#c .pack{overflow:hidden;padding:0}
+#c .pack img{width:100%;aspect-ratio:2/1;object-fit:cover;border-bottom:2px solid var(--ink)}
+#c .pack div{padding:18px 20px 20px}
+/* ===== 三款共用：手機底部常駐按鈕、痛點、常見問題 ===== */
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;z-index:40}
+.bar a{flex:1;text-align:center;text-decoration:none;font-weight:900;padding:14px;border-radius:12px}
+@media(min-width:900px){.bar{left:auto;right:20px;bottom:20px;width:360px;border-radius:16px}}
+#a .bar{background:var(--paper);border-top:2px solid var(--ink)}
+#a .bar .t{background:#fff;border:2px solid var(--ink);border-radius:4px}
+#a .bar .l{background:var(--yel);color:var(--ink);border:2px solid var(--ink);border-radius:4px}
+#b .bar{background:rgba(20,21,43,.92);backdrop-filter:blur(10px);border-top:1px solid #34366a}
+#b .bar .t{background:#22244a;color:#E9E8F4;border-radius:999px}
+#b .bar .l{background:var(--beam);color:#1C1B26;border-radius:999px}
+#c .bar{background:#fff;border-top:1px solid var(--line)}
+#c .bar .l{background:var(--g);color:#fff}
+#c .bar .t{background:var(--soft)}
+.pain{display:grid;gap:12px}
+@media(min-width:760px){.pain{grid-template-columns:repeat(3,1fr)}}
+.pain p{font-size:17px;line-height:1.6}
+.pain b{display:block;font-size:19px;margin-bottom:4px}
+#a .pain p{border-left:6px solid var(--blue);padding:4px 0 4px 16px}
+#b .pain p{color:#c9c9e0}
+#b .pain b{color:var(--beam);font-family:"Noto Serif TC"}
+#c .pain p{background:var(--soft);border-radius:18px;padding:18px;color:#444}
+#c .pain b{color:var(--ink)}
+#b details{border-bottom:1px solid #34366a;padding:16px 0}
+#c details{border-bottom:1px solid var(--line);padding:16px 0}
+#b summary,#c summary{font-weight:700;font-size:17px;cursor:pointer}
+#b details p{margin-top:8px;color:var(--mute)}
+#c details p{margin-top:8px;color:#555}
+.src{font-size:13px;opacity:.75}
+#c footer{font-size:13px;color:#777;padding:28px 0 110px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "可以當天租嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，先用 LINE 確認有沒有現貨，部分設備當天下訂當天取件。"}}, {"@type": "Question", "name": "押金多少？", "acceptedAnswer": {"@type": "Answer", "text": "依設備約 1,000～3,000 元，歸還時退還。"}}, {"@type": "Question", "name": "不在台北台中可以租嗎？", "acceptedAnswer": {"@type": "Answer", "text": "遊戲主機可以寄送到外縣市，其他設備請先詢問。"}}, {"@type": "Question", "name": "活動可以送到現場嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以配送和安裝，費用依地點另外報價。"}}]}</script>
+</head>
+<body>
+
+<div class="top-sticky" style="position:sticky;top:0;z-index:50">
+<div class="switch" role="group" aria-label="切換風格">
+  <button aria-pressed="true" data-k="a">A 租借單</button>
+  <button aria-pressed="false" data-k="b">B 投影光</button>
+  <button aria-pressed="false" data-k="c">C 價目板</button>
+</div>
+<div class="note"><b>提案用設計稿，不是 Gearly 裝備力的官方網站。</b>價格只有筆電是店家公開的，其他標「洽詢」。照片為 Unsplash／StockSnap／Wikimedia 免費授權示意圖，不是店內實拍。</div>
+</div>
+
+<!-- ======================= A 租借單 ======================= -->
+<main class="demo on" id="a">
+  <div class="hero"><div class="wrap">
+    <div>
+      <div class="logo">Gearly 裝備力 <small>台北・台中 3C 租借</small></div>
+      <h1>明天要用，<br>今天就租得到。</h1>
+      <p class="lead">筆電、投影機、PS5、音響，一天起租。LINE 先預約，到台北或台中五個取件點直接拿走。</p>
+    </div>
+    <form class="slip" onsubmit="return false">
+      <h2><span>取件單</span><span>Gearly</span></h2>
+      <label for="a1">要租什麼</label>
+      <select id="a1"><option>筆電</option><option>投影機＋布幕</option><option>PS5／Switch</option><option>音響麥克風</option><option>戶外電源</option></select>
+      <label for="a2">哪一天要用</label>
+      <input id="a2" type="date">
+      <label for="a3">在哪裡取件</label>
+      <select id="a3"><option>台北站前</option><option>台中公益</option><option>台中昌平</option><option>台中文心</option><option>台中豐原</option></select>
+      <a class="btn" id="aSend" href="https://line.me/R/ti/p/@965idpdc">用 LINE 送出預約</a>
+      <p class="fine">押金 1,000～3,000 元，依設備而定</p>
+    </form>
+  </div></div>
+
+  <section><div class="wrap">
+    <h3>這些時候，租比買划算</h3>
+    <div class="pain"><p><b>只用一晚的投影機</b>尾牙、求婚只用一次，買一台之後就放著積灰塵。</p><p><b>筆電突然罷工</b>明天就要簡報，送修卻要等一個禮拜。</p><p><b>活動設備東拼西湊</b>投影、布幕、麥克風分三個地方借，少一條線就開不了場。</p></div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <h3>可以租的東西</h3>
+    <div class="menu">
+      <div class="row"><img src="img/laptop.jpg" alt="" loading="lazy"><b>筆電</b><div class="p">$1,080 起／天</div><span>附充電器、滑鼠、攜帶包。短租一天，長租半年。</span></div>
+      <div class="row"><img src="img/projector.jpg" alt="" loading="lazy"><b>投影機＋布幕</b><div class="p ask">洽詢</div><span>家用、會議、尾牙大場地都有，Yaber 中部區代理。</span></div>
+      <div class="row"><img src="img/ps5.jpg" alt="" loading="lazy"><b>PS5／Switch</b><div class="p ask">洽詢</div><span>可加租手把。台北台中自取，外縣市可寄送。</span></div>
+      <div class="row"><img src="img/speaker.jpg" alt="" loading="lazy"><b>音響麥克風</b><div class="p ask">洽詢</div><span>活動、教學、派對用。</span></div>
+      <div class="row"><img src="img/tent.jpg" alt="" loading="lazy"><b>戶外電源</b><div class="p ask">洽詢</div><span>露營、擺攤、停電備用。</span></div>
+    </div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <h3>三步驟拿到設備</h3>
+    <div class="steps">
+      <div class="step"><i>1</i><b>LINE 預約</b>說要租什麼、哪天用、在哪取。</div>
+      <div class="step"><i>2</i><b>到點取件</b>帶證件、付押金，現場試機。</div>
+      <div class="step"><i>3</i><b>用完歸還</b>還回取件點，押金退還。</div>
+    </div>
+  </div></section>
+
+  <section class="proof"><div class="wrap">
+    <div class="big">5.0</div>
+    <p>BuzzDaily 上 31 則客人評價的平均分數。最常被提到的是價格實在、設備狀況好，還有週末設備出問題時幫忙換機。</p>
+    <p><a class="src" href="https://buzzdaily.tw/review/qdh2026060909/p/1">看全部評價</a></p>
+  </div></section>
+
+  <section><div class="wrap">
+    <h3>五個取件點</h3>
+    <div class="tags">
+      <div class="tag"><b>台北站前</b><span>中正區開封街一段 37 號 5 樓</span></div>
+      <div class="tag"><b>台中公益</b><span>南屯區公益路二段 61 號 3 樓之 3</span></div>
+      <div class="tag"><b>台中昌平</b><span>北屯區昌平路二段 69 號</span></div>
+      <div class="tag"><b>台中文心</b><span>北屯區文心路四段 750 號 B1</span></div>
+      <div class="tag"><b>台中豐原</b><span>豐原區三民路 65 號 5 樓</span></div>
+    </div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <h3>常見問題</h3>
+    <details><summary>可以當天租嗎？</summary><p>可以，先用 LINE 確認有沒有現貨，部分設備當天下訂當天取件。</p></details>
+    <details><summary>押金多少？</summary><p>依設備約 1,000～3,000 元，歸還時退還。</p></details>
+    <details><summary>不在台北台中可以租嗎？</summary><p>遊戲主機可以寄送到外縣市，其他設備請先詢問。</p></details>
+    <details><summary>活動可以送到現場嗎？</summary><p>可以配送和安裝，費用依地點另外報價。</p></details>
+  </div></section>
+
+  <section class="end"><div class="wrap">
+    <h3>先問有沒有貨，不用錢</h3>
+    <a class="btn" href="https://line.me/R/ti/p/@965idpdc">加 LINE @965idpdc</a>
+  </div></section>
+  <footer><div class="wrap">Gearly 裝備力｜宥實企業社 統編 95252639｜0958-967-922</div></footer>
+  <div class="bar"><a class="t" href="tel:0958967922">打電話</a><a class="l" href="https://line.me/R/ti/p/@965idpdc">LINE 預約</a></div>
+</main>
+
+<!-- ======================= B 投影光 ======================= -->
+<main class="demo" id="b">
+  <div class="hero">
+        <div class="wrap" style="width:100%">
+      <div class="screen">
+        <div class="brand">Gearly 裝備力</div>
+        <h1>今晚，<br>這面牆<br>就是大螢幕。</h1>
+        <p>投影機、布幕、音響一起租，尾牙、求婚、露營電影夜都能用。台北台中取件，也能送到現場。</p>
+        <a class="cta" href="https://line.me/R/ti/p/@965idpdc">LINE 問今晚還有沒有機器</a>
+      </div>
+    </div>
+  </div>
+
+  <section><div class="wrap">
+    <h2>這些時候，租比買划算</h2>
+    <p class="sub">設備只用一次，不必買一台回家。</p>
+    <div class="pain"><p><b>只用一晚的投影機</b>尾牙、求婚只用一次，買一台之後就放著積灰塵。</p><p><b>筆電突然罷工</b>明天就要簡報，送修卻要等一個禮拜。</p><p><b>活動設備東拼西湊</b>投影、布幕、麥克風分三個地方借，少一條線就開不了場。</p></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>你今天要放映什麼？</h2>
+    <p class="sub">挑一個場合，我們把需要的設備配好。</p>
+    <div class="reel">
+      <div class="scene"><div class="frame" style="background-image:url(img/hall.jpg)"><span>公司尾牙</span></div><div class="body"><b>上百人的場地</b><ul><li>高亮度投影機</li><li>大布幕</li><li>無線麥克風</li></ul></div></div>
+      <div class="scene"><div class="frame" style="background-image:url(img/proposal.jpg)"><span>求婚</span></div><div class="body"><b>只有一次的影片</b><ul><li>投影機</li><li>布幕</li><li>藍牙音響</li></ul></div></div>
+      <div class="scene"><div class="frame" style="background-image:url(img/tent.jpg)"><span>露營電影夜</span></div><div class="body"><b>山上沒有插座</b><ul><li>微型投影機</li><li>戶外電源</li><li>掛式布幕</li></ul></div></div>
+      <div class="scene"><div class="frame" style="background-image:url(img/gaming.jpg)"><span>朋友聚會</span></div><div class="body"><b>客廳變遊戲場</b><ul><li>PS5 或 Switch</li><li>多支手把</li><li>投影機</li></ul></div></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>可以租的設備</h2>
+    <p class="sub">一天起租，押金 1,000～3,000 元。</p>
+    <div class="gear">
+      <div><b>投影機＋布幕</b><span>Yaber 中部區代理，現場可看實機。</span></div>
+      <div><b>筆電</b><span>一天 <em>1,080 元</em>起，附充電器、滑鼠、攜帶包。</span></div>
+      <div><b>PS5／Switch</b><span>可加租手把，外縣市可寄送。</span></div>
+      <div><b>音響麥克風</b><span>活動、教學、派對。</span></div>
+      <div><b>戶外電源</b><span>露營、擺攤、停電備用。</span></div>
+      <div><b>配送安裝</b><span>活動現場送到、架好，另外報價。</span></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <p class="quote">週末設備臨時出問題，老闆直接幫忙換一台。<small>BuzzDaily 客人評價整理｜31 則平均 5.0 分｜<a class="src" href="https://buzzdaily.tw/review/qdh2026060909/p/1">看全部評價</a></small></p>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>五個取件點</h2>
+    <p class="sub">全部預約制，先 LINE 約時間。</p>
+    <div class="stores">
+      <div><b>台北站前</b><span>中正區開封街一段 37 號 5 樓</span></div>
+      <div><b>台中公益</b><span>南屯區公益路二段 61 號 3 樓之 3</span></div>
+      <div><b>台中昌平</b><span>北屯區昌平路二段 69 號</span></div>
+      <div><b>台中文心</b><span>北屯區文心路四段 750 號 B1</span></div>
+      <div><b>台中豐原</b><span>豐原區三民路 65 號 5 樓</span></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>常見問題</h2>
+    <details><summary>可以當天租嗎？</summary><p>可以，先用 LINE 確認有沒有現貨，部分設備當天下訂當天取件。</p></details><details><summary>押金多少？</summary><p>依設備約 1,000～3,000 元，歸還時退還。</p></details><details><summary>不在台北台中可以租嗎？</summary><p>遊戲主機可以寄送到外縣市，其他設備請先詢問。</p></details><details><summary>活動可以送到現場嗎？</summary><p>可以配送和安裝，費用依地點另外報價。</p></details>
+  </div></section>
+
+  <section class="end"><div class="wrap">
+    <h2>燈關掉之前，先把設備訂好。</h2>
+    <p class="sub">LINE @965idpdc｜0958-967-922</p>
+    <a class="cta" href="https://line.me/R/ti/p/@965idpdc">加 LINE 預約</a>
+  </div></section>
+  <footer><div class="wrap">Gearly 裝備力｜宥實企業社 統編 95252639</div></footer>
+  <div class="bar"><a class="t" href="tel:0958967922">打電話</a><a class="l" href="https://line.me/R/ti/p/@965idpdc">LINE 預約</a></div>
+</main>
+
+<!-- ======================= C 價目板 ======================= -->
+<main class="demo" id="c">
+  <div class="wrap">
+    <div class="top"><b>Gearly</b><a href="https://line.me/R/ti/p/@965idpdc">LINE 預約</a></div>
+    <div class="hero">
+      <h1>筆電一天<br><span class="n">$1,080</span> 起</h1>
+      <p>投影機、PS5、音響、戶外電源也都能租。一天起租，最長半年，台北台中五個點取件。</p>
+      <div class="chips"><span>當天可取件</span><span>押金 1,000～3,000</span><span>外縣市可寄主機</span><span>Yaber 中部區代理</span></div>
+    </div>
+    <div class="board">
+      <div class="cell big"><img src="img/laptop.jpg" alt="" ><b>筆電</b><div class="p">$1,080<small>／天起</small></div><span>附充電器、滑鼠、攜帶包</span></div>
+      <div class="cell hot"><img src="img/projector.jpg" alt="" loading="lazy"><b>投影機</b><div class="p">洽詢</div><span>含布幕可一起租</span></div>
+      <div class="cell"><img src="img/ps5.jpg" alt="" loading="lazy"><b>PS5／Switch</b><div class="p">洽詢</div><span>可加租手把</span></div>
+      <div class="cell"><img src="img/speaker.jpg" alt="" loading="lazy"><b>音響麥克風</b><div class="p">洽詢</div><span>活動、派對</span></div>
+      <div class="cell"><img src="img/tent.jpg" alt="" loading="lazy"><b>戶外電源</b><div class="p">洽詢</div><span>露營、擺攤</span></div>
+      <div class="cell wide"><b>活動整套配送</b><div class="p">報價</div><span>送到現場、幫你架好</span></div>
+    </div>
+  </div>
+
+  <section><div class="wrap">
+    <h2>這些時候，租比買划算</h2>
+    <div class="pain"><p><b>只用一晚的投影機</b>尾牙、求婚只用一次，買一台之後就放著積灰塵。</p><p><b>筆電突然罷工</b>明天就要簡報，送修卻要等一個禮拜。</p><p><b>活動設備東拼西湊</b>投影、布幕、麥克風分三個地方借，少一條線就開不了場。</p></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>活動整套租，不用一樣一樣找</h2>
+    <div class="packs">
+      <div class="pack"><img src="img/hall.jpg" alt="" loading="lazy"><div><b>尾牙春酒</b><p>高亮度投影機、大布幕、無線麥克風</p><a href="https://line.me/R/ti/p/@965idpdc">問這套的價格</a></div></div>
+      <div class="pack"><img src="img/proposal.jpg" alt="" loading="lazy"><div><b>求婚驚喜</b><p>投影機、布幕、藍牙音響</p><a href="https://line.me/R/ti/p/@965idpdc">問這套的價格</a></div></div>
+      <div class="pack"><img src="img/tent.jpg" alt="" loading="lazy"><div><b>露營電影夜</b><p>微型投影機、戶外電源、掛式布幕</p><a href="https://line.me/R/ti/p/@965idpdc">問這套的價格</a></div></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>怎麼租</h2>
+    <div class="how">
+      <div><i>1</i><p><b>LINE 預約</b><span>說要租什麼、哪天用</span></p></div>
+      <div><i>2</i><p><b>到點取件</b><span>帶證件、付押金、現場試機</span></p></div>
+      <div><i>3</i><p><b>用完歸還</b><span>押金退還</span></p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="rate"><div class="p">5.0</div><div><div class="stars" aria-label="五顆星">★★★★★</div>BuzzDaily 31 則客人評價<br><a class="src" href="https://buzzdaily.tw/review/qdh2026060909/p/1">看全部評價</a></div></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>取件點</h2>
+    <table>
+      <tr><td>台北站前</td><td>中正區開封街一段 37 號 5 樓</td></tr>
+      <tr><td>台中公益</td><td>南屯區公益路二段 61 號 3 樓之 3</td></tr>
+      <tr><td>台中昌平</td><td>北屯區昌平路二段 69 號</td></tr>
+      <tr><td>台中文心</td><td>北屯區文心路四段 750 號 B1</td></tr>
+      <tr><td>台中豐原</td><td>豐原區三民路 65 號 5 樓</td></tr>
+    </table>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>常見問題</h2>
+    <details><summary>可以當天租嗎？</summary><p>可以，先用 LINE 確認有沒有現貨，部分設備當天下訂當天取件。</p></details><details><summary>押金多少？</summary><p>依設備約 1,000～3,000 元，歸還時退還。</p></details><details><summary>不在台北台中可以租嗎？</summary><p>遊戲主機可以寄送到外縣市，其他設備請先詢問。</p></details><details><summary>活動可以送到現場嗎？</summary><p>可以配送和安裝，費用依地點另外報價。</p></details>
+  </div></section>
+  <footer><div class="wrap">Gearly 裝備力｜宥實企業社 統編 95252639</div></footer>
+  <div class="bar"><a class="t" href="tel:0958967922">打電話</a><a class="l" href="https://line.me/R/ti/p/@965idpdc">LINE 預約</a></div>
+</main>
+
+<script>
+document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.switch button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('.demo').forEach(d=>d.classList.toggle('on',d.id===b.dataset.k));
+  scrollTo(0,0);
+});
+// 取件單：把選的東西帶進 LINE 對話框，客人只要按傳送
+aSend.onclick=e=>{e.preventDefault();
+  const t=`你好，我想租「${a1.value}」，${a2.value||'日期待定'} 使用，在${a3.value}取件。請問有貨嗎？`;
+  location.href='https://line.me/R/oaMessage/@965idpdc/?'+encodeURIComponent(t);};
+if(location.hash) document.querySelector('[data-k="'+location.hash.slice(1)+'"]')?.click();
+</script>
+</body>
+</html>
