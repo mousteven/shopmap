@@ -1,3 +1,8 @@
 bandeng/_raw/
 bandeng/資料盤點.md
 bandeng/板凳麵_提案demo_單檔.html
+_batch/
+_rec/
+*/_raw/
+*/資料盤點.md
+*/*_單檔.html
