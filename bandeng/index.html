@@ -109,7 +109,8 @@ section{padding:72px 0}
 
 /* 菜單 */
 #menu{background:#fff}
-.cats{position:sticky;top:45px;z-index:6;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:26px -20px 0;padding:10px 20px;border-bottom:1px solid var(--line);transition:top .3s}
+.catbar{position:sticky;top:45px;z-index:6;background:#fff;margin:26px -20px 0;border-bottom:1px solid var(--line)}   /* 不透明底：淡出時不會透出下面的價格 */
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
 .cats::-webkit-scrollbar{display:none}
 .cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--flour);color:#4b524e}
 .cats a.on{background:var(--green);color:#fff}
@@ -255,7 +256,8 @@ footer a{color:#cfd3cf}
   .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
   .album figure{flex-basis:30%}
   .album{margin:30px 0 0;padding:0}
-  .cats{margin:26px 0 0;padding:10px 0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
   .cards{grid-template-columns:repeat(4,1fr);gap:16px}
   .card.big img{aspect-ratio:2/1}
   .rows{columns:2;column-gap:56px}
@@ -351,7 +353,7 @@ footer a{color:#cfd3cf}
     <p class="ch"><i>03</i>菜單</p>
     <h2>今天吃什麼</h2>
     <p class="lead">麵類都能選寬麵、細麵或冬粉，加麵 20 元。有照片的是食記裡被點最多的。</p>
-    <nav class="cats" id="cats" aria-label="菜單分類"><a href="#c0">麵</a><a href="#c1">湯</a><a href="#c2">餅</a><a href="#c3">點心・飯</a><a href="#c4">小菜</a><a href="#c5">飲料</a></nav>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="菜單分類"><a href="#c0">麵</a><a href="#c1">湯</a><a href="#c2">餅</a><a href="#c3">點心・飯</a><a href="#c4">小菜</a><a href="#c5">飲料</a></nav></div>
     <div id="menuBody"><div class="cat" id="c0"><h3>麵<small>乾麵、湯麵</small></h3><div class="cards"><article class="card big"><figure><img src="img/beefsoup.jpg" alt="招牌牛肉麵" loading="lazy"><figcaption class="cr">2baby 食記</figcaption></figure>
        <div class="b"><h4><span>招牌牛肉麵<small> 炙燒牛五花</small><span class="tag">招牌</span></span><span class="num">160</span></h4><p>牛五花先上煎台炒香、再用噴槍炙燒，最後下牛肉湯。</p></div></article><article class="card"><figure><img src="img/ganmian.jpg" alt="板凳乾麵" loading="lazy"><figcaption class="cr">May 的 udn 部落格</figcaption></figure>
        <div class="b"><h4><span>板凳乾麵<span class="tag">招牌</span></span><span class="num">60</span></h4><p>手工麵配熬五小時以上的肉燥、高麗菜、韓式泡菜。</p></div></article><article class="card"><figure><img src="img/beefdry.jpg" alt="牛肉乾拌麵" loading="lazy"><figcaption class="cr">2baby 食記</figcaption></figure>
