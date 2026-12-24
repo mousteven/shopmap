@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>He&amp;She 百元美容｜提案設計稿（店家地圖 SHOP MAP）</title>
+<meta name="description" content="全國首創百元美容。100 元 20 分鐘：洗臉、去角質、開運修眉、刷低溫、敷臉。高雄、台南、南投草屯共 7 間門市，男女皆宜，不強迫推銷。">
+<meta name="theme-color" content="#C94F76">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"He&She 百元美容 鳳山南華店","telephone":"+886-928-686-861","address":{"@type":"PostalAddress","streetAddress":"南華路171號","addressLocality":"鳳山區","addressRegion":"高雄市","addressCountry":"TW"},"priceRange":"$"}</script>
+<style>
+:root{--ink:#2B2628;--rose:#C94F76;--rose-d:#A83A60;--blush:#F9E6EA;--skin:#FFF8F5;--mint:#7FC4BA;--mint-d:#2B7A70;--line:#EBDDDA;--mute:#756C6E;
+  --num:'Fraunces',Georgia,serif;--sans:'Noto Sans TC',-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:500 16.5px/1.75 var(--sans);color:var(--ink);background:var(--skin);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{font-weight:900;line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(28px,6.6vw,42px)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--num);font-style:italic;font-weight:600;font-variant-numeric:lining-nums}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.src{font-size:12.5px;color:var(--mute);margin-top:10px}
+figure{position:relative}
+figcaption.cr{position:absolute;right:7px;bottom:7px;font-size:10.5px;line-height:1.3;color:#fff;background:rgba(0,0,0,.45);padding:2px 6px;border-radius:5px}
+
+.demo{background:var(--ink);color:#eee3e5;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.demo b{color:#fff}
+
+.nav{background:var(--skin)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:38px;width:auto;background:#fff;border-radius:9px;padding:2px 4px}
+.brand b{font-size:17px;font-weight:900}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--ink)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#a59c9e}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--rose);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(255,248,245,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:700;color:#837a7c;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--rose);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+.more{display:none}
+
+section{padding:68px 0}
+.ch{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--rose-d);margin-bottom:10px}
+.ch::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--rose)}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#4d4547}
+
+/* 首屏：價目章就是招牌 */
+.hero{padding:0 0 40px;background:linear-gradient(var(--blush),var(--skin))}
+.stage{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;height:46svh;min-height:280px;max-height:560px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:34px;font-size:13px;color:#fff;background:rgba(43,38,40,.6);padding:3px 10px;border-radius:99px}
+.slide figcaption.cr{bottom:auto;top:10px}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:7px;z-index:3}
+.dots button{width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.6);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:#fff}
+.arrow{display:none}
+.heroText{position:relative;padding-top:26px}
+.badge{position:absolute;right:0;top:-58px;width:118px;height:118px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-content:center;text-align:center;box-shadow:0 0 0 6px var(--skin);z-index:4}
+.badge b{font:600 46px/1 var(--num);font-style:italic}
+.badge small{font-size:12.5px;font-weight:700;line-height:1.3}
+.heroText .k{font-size:14px;font-weight:700;color:var(--rose-d)}
+.heroText h1{font-size:clamp(36px,10vw,70px);margin-top:4px;max-width:9em}
+.heroText .sub{margin-top:12px;font-size:16px;color:#4d4547;max-width:28em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:99px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.rose{background:var(--rose);color:#fff}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.line{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.sm{height:40px;padding:0 16px;font-size:14.5px}
+.near{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.near p{font-size:14px;font-weight:700;color:var(--mute)}
+.near div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.near a{display:inline-flex;align-items:baseline;gap:6px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 15px;font-weight:700}
+.near a small{font-size:12.5px;color:var(--mute);font-weight:500}
+
+/* 品牌 */
+#story{background:#fff}
+.story{display:grid;gap:30px}
+.motto{font-size:clamp(22px,5.4vw,30px);font-weight:900;line-height:1.5;margin-top:16px;color:var(--rose-d)}
+.motto small{display:block;font-size:13.5px;font-weight:500;color:var(--mute);margin-top:4px}
+.quote2{margin-top:18px;padding:14px 16px;background:var(--blush);border-radius:14px;font-size:15.5px}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.brands span{font-size:13.5px;font-weight:700;border:1px solid var(--line);border-radius:8px;padding:3px 10px}
+.tl{list-style:none;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 22px 32px}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--rose)}
+.tl li:last-child{padding-bottom:0}
+.tl b{display:block;font:600 20px/1.3 var(--num);font-style:italic;color:var(--rose-d)}
+.tl h3{font-size:19px;margin:2px 0 4px}
+.tl p{font-size:15px;color:#5a5254}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 72%;scroll-snap-align:start;border-radius:16px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(43,38,40,.6);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 價目 */
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:700;text-decoration:none;padding:7px 15px;border-radius:99px;background:#fff;border:1px solid var(--line);color:#5a5254}
+.cats a.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.catsWrap{position:sticky;top:45px;z-index:6;background:#FFF8F5;margin:26px -20px 0;border-bottom:1px solid var(--line)}   /* 不透明底：淡出時不透出下面內容 */
+.catsWrap .cats{position:static}
+.cat{padding-top:30px;scroll-margin-top:110px}
+.cat h3{font-size:23px;display:flex;align-items:baseline;gap:10px}
+.cat h3 small{font-size:13.5px;font-weight:500;color:var(--mute)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .b{padding:11px 13px 15px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h4{font-size:16px;line-height:1.35;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h4 .num{font-size:24px;color:var(--rose-d);line-height:1;white-space:nowrap}
+.card h4 small,.code{font-size:12px;font-weight:700;color:var(--mute)}
+.card .t{font-size:12.5px;font-weight:700;color:var(--mint-d)}
+.card p{font-size:13.5px;line-height:1.6;color:#5f5759}
+.card.big{grid-column:span 2}
+.card.big img{aspect-ratio:16/9}
+.card.big h4{font-size:20px}
+.card.big h4 .num{font-size:34px}
+.tag{font-size:11px;font-weight:700;color:#fff;background:var(--rose);border-radius:5px;padding:1px 6px;margin-left:5px;vertical-align:2px;white-space:nowrap}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #e2d2d0;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13px;font-weight:500}
+.rows .m{font-size:13px;color:var(--mint-d);font-weight:700;white-space:nowrap}
+.rows .p{font:600 21px var(--num);font-style:italic;color:var(--rose-d);min-width:3.4em;text-align:right}
+.addon{font-size:13.5px;color:var(--mute);margin-top:8px}
+
+.order{margin-top:34px;background:var(--blush);border-radius:20px;padding:22px}
+.order h3{font-size:22px}
+.demoTag{display:inline-block;font-size:12px;font-weight:700;color:#7a4f00;background:#FFF1C9;border-radius:6px;padding:1px 8px;margin-left:6px;vertical-align:3px}
+.order form{display:grid;gap:12px;margin-top:14px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:700}
+.order input,.order select{font-size:16px;padding:11px 12px;border:1px solid #e0cdcc;border-radius:10px;background:#fff;width:100%}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .msg{display:none;background:#fff;border-radius:12px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+/* 流程 */
+#flow{background:var(--ink);color:#efe6e7}
+#flow h2{color:#fff}
+#flow .ch{color:var(--mint)}
+#flow .ch::before{background:var(--mint)}
+#flow .lead{color:#cfc4c6}
+.steps{list-style:none;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none;margin:28px -20px 0;padding:0 20px}
+.steps::-webkit-scrollbar{display:none}
+.steps li{flex:0 0 64%;scroll-snap-align:start}
+.steps figure{border-radius:16px;overflow:hidden}
+.steps img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.steps b{display:flex;align-items:baseline;gap:10px;margin-top:10px;font-size:18px}
+.steps b .num{font-size:30px;color:var(--mint);line-height:1}
+.steps p{font-size:14px;color:#cfc4c6;margin-top:2px}
+.steps li.cold b{color:var(--mint)}
+.timebar{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:#cfc4c6}
+.timebar::before{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--mint),var(--rose))}
+.patent{display:grid;gap:18px;margin-top:44px;background:#383234;border-radius:20px;padding:22px}
+.patent h3{font-size:22px;color:#fff}
+.patent p{font-size:15px;color:#d8cecf;margin-top:8px}
+.patent dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin-top:14px;font-size:14.5px}
+.patent dt{color:#a89ea0}
+.patent dd{color:#fff;font-weight:700}
+.patent figure{border-radius:12px;overflow:hidden;background:#fff;max-width:260px}
+.patent .note{font-size:12.5px;color:#a89ea0}
+.swabimg{border-radius:14px;overflow:hidden}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time{font:600 14px/1.2 var(--num);font-style:italic;color:#fff;background:var(--rose);border-radius:12px;padding:8px 10px;text-align:center;min-width:66px}
+.news time b{display:block;font-size:23px}
+.news h3{font-size:18px}
+.news p{font-size:15px;color:#5a5254;margin-top:2px}
+
+/* 評價 */
+#reviews{background:#fff}
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:3px solid var(--rose);padding:2px 0 2px 16px}
+.say q{font-size:19px;font-weight:900;line-height:1.6;quotes:"「" "」"}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.score div{background:var(--skin);border:1px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.score b{display:block;font:600 30px/1.1 var(--num);font-style:italic;color:var(--ink);margin-bottom:3px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:400 28px var(--num);color:var(--rose);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#5a5254;font-size:15.5px}
+
+/* 門市 */
+#stores{background:var(--blush)}
+.city{display:flex;gap:6px;margin-top:22px;flex-wrap:wrap}
+.city button{border:1.5px solid var(--ink);background:#fff;border-radius:99px;padding:6px 12px;font-size:15px;font-weight:700;cursor:pointer}
+.city button[aria-pressed=true]{background:var(--ink);color:#fff}
+.city button small{font-weight:500;margin-left:4px;opacity:.75}
+.visit{display:grid;gap:16px;margin-top:18px}
+.grp h3{font-size:18px;margin:18px 0 10px;color:var(--rose-d)}
+.grp:first-child h3{margin-top:0}
+.shops{display:grid;gap:12px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;scroll-margin-top:60px}
+.shop h4{font-size:18.5px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.shop h4 em{font-style:normal;font-size:12px;font-weight:700;color:var(--mint-d);border:1px solid currentColor;border-radius:6px;padding:0 6px}
+.shop .bn{font-size:12.5px;font-weight:700;color:var(--mute)}
+.shop .ad{font-size:15px;margin-top:6px}
+.shop .rt{font-size:13px;color:var(--mute)}
+.shop .rt b{font:600 16px var(--num);font-style:italic;color:var(--ink)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14.5px}
+.shop th{text-align:left;font-weight:700;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#5a5254}
+.shop td{font-variant-numeric:tabular-nums;font-weight:700;padding:4px 0}
+.shop tr.me th,.shop tr.me td{color:var(--rose-d)}
+.shop tr.me th::before{content:"今天 ";font-size:12px}
+.shop .off td{font-weight:500;color:#958b8d}
+.shop .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#efe4e2;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.mapNote{font-size:13px;color:var(--mute);margin-top:6px}
+
+footer{background:var(--ink);color:#bdb2b4;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#e7dcde}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #4a4244;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,248,245,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--rose);color:#fff;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .catsWrap .more{top:15px}
+  .tabs.end+.more,.cats.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{padding:44px 0 64px}
+  .heroGrid{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:center}
+  .heroGrid .stage{order:2;border-radius:28px;overflow:hidden}
+  .slide{height:min(68svh,600px);max-height:none}
+  .heroText{padding-top:0}
+  .badge{position:static;width:150px;height:150px;margin-bottom:18px;box-shadow:none}
+  .badge b{font-size:60px}
+  .arrow{display:grid;place-items:center;position:absolute;bottom:16px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:72px}.arrow.next{right:16px}
+  .dots{justify-content:flex-start;left:20px;bottom:30px}
+  .story{grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .album figure{flex-basis:31%}
+  .album{margin:34px 0 0;padding:0}
+  .catsWrap{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .catsWrap .cats{margin:0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .card.big img{aspect-ratio:2/1}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .order{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start;padding:30px}
+  .order form{margin-top:0}
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);margin:30px 0 0;padding:0}
+  .patent{grid-template-columns:1.3fr 1fr auto;align-items:center;padding:30px;gap:30px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:repeat(3,1fr);gap:28px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1.15fr 1fr;align-items:start}
+  .visit .mapcol{position:sticky;top:70px}
+  .visit .map{aspect-ratio:auto;height:520px}
+
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="demo"><b>提案設計稿</b>　店家地圖 SHOP MAP 為 He&amp;She 百元美容製作的提案範例，尚未經店家授權，非 He&amp;She 官方網站；圖文版權屬原作者。</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="He&amp;She"><b>百元美容</b></a>
+    <span class="pill" id="pill"><i></i><span>7 間門市</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">品牌</a><a href="#menu">價目</a><a href="#flow">流程</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#stores">門市</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="heroGrid wrap">
+    <div class="stage">
+      <div class="slides" id="slides" aria-roledescription="輪播" aria-label="門市照片，可以左右滑">
+        <figure class="slide"><img src="img/hero1.jpg" alt="He&amp;She 拱形門面，粉紅招牌寫著全國首創百元美容" style="object-position:50% 40%"><p>粉紅招牌就是 He&amp;She</p><figcaption class="cr">He&amp;She 官網</figcaption></figure>
+        <figure class="slide"><img src="img/hero3.jpg" alt="美容師用冒著冷霧的低溫棉棒輕刷顧客鼻翼" loading="lazy"><p>刷低溫：冒冷霧的棉棒</p><figcaption class="cr">He&amp;She 官網</figcaption></figure>
+        <figure class="slide"><img src="img/hero2.jpg" alt="鳳山南華店的招牌與騎樓" loading="lazy"><p>鳳山南華店，全家後半段</p><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+        <figure class="slide"><img src="img/hero4.jpg" alt="美容師為躺著的顧客做臉" loading="lazy"><p>躺下來，20 分鐘</p><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+        <figure class="slide"><img src="img/hero5.jpg" alt="店內一排美容床，用簾子隔開" loading="lazy"><p>店內的美容床</p><figcaption class="cr">泰瑞莎異想世界</figcaption></figure>
+        <figure class="slide"><img src="img/hero6.jpg" alt="玻璃門上貼著 He&amp;She 100 元圓形標誌" loading="lazy"><p>門上那顆 100</p><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+      </div>
+      <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+      <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button><button aria-label="第 6 張"></button></div>
+    </div>
+    <div class="heroText">
+      <p class="badge" aria-label="100 元 20 分快速美麗"><b>100</b><small>元<br>20 分快速美麗</small></p>
+      <p class="k">全國首創百元美容　清粉刺專家</p>
+      <h1>好氣色，<br>決定好運氣。</h1>
+      <p class="sub">洗臉、去角質、開運修眉、刷低溫、敷臉，20 分鐘 100 元。男生女生都能來，店裡不強迫推銷。</p>
+      <div class="cta">
+        <a class="btn rose" href="#stores">找門市預約</a>
+        <a class="btn line" href="#menu">看價目表</a>
+      </div>
+      <div class="near">
+        <p>你在哪一區？</p>
+        <div><a href="#city-kh">高雄<small>5 間</small></a><a href="#city-tn">台南<small>1 間</small></a><a href="#city-nt">南投草屯<small>1 間</small></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story" data-ch="品牌">
+  <div class="wrap story">
+    <div>
+      <p class="ch">品牌</p>
+      <h2>做臉，像去剪頭髮<br>一樣平常。</h2>
+      <p class="motto">「清粉刺就像日常洗頭一樣重要。」<small>— He&amp;She 店家介紹頁</small></p>
+      <p class="lead">店名的意思很直接：He 跟 She 都能來。品牌把自己定位在「毛孔深層清潔」，秉持平價、親民、專業，堅持親切、無壓力的服務，不強迫推銷。</p>
+      <p class="quote2">創辦人美琪（Maggie）是 He&amp;She 的創辦人暨教育總監，官網寫她有 36 年專業美容教育經驗。</p>
+      <div class="brands" aria-label="同一個組織的三個品牌"><span>He&amp;She 百元美容</span><span>M Spa 專業皮膚管理</span><span>MM BEAUTY</span></div>
+    </div>
+    <ol class="tl">
+      <li><b>1987</b><h3>鳳山第一家之美 M SPA</h3><p>創辦人在家鄉鳳山開了第一家店，就是現在的光榮總店。（泰瑞莎異想世界食記，2024）</p></li>
+      <li><b>2020</b><h3>第一間 He&amp;She 在南華路</h3><p>想給忙碌的人一個快速、省錢的選擇，在之美附近開了鳳山南華店。（店內牆面，阿捷的打飯班食記，2023）</p></li>
+      <li><b>2022</b><h3>台灣新型專利 M635467</h3><p>「低溫拔除構件套組」申請 2022-09-01，公告 2022-12-11，創作人賴美琪。</p></li>
+      <li><b>2026</b><h3>馬來西亞專利</h3><p>同一個創作以台灣案為優先權，在馬來西亞取得 MY-213623-A，2026-05-07 核准。</p></li>
+      <li><b>現在</b><h3>7 間門市</h3><p>高雄 5 間、台南 1 間、南投草屯 1 間，直營與加盟都有。</p></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="相簿，可以左右滑">
+      <figure><img src="img/wall.jpg" alt="店內牆面寫著一個對美有著30年堅持的女生 Maggie" loading="lazy"><p>店裡那面牆</p><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+      <figure><img src="img/counter.jpg" alt="櫃台諮詢區" loading="lazy"><p>先在櫃台聊聊</p><figcaption class="cr">泰瑞莎異想世界</figcaption></figure>
+      <figure><img src="img/room.jpg" alt="包廂裡的美容床" loading="lazy"><p>也有包廂</p><figcaption class="cr">泰瑞莎異想世界</figcaption></figure>
+      <figure><img src="img/pricewall.jpg" alt="牆上的課程價目表" loading="lazy"><p>價目寫在牆上</p><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+      <figure><img src="img/products.jpg" alt="店裡使用的保養品" loading="lazy"><p>店裡用的保養品</p><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+      <figure><img src="img/nanhua.jpg" alt="鳳山南華店門口招牌" loading="lazy"><p>鳳山南華店</p><figcaption class="cr">He&amp;She 官網</figcaption></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="menu" data-ch="價目">
+  <div class="wrap">
+    <p class="ch">價目</p>
+    <h2>先挑時間，再挑項目</h2>
+    <p class="lead">最短 10 分鐘、最便宜 100 元。每一項都寫了要多久，下班前、接小孩前都排得進去。</p>
+    <div class="catsWrap">
+      <nav class="cats" id="cats" aria-label="價目分類"><a href="#c0">套餐</a><a href="#c1">快速美麗</a><a href="#c2">清粉刺</a><a href="#c3">臉部按摩・導入</a><a href="#c4">舒壓</a><a href="#c5">兒童</a></nav>
+      <button class="more" id="moreCats" aria-label="看更多分類">›</button>
+    </div>
+
+    <div class="cat" id="c0"><h3>套餐<small>一次做好幾項</small></h3>
+      <div class="cards">
+        <article class="card big"><figure><img src="img/set1.jpg" alt="顧客閉眼躺著敷臉" loading="lazy"><figcaption class="cr">泰瑞莎異想世界</figcaption></figure>
+          <div class="b"><span class="t">70 分鐘</span><h4><span>套餐特惠組一<span class="tag">特價</span></span><span class="num">999</span></h4><p>全臉無痛清粉刺＋臉部緊緻循環按摩＋眼部舒壓＋保濕嫩白導入。</p></div></article>
+        <article class="card big"><figure><img src="img/set2.jpg" alt="美容師為男性顧客按摩臉部" loading="lazy"><figcaption class="cr">泰瑞莎異想世界</figcaption></figure>
+          <div class="b"><span class="t">40 分鐘</span><h4><span>套餐特惠組二<span class="tag">特價</span></span><span class="num">798</span></h4><p>頭部舒壓＋肩頸精油按摩，久坐、低頭整天的人來放鬆。</p></div></article>
+      </div>
+    </div>
+
+    <div class="cat" id="c1"><h3>快速美麗<small>品牌的招牌</small></h3>
+      <div class="cards">
+        <article class="card big"><figure><img src="img/quick.jpg" alt="美容師用冒冷霧的低溫棉棒刷顧客臉部" loading="lazy"><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+          <div class="b"><span class="t">20 分鐘</span><h4><span><span class="code">A</span> 快速美麗<span class="tag">招牌</span></span><span class="num">100</span></h4><p>洗臉 → 去角質 → 開運修眉 → 刷低溫 → 敷臉，五個步驟一次做完。下面「流程」那章有每一步的照片。</p></div></article>
+      </div>
+    </div>
+
+    <div class="cat" id="c2"><h3>清粉刺</h3>
+      <div class="cards">
+        <article class="card big"><figure><img src="img/pore.jpg" alt="顧客臉上敷著黑色面膜" loading="lazy"><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+          <div class="b"><span class="t">50 分鐘</span><h4><span><span class="code">C</span> 專利無痛清粉刺<span class="tag">專利</span></span><span class="num">399</span></h4><p>洗臉、開運修眉、刷低溫之後，敷上面膜再整片撕下，店家叫它「毛孔大掃除」。用的工具有台灣新型專利 M635467。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n"><span class="code">B</span> 快捷無痛清粉刺<small>趕時間的短版</small></span><span class="m">30 分</span><span class="p">299</span></li>
+        <li><span class="n"><span class="code">C1</span> 精緻無痛清粉刺<small>做得更細的長版</small></span><span class="m">60 分</span><span class="p">599</span></li>
+        <li><span class="n"><span class="code">D</span> 全臉手工清粉刺<small>美容師手工清</small></span><span class="m">50 分</span><span class="p">599</span></li>
+        <li><span class="n"><span class="code">D1</span> 局部手工清粉刺<small>只清鼻頭或一小區</small></span><span class="m">10 分</span><span class="p">200–300</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c3"><h3>臉部按摩・導入</h3>
+      <div class="cards">
+        <article class="card"><figure><img src="img/massage.jpg" alt="美容師用手指按摩顧客臉部" loading="lazy"><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+          <div class="b"><span class="t">20 分鐘</span><h4><span><span class="code">E</span> 臉部能量開運按摩</span><span class="num">399</span></h4><p>只按摩、不敷臉。</p></div></article>
+        <article class="card"><figure><img src="img/mist.jpg" alt="美容師幫顧客做保濕導入" loading="lazy"><figcaption class="cr">阿捷的打飯班</figcaption></figure>
+          <div class="b"><span class="t">10 分鐘</span><h4><span><span class="code">G</span> 保濕嫩白導入</span><span class="num">199</span></h4><p>清完粉刺最常加點的一項。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n"><span class="code">F</span> 臉部緊緻循環按摩</span><span class="m">50 分</span><span class="p">599</span></li>
+        <li><span class="n"><span class="code">G1</span> 保濕導入＋六大穴位按摩</span><span class="m">10 分</span><span class="p">499</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c4"><h3>舒壓<small>一次只放鬆一個部位</small></h3>
+      <ul class="rows">
+        <li><span class="n"><span class="code">H</span> 眼部舒壓</span><span class="m">20 分</span><span class="p">399</span></li>
+        <li><span class="n"><span class="code">I</span> 頭部舒壓</span><span class="m">20 分</span><span class="p">399</span></li>
+        <li><span class="n"><span class="code">J</span> 肩頸舒壓</span><span class="m">20 分</span><span class="p">399</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c5"><h3>兒童</h3>
+      <div class="cards">
+        <article class="card big"><figure><img src="img/kids.jpg" alt="兩位貼著鼻貼的小朋友，美容師為顧客按壓眼周與肩頸" loading="lazy"><figcaption class="cr">He&amp;She 官網</figcaption></figure>
+          <div class="b"><span class="t">20 分鐘</span><h4><span><span class="code">K</span> 兒童活力</span><span class="num">299</span></h4><p>眼部＋頭部放鬆，店家說是給「小小低頭族」的。</p></div></article>
+      </div>
+    </div>
+    <p class="src">價目依 He&amp;She 官方價目表（heshe.tw，2026/12 擷取）。價格以現場公告為準，各分店可能略有不同。</p>
+
+    <div class="order" id="order">
+      <div>
+        <h3>線上預約<span class="demoTag">示範功能</span></h3>
+        <p class="lead" style="font-size:15.5px">選門市、選項目、選時間。送出後由那間門市的美容師回覆確認。</p>
+      </div>
+      <form id="orderForm">
+        <div class="two">
+          <label>門市<select name="shop" required><option value="">請選擇</option><option>鳳山南華店</option><option>鳳山光榮總店（M Spa）</option><option>左營榮總店</option><option>小港店</option><option>仁武店（MM BEAUTY）</option><option>台南金華店</option><option>南投草屯店</option></select></label>
+          <label>項目<select name="item" required><option value="">請選擇</option><option>A 快速美麗 20 分 100 元</option><option>C 專利無痛清粉刺 50 分 399 元</option><option>套餐特惠組一 70 分 999 元</option><option>套餐特惠組二 40 分 798 元</option><option>其他（到店再決定）</option></select></label>
+        </div>
+        <div class="two">
+          <label>想約的時間<input name="when" required placeholder="例：週六下午 2 點"></label>
+          <label>幾位<input name="qty" inputmode="numeric" placeholder="例：2"></label>
+        </div>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <button class="btn ink" type="submit">送出預約</button>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="flow" data-ch="流程">
+  <div class="wrap">
+    <p class="ch">流程</p>
+    <h2>100 元的 20 分鐘，<br>做了這五件事</h2>
+    <p class="lead">照片是店家官網上的示範。第四步刷低溫，就是那支會冒冷霧的棉棒。</p>
+    <ol class="steps" aria-label="快速美麗五個步驟，可以左右滑">
+      <li><figure><img src="img/st1.jpg" alt="美容師用化妝棉為男性顧客洗臉" loading="lazy"><figcaption class="cr">He&amp;She 官網</figcaption></figure><b><span class="num">1</span>洗臉</b><p>先把臉上的髒汙清掉。</p></li>
+      <li><figure><img src="img/st2.jpg" alt="美容師用化妝棉為顧客去角質" loading="lazy"><figcaption class="cr">He&amp;She 官網</figcaption></figure><b><span class="num">2</span>去角質</b><p>用化妝棉輕輕帶過。</p></li>
+      <li><figure><img src="img/st3.jpg" alt="美容師為顧客修眉" loading="lazy"><figcaption class="cr">He&amp;She 官網</figcaption></figure><b><span class="num">3</span>開運修眉</b><p>把雜毛修掉，整張臉看起來清爽。</p></li>
+      <li class="cold"><figure><img src="img/hero3.jpg" alt="低溫棉棒輕刷鼻翼，冒出白色冷霧" loading="lazy"><figcaption class="cr">He&amp;She 官網</figcaption></figure><b><span class="num">4</span>刷低溫</b><p>冰冰涼涼的棉棒刷過臉，帶走卡粉和髒汙。</p></li>
+      <li><figure><img src="img/st5.jpg" alt="美容師用刷子為顧客塗上白色面膜" loading="lazy"><figcaption class="cr">He&amp;She 官網</figcaption></figure><b><span class="num">5</span>敷臉</b><p>最後敷上面膜，躺著休息一下。</p></li>
+    </ol>
+    <p class="timebar">約 20 分鐘</p>
+
+    <div class="patent">
+      <div>
+        <h3>「專利」指的是哪一個？</h3>
+        <p>He&amp;She 說的專利，是創辦人賴美琪的「低溫拔除構件套組」：一支前端吸附低溫液體的棒子，加上一片黏貼件。新型專利保護的是這套工具的構造。</p>
+        <dl><dt>台灣</dt><dd>新型專利 TW M635467 U</dd><dt>公告</dt><dd>2022-12-11（申請案號 111209503）</dd><dt>馬來西亞</dt><dd>MY-213623-A，2026-05-07 核准</dd></dl>
+        <p class="note">官網註明：說明書對技術目的的描述，不代表對個別使用結果的無痛保證。專利資料可在 Google Patents 查詢 TWM635467U。</p>
+      </div>
+      <figure class="swabimg"><img src="img/swab.jpg" alt="神奇棉棒介紹圖：日本引進獨家低溫氮氣技術" loading="lazy"><figcaption class="cr">He&amp;She 官網</figcaption></figure>
+      <figure><img src="img/patent.jpg" alt="台灣新型專利 M635467 公告資料遮蔽版" loading="lazy"><figcaption class="cr">He&amp;She 官網（遮蔽版）</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="消息">
+  <div class="wrap">
+    <p class="ch">最新消息</p>
+    <h2>最近的事</h2>
+    <div class="news">
+      <article><time datetime="2026-08-20">2026<b>8/20</b></time><div><h3>momo 買得到電子票券</h3><p>20 分鐘快速美容 3 堂券 299 元、臉部舒壓 40 分鐘券 599 元、毛孔深層清潔雙人券 1,499 元。使用期限到 2027/8/31，要提前一天預約。</p></div></article>
+      <article><time datetime="2026-05-07">2026<b>5/7</b></time><div><h3>馬來西亞專利核准</h3><p>低溫拔除構件套組取得馬來西亞專利 MY-213623-A，台灣、馬來西亞兩國都有。</p></div></article>
+      <article><time datetime="2025-12-12">2025<b>12/12</b></time><div><h3>台南金華店加入</h3><p>台南南區金華路商圈的新據點，地址：金華路二段 15 巷 20 號。</p></div></article>
+    </div>
+    <p class="src">出處：momo 購物網商品頁；He&amp;She 官網專利頁；MM Beauty 粉絲專頁 2025/12/12 貼文。</p>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價">
+  <div class="wrap">
+    <p class="ch">評價</p>
+    <h2>做過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>我的感覺是非常放鬆且無壓力的</q><cite>阿捷的打飯班，2023/11　<a href="https://ajay.com.tw/heandshe/" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>重點店裡不推銷這個超可以</q><cite>泰瑞莎異想世界，2024/02　<a href="https://taitai.com.tw/heshe-morpage-kaohsiung/" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>價格平價，時間短，可以隨意安排在任何零碎的時間</q><cite>姐妹淘，2023/01　<a href="https://ww.bosomgirl.com/2023/01/heshe.html" target="_blank" rel="noopener">原文</a></cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>5.0</b>鳳山南華店<br>Google 769 則</div>
+      <div><b>5.0</b>左營榮總店<br>Google 400 則</div>
+      <div><b>5.0</b>南投草屯店<br>Google 84 則</div>
+      <div><b>5.0</b>仁武店<br>Google 67 則</div>
+      <div><b>5.0</b>台南金華店<br>Google 24 則</div>
+      <div><b>5.0</b>小港店<br>Google 23 則</div>
+    </div>
+    <p class="src">Google 地圖評分，2026/12/24 查詢。鳳山南華店粉絲專頁另有 100% 推薦（47 則）。</p>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答">
+  <div class="wrap">
+    <p class="ch">常見問題</p>
+    <h2>第一次去之前</h2>
+    <div class="faq">
+      <details><summary>真的 100 元嗎？包含什麼？</summary><p>「A 快速美麗」20 分鐘 100 元：洗臉、去角質、開運修眉、刷低溫、敷臉。價格以現場公告為準，各分店可能略有不同。</p></details>
+      <details><summary>男生可以去嗎？</summary><p>可以，店家寫的是「男女皆宜」。食記也提到店裡男性客人的比例很高。</p></details>
+      <details><summary>會被推銷嗎？</summary><p>店家公開寫的是「堅持親切、無壓力的服務理念，不強迫推銷」。</p></details>
+      <details><summary>「專利」是什麼意思？</summary><p>指的是創辦人的「低溫拔除構件套組」，台灣新型專利 M635467（2022-12-11 公告），也有馬來西亞專利。保護的是工具構造。</p></details>
+      <details><summary>要先預約嗎？</summary><p>建議先打電話或加該門市的 LINE。食記提到週末客人多，先約比較不用等。</p></details>
+      <details><summary>小朋友可以做嗎？</summary><p>有「K 兒童活力」，20 分鐘 299 元，眼部和頭部放鬆。</p></details>
+      <details><summary>momo 買的票券怎麼用？</summary><p>依票券說明，要提前一天用電話 0928-686-861 或 LINE 預約，到指定門市使用。</p></details>
+      <details><summary>想學這套技術可以嗎？</summary><p>可以。官網有 999 元、約 2.5 小時的清粉刺創業體驗課，報名專線 0928-686-861。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="stores" data-ch="門市">
+  <div class="wrap">
+    <p class="ch">門市</p>
+    <h2>7 間門市，挑近的去</h2>
+    <p class="lead">選你在的地方，看那幾間的地址、電話、今天營業到幾點。</p>
+    <div class="city" id="city" role="group" aria-label="依縣市篩選" hidden><button aria-pressed="true" data-c="all">全部<small>7</small></button><button aria-pressed="false" data-c="kh">高雄<small>5</small></button><button aria-pressed="false" data-c="tn">台南<small>1</small></button><button aria-pressed="false" data-c="nt">南投<small>1</small></button></div>
+    <div class="visit">
+      <div>
+        <div class="grp" id="city-kh" data-c="kh"><h3>高雄</h3><div class="shops">
+          <article class="shop" data-h="570-1080 600-1200 600-1200 600-1200 600-1200 600-1200 570-1080" data-q="He&amp;She 鳳山南華店 高雄市鳳山區南華路171號">
+            <h4>鳳山南華店 <em>直營</em> <span class="pill"><i></i><span>營業時間</span></span></h4>
+            <p class="bn">He&amp;She 百元美容　第一間 He&amp;She</p>
+            <p class="ad">830 高雄市鳳山區南華路 171 號（全家後半段）</p>
+            <p class="rt">Google <b>5.0</b>（769 則）</p>
+            <table><tr data-d="1,2,3,4,5"><th>週一～五</th><td>10:00–20:00</td></tr><tr data-d="6,0"><th>週六、日</th><td>09:30–18:00</td></tr></table>
+            <div class="acts"><a class="btn rose sm" href="tel:0928686861">0928-686-861</a><a class="btn line sm" href="https://lihi1.me/YrlJ7" target="_blank" rel="noopener">加 LINE</a><a class="btn line sm go" href="https://www.google.com/maps/search/?api=1&amp;query=He%26She%20%E9%B3%B3%E5%B1%B1%E5%8D%97%E8%8F%AF%E5%BA%97%20%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E5%8D%97%E8%8F%AF%E8%B7%AF171%E8%99%9F" target="_blank" rel="noopener">導航</a></div>
+          </article>
+          <article class="shop" data-q="之美 M Spa 高雄市鳳山區光榮街13號">
+            <h4>鳳山光榮總店</h4>
+            <p class="bn">M Spa 專業皮膚管理　1987 年的第一家店</p>
+            <p class="ad">830 高雄市鳳山區光榮街 13 號</p>
+            <table><tr class="off"><th>營業時間</th><td>請先來電確認</td></tr></table>
+            <div class="acts"><a class="btn rose sm" href="tel:0928686861">0928-686-861</a><a class="btn line sm" href="https://lihi1.me/Kaw5y" target="_blank" rel="noopener">加 LINE</a><a class="btn line sm go" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E5%85%89%E6%A6%AE%E8%A1%9713%E8%99%9F" target="_blank" rel="noopener">導航</a></div>
+          </article>
+          <article class="shop" data-h="570-1140 x 600-1170 600-1170 600-1170 600-1170 600-1170" data-q="He&amp;she 百元美容 左營店 高雄市左營區榮總路452號">
+            <h4>左營榮總店 <em>直營</em> <span class="pill"><i></i><span>營業時間</span></span></h4>
+            <p class="bn">He&amp;She 百元美容</p>
+            <p class="ad">813 高雄市左營區榮總路 452 號</p>
+            <p class="rt">Google <b>5.0</b>（400 則）</p>
+            <table><tr data-d="2,3,4,5,6"><th>週二～六</th><td>10:00–19:30</td></tr><tr data-d="0"><th>週日</th><td>09:30–19:00</td></tr><tr data-d="1" class="off"><th>週一</th><td>公休</td></tr></table>
+            <div class="acts"><a class="btn rose sm" href="tel:0928686861">0928-686-861</a><a class="btn line sm go" href="https://www.google.com/maps/search/?api=1&amp;query=He%26she%20%E7%99%BE%E5%85%83%E7%BE%8E%E5%AE%B9%20%E5%B7%A6%E7%87%9F%E5%BA%97%20%E6%A6%AE%E7%B8%BD%E8%B7%AF452%E8%99%9F" target="_blank" rel="noopener">導航</a></div>
+          </article>
+          <article class="shop" data-h="600-1140 x 600-1140 600-1140 600-1140 600-1140 600-1140" data-q="He&amp;She 百元美容小港加盟店 高雄市小港區山明路116號">
+            <h4>小港店 <em>加盟</em> <span class="pill"><i></i><span>營業時間</span></span></h4>
+            <p class="bn">He&amp;She 百元美容</p>
+            <p class="ad">812 高雄市小港區山明路 116 號 1 樓</p>
+            <p class="rt">Google <b>5.0</b>（23 則）</p>
+            <table><tr data-d="2,3,4,5,6,0"><th>週二～日</th><td>10:00–19:00</td></tr><tr data-d="1" class="off"><th>週一</th><td>公休</td></tr></table>
+            <div class="acts"><a class="btn rose sm" href="tel:0986626399">0986-626-399</a><a class="btn line sm" href="https://supr.link/dxFgF" target="_blank" rel="noopener">加 LINE</a><a class="btn line sm go" href="https://www.google.com/maps/search/?api=1&amp;query=He%26She%20%E7%99%BE%E5%85%83%E7%BE%8E%E5%AE%B9%20%E5%B0%8F%E6%B8%AF%20%E5%B1%B1%E6%98%8E%E8%B7%AF116%E8%99%9F" target="_blank" rel="noopener">導航</a></div>
+          </article>
+          <article class="shop" data-h="x 600-1140 600-1140 600-1140 600-1140 600-1140 600-1140" data-q="MM Beauty 百元美容 仁武店 高雄市仁武區八德東路151號">
+            <h4>仁武店 <em>加盟</em> <span class="pill"><i></i><span>營業時間</span></span></h4>
+            <p class="bn">MM BEAUTY 百元美容</p>
+            <p class="ad">814 高雄市仁武區八德東路 151 號</p>
+            <p class="rt">Google <b>5.0</b>（67 則）</p>
+            <table><tr data-d="1,2,3,4,5,6"><th>週一～六</th><td>10:00–19:00</td></tr><tr data-d="0" class="off"><th>週日</th><td>公休</td></tr></table>
+            <div class="acts"><a class="btn rose sm" href="tel:0908009531">0908-009-531</a><a class="btn line sm" href="https://lin.ee/ZSUVnqN" target="_blank" rel="noopener">加 LINE</a><a class="btn line sm go" href="https://www.google.com/maps/search/?api=1&amp;query=MM%20Beauty%20%E7%99%BE%E5%85%83%E7%BE%8E%E5%AE%B9%20%E4%BB%81%E6%AD%A6%E5%BA%97" target="_blank" rel="noopener">導航</a></div>
+          </article>
+        </div></div>
+        <div class="grp" id="city-tn" data-c="tn"><h3>台南</h3><div class="shops">
+          <article class="shop" data-h="x x 660-1140 660-1140 660-1140 660-1140 600-1080" data-q="He&amp;She 全國首創百元美容 台南金華店 臺南市南區金華路二段15巷20號">
+            <h4>台南金華店 <em>加盟</em> <span class="pill"><i></i><span>營業時間</span></span></h4>
+            <p class="bn">He&amp;She 百元美容</p>
+            <p class="ad">702 臺南市南區金華路二段 15 巷 20 號</p>
+            <p class="rt">Google <b>5.0</b>（24 則）</p>
+            <table><tr data-d="2,3,4,5"><th>週二～五</th><td>11:00–19:00</td></tr><tr data-d="6"><th>週六</th><td>10:00–18:00</td></tr><tr data-d="0,1" class="off"><th>週日、一</th><td>公休</td></tr></table>
+            <div class="acts"><a class="btn rose sm" href="tel:0908878569">0908-878-569</a><a class="btn line sm" href="https://supr.link/v1Smu" target="_blank" rel="noopener">加 LINE</a><a class="btn line sm go" href="https://www.google.com/maps/search/?api=1&amp;query=He%26She%20%E5%8F%B0%E5%8D%97%E9%87%91%E8%8F%AF%E5%BA%97%20%E9%87%91%E8%8F%AF%E8%B7%AF%E4%BA%8C%E6%AE%B515%E5%B7%B720%E8%99%9F" target="_blank" rel="noopener">導航</a></div>
+          </article>
+        </div></div>
+        <div class="grp" id="city-nt" data-c="nt"><h3>南投</h3><div class="shops">
+          <article class="shop" data-h="600-1200 600-1200 600-1200 600-1200 600-1200 600-1200 600-1200" data-q="He&amp;She 全國首創百元美容 草屯店 南投縣草屯鎮中正路587-8號">
+            <h4>南投草屯店 <em>加盟</em> <span class="pill"><i></i><span>營業時間</span></span></h4>
+            <p class="bn">He&amp;She 百元美容</p>
+            <p class="ad">542 南投縣草屯鎮中正路 587-8 號</p>
+            <p class="rt">Google <b>5.0</b>（84 則）</p>
+            <table><tr data-d="0,1,2,3,4,5,6"><th>每天</th><td>10:00–20:00</td></tr></table>
+            <div class="acts"><a class="btn rose sm" href="tel:0919508812">0919-508-812</a><a class="btn line sm" href="https://lihi1.me/nqcfd" target="_blank" rel="noopener">加 LINE</a><a class="btn line sm go" href="https://www.google.com/maps/search/?api=1&amp;query=He%26She%20%E7%99%BE%E5%85%83%E7%BE%8E%E5%AE%B9%20%E8%8D%89%E5%B1%AF%E5%BA%97%20%E4%B8%AD%E6%AD%A3%E8%B7%AF587-8%E8%99%9F" target="_blank" rel="noopener">導航</a></div>
+          </article>
+        </div></div>
+      </div>
+      <div class="mapcol">
+        <div class="map"><iframe id="map" title="門市地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=He%26She%20%E9%B3%B3%E5%B1%B1%E5%8D%97%E8%8F%AF%E5%BA%97%20%E9%AB%98%E9%9B%84%E5%B8%82%E9%B3%B3%E5%B1%B1%E5%8D%80%E5%8D%97%E8%8F%AF%E8%B7%AF171%E8%99%9F&amp;z=16&amp;output=embed"></iframe></div>
+        <p class="mapNote" id="mapNote">地圖：鳳山南華店。點門市卡片就換成那一間。</p>
+      </div>
+    </div>
+    <p class="src">地址依 He&amp;She 官網全省門市頁；電話、營業時間、評分依各門市 Google 商家資料（2026/12/24）。實際以店家公告為準。光榮總店的營業時間查不到最新資料。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="He&amp;She"><b>百元美容</b></a>
+    <div class="cols">
+      <div><h4>門市</h4>高雄 5 間（鳳山南華、鳳山光榮、左營、小港、仁武）、台南金華、南投草屯。<br>官方門市列表：<a href="https://heshe.tw/stores" target="_blank" rel="noopener">heshe.tw/stores</a></div>
+      <div><h4>預約／課程專線</h4><a href="tel:0928686861">0928-686-861</a></div>
+      <div><h4>粉絲專頁</h4><a href="https://www.facebook.com/heshe1314/" target="_blank" rel="noopener">鳳山南華店</a>　<a href="https://www.facebook.com/heshetainan/" target="_blank" rel="noopener">台南金華店</a>　<a href="https://www.facebook.com/mmbeauty.tw/" target="_blank" rel="noopener">MM Beauty</a><br><a href="https://www.instagram.com/heshe1314/" target="_blank" rel="noopener">Instagram @heshe1314</a></div>
+    </div>
+    <p class="credit">本頁為店家地圖 SHOP MAP 為 He&amp;She 百元美容製作的提案範例，尚未經店家授權，非官方網站。<br>
+    照片與引文出處：He&amp;She 官網（heshe.tw）；阿捷的打飯班（ajay.com.tw）；泰瑞莎異想世界（taitai.com.tw）；姐妹淘（bosomgirl.com）。版權屬原作者，正式上線前會全部換成店家提供的照片。<br>
+    提案製作：店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn rose" href="tel:0928686861">打電話預約</a>
+  <a class="btn ink" href="#stores">選門市導航</a>
+</nav>
+
+<script>
+// ── 預約單：示範，不會真的送出
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '這是示範畫面，資料沒有送出。正式上線後，這張單會直接傳到你選的那間門市的 LINE，美容師會回覆確認時間。<br>現在要約請直接打 <a href="tel:0928686861">0928-686-861</a>，或到下面「門市」加那間的 LINE。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播：手指左右滑、桌機箭頭、每 5 秒換一張，碰過就停
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+
+// ── 各門市營業狀態（台灣時間）：data-h 是週日到週六，每天「開-收」分鐘數，x＝公休
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(); let openN = 0;
+  document.querySelectorAll('.shop[data-h]').forEach(s => {
+    const H = s.dataset.h.split(' ').map(v => v === 'x' ? null : v.split('-').map(Number)), d = H[t.day];
+    const open = d && t.min >= d[0] && t.min < d[1];
+    let label;
+    if (open) { label = `營業時段　${hm(d[1])} 收`; openN++; }
+    else if (d && t.min < d[0]) label = `休息中　${hm(d[0])} 開`;
+    else { let k = t.day, c = 0; do { k = (k + 1) % 7; c++; } while (!H[k] && c < 7);
+      label = `${d ? '已打烊' : '今天公休'}　${c === 1 ? '明天' : '週' + '日一二三四五六'[k]} ${hm(H[k][0])} 開`; }
+    const p = s.querySelector('.pill'); p.classList.toggle('on', open); p.lastElementChild.textContent = label;
+    s.querySelectorAll('tr[data-d]').forEach(r => r.classList.toggle('me', r.dataset.d.split(',').includes(String(t.day))));
+  });
+  const P = document.getElementById('pill'); P.classList.toggle('on', openN > 0);
+  P.lastElementChild.textContent = openN ? `${openN} 間在營業時段` : '目前都在休息';
+}
+status(); setInterval(status, 60000);
+
+// ── 門市：依縣市篩選（沒有程式時全部顯示）；點卡片換地圖
+const city = document.getElementById('city'), grps = [...document.querySelectorAll('.grp')];
+city.hidden = false;
+const pick = c => { city.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.c === c)); grps.forEach(g => g.hidden = c !== 'all' && g.dataset.c !== c); };
+city.addEventListener('click', e => { const b = e.target.closest('button'); if (b) pick(b.dataset.c); });
+document.querySelectorAll('.near a').forEach(a => a.addEventListener('click', () => pick(a.getAttribute('href').slice(6))));
+const map = document.getElementById('map'), mapNote = document.getElementById('mapNote');
+document.querySelectorAll('.shop').forEach(s => s.addEventListener('click', e => {
+  if (e.target.closest('a')) return;
+  map.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(s.dataset.q) + '&z=16&output=embed';
+  mapNote.textContent = '地圖：' + s.querySelector('h4').firstChild.textContent.trim() + '。點其他門市卡片就換過去。';
+}));
+
+// ── 章節：分頁列標出現在這一章並自己滑到看得到＋進度條；價目分類跟著亮
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const cats = document.getElementById('cats'), catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+let lastC = -2;
+addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  if (c !== lastC) { lastC = c; catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+    if (c >= 0) cats.scrollTo({left: catLinks[c].offsetLeft - cats.clientWidth / 2 + catLinks[c].clientWidth / 2, behavior: 'smooth'}); }
+}, {passive: true});
+// ── 橫向列：滑到最右就拿掉淡出和箭頭；箭頭點一下往右帶一段
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+document.getElementById('moreCats').onclick = () => cats.scrollBy({left: cats.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>

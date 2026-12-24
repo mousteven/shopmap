@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>宜靜精品童裝店｜提案設計稿（店家地圖 SHOP MAP）</title>
+<meta name="description" content="台中西屯水湳市場旁的童裝店，幾個月大到 12 歲的衣服都有。老闆娘親自挑選、每週實拍新品，報身高體重幫你找尺寸。">
+<meta name="theme-color" content="#22304F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%23D93F74%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"宜靜精品童裝店","telephone":"+886-4-2299-2583","address":{"@type":"PostalAddress","streetAddress":"中清路二段189巷8號","addressLocality":"西屯區","addressRegion":"台中市","postalCode":"407","addressCountry":"TW"},"openingHours":["Tu-Sa 09:30-18:00","Su-Mo 09:30-17:00"]}</script>
+<style>
+:root{--ink:#22304F;--paper:#F5F7FA;--rasp:#D93F74;--sun:#FFC94A;--sky:#DCE8F4;--line:#DDE3EC;--mute:#5F6B80;
+  --hand:'LXGW WenKai TC','Kaiti TC',serif;--num:'Fredoka',system-ui,sans-serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.7 var(--sans);color:var(--ink);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--hand);font-weight:700;line-height:1.3;letter-spacing:.02em}
+h2{font-size:clamp(30px,7.4vw,46px)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--num);font-weight:600;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.src{font-size:12.5px;color:var(--mute);margin-top:10px}
+figure{position:relative}
+figcaption.cr{position:absolute;right:7px;bottom:7px;font-size:10.5px;line-height:1.3;color:#fff;background:rgba(20,28,48,.55);padding:2px 6px;border-radius:5px}
+
+.demo{background:var(--ink);color:#e6ebf3;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.demo b{color:#fff}
+
+.nav .wrap{display:flex;align-items:center;gap:10px;height:58px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none}
+.logo{width:36px;height:36px;border-radius:50%;background:var(--rasp);color:#fff;display:grid;place-items:center;font:700 20px/1 var(--hand)}
+.brand b{font:700 20px var(--hand);letter-spacing:.06em}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--ink)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9aa3b2}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--sun);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(245,247,250,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#6a7486;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--rasp);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--rasp);margin-bottom:10px}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.25}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#3d4963}
+
+/* 首屏 */
+.hero{padding:0;background:var(--ink);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:46svh;min-height:280px;max-height:560px;background:#1b2640}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(20,28,48,.6);padding:3px 10px;border-radius:99px}
+.slide figcaption.cr{bottom:auto;top:10px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:#fff}
+.arrow{display:none}
+.heroText{padding:24px 0 34px}
+.heroText .k{font-size:14px;opacity:.85}
+.heroText h1{font-size:clamp(40px,11vw,84px);margin-top:4px}
+.heroText .sub{margin-top:10px;font-size:16px;opacity:.92;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.rasp{background:var(--rasp);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn.ink{background:var(--ink);color:#fff}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:#cfd8e6}
+
+/* 故事 */
+.story{display:grid;gap:30px}
+.motto{font:700 clamp(20px,5vw,26px)/1.6 var(--hand);margin-top:16px;padding-left:16px;border-left:4px solid var(--sun)}
+.motto small{display:block;font:500 14px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.tl{list-style:none;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 22px 32px}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--rasp)}
+.tl li:last-child{padding-bottom:0}
+.tl b{display:block;font:600 18px var(--num);color:var(--rasp)}
+.tl h3{font-size:21px;margin:2px 0 4px}
+.tl p{font-size:15.5px;color:#46526b}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 62%;scroll-snap-align:start;border-radius:16px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(20,28,48,.6);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 商品 */
+#shop{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#FFFFFF;margin:26px -20px 0;border-bottom:1px solid var(--line)}   /* 不透明底：淡出時不透出下面內容 */
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--sky);color:#36435f}
+.cats a.on{background:var(--ink);color:#fff}
+.cat{padding-top:30px;scroll-margin-top:110px}
+.cat h3{font-size:25px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border-radius:16px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.card figure{flex:none}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h4{font-size:16px;line-height:1.4}
+.card p{font-size:13.5px;line-height:1.55;color:#55617a}
+.price{font-size:12.5px;color:var(--mute);margin-top:auto}
+.price b{font-weight:600;color:var(--ink)}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:var(--ink);background:var(--sun);border-radius:5px;padding:1px 6px;margin-right:5px;vertical-align:2px;white-space:nowrap}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #d3dae5;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13px}
+.rows .p{font-size:13px;color:var(--mute);white-space:nowrap}
+.brandbox{display:grid;gap:14px;margin-top:14px}
+.brandcard{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;background:var(--paper);border-radius:16px;padding:12px}
+.brandcard img{width:120px;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.brandcard h4{font:700 22px var(--hand)}
+.brandcard p{font-size:14.5px;color:#46526b}
+.note{font-size:13.5px;color:var(--mute);margin-top:8px}
+
+/* 量尺寸：牆上那把量身高的尺 */
+#size{background:var(--sky)}
+.sizewrap{display:grid;gap:28px;margin-top:22px}
+.ruler{position:relative;height:440px;display:grid;grid-template-columns:64px 1fr;gap:0}
+.stick{position:relative;background:var(--sun);border-radius:8px;
+  background-image:repeating-linear-gradient(to top,var(--ink) 0 2px,transparent 2px calc(100%/11)),repeating-linear-gradient(to top,rgba(34,48,79,.55) 0 1px,transparent 1px calc(100%/55));
+  background-size:26px 100%,14px 100%;background-repeat:no-repeat;background-position:right top}
+.stick span{position:absolute;left:6px;font:600 13px/1 var(--num);color:var(--ink);transform:translateY(50%)}
+.marks{position:relative}
+.mark{position:absolute;left:0;right:0;transform:translateY(50%);display:flex;align-items:center;gap:10px}
+.mark::before{content:"";width:22px;height:2px;background:var(--rasp);flex:none}
+.mark div{background:#fff;border-radius:12px;padding:8px 12px;font-size:14.5px;line-height:1.45;box-shadow:0 1px 0 var(--line)}
+.mark b{font-family:var(--hand);font-size:17px;display:block}
+.ask{background:#fff;border-radius:20px;padding:22px}
+.ask h3{font-size:24px}
+.demoTag{display:inline-block;font:700 12px var(--sans);color:#7a5200;background:#FFF1C9;border-radius:6px;padding:1px 8px;margin-left:6px;vertical-align:3px}
+.ask form{display:grid;gap:12px;margin-top:14px}
+.ask label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.ask input,.ask textarea,.ask select{font:16px var(--sans);padding:11px 12px;border:1px solid #cdd5e1;border-radius:12px;background:#fff;width:100%;color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.msg{display:none;background:#E9F6EE;border-radius:12px;padding:14px;font-size:15px}
+.msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time{font:600 14px/1.2 var(--num);color:#fff;background:var(--ink);border-radius:12px;padding:8px 10px;text-align:center;min-width:66px}
+.news time b{display:block;font-size:22px}
+.news h3{font-size:19px}
+.news p{font-size:15px;color:#46526b;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:3px solid var(--rasp);padding:2px 0 2px 16px}
+.say q{font:700 20px/1.6 var(--hand);quotes:"「" "」"}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.score b{display:block;font:600 30px/1.1 var(--num);color:var(--ink);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:11px;font:500 26px var(--num);color:var(--rasp);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#46526b;font-size:16px}
+
+/* 來店 */
+.visit{display:grid;gap:14px;margin-top:24px}
+.shopc{display:grid;gap:12px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.box h3{font-size:20px;display:flex;align-items:center;gap:8px}
+.box h3 .pill{font-family:var(--sans)}
+.box table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.box th{text-align:left;font-weight:600;white-space:nowrap;padding:5px 14px 5px 0;width:1%;color:#46526b}
+.box td{font:600 17px var(--num);padding:5px 0}
+.box tr.me th,.box tr.me td{color:var(--rasp)}
+.addr{font-size:16px;margin-top:4px}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#e3e8ef;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--rasp)}
+
+footer{background:var(--ink);color:#b9c2d3;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#dbe2ee}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #3a4769;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(245,247,250,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--rasp);color:#fff;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(78svh,700px);max-height:none}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,34,58,.88) 0,rgba(24,34,58,.55) 36%,rgba(24,34,58,0) 64%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 70px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:420px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(78svh,700px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:30%}
+  .album{margin:30px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .brandbox{grid-template-columns:1fr 1fr}
+  .sizewrap{grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
+  .ruler{height:520px}
+  .ask{padding:30px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:repeat(2,1fr);gap:28px 40px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:420px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="demo"><b>提案設計稿</b>　店家地圖 SHOP MAP 為宜靜精品童裝店製作的提案範例，尚未經店家授權，非官方網站；圖文版權屬原作者。</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">宜</span><b>宜靜精品童裝</b></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">故事</a><a href="#shop">商品</a><a href="#size">量尺寸</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+    <figure class="slide"><img src="img/hero1.jpg" alt="店裡的人台穿著 PUMA 上衣、牛仔吊帶裙和印花 T 恤"><p>一排排人台，當季款式直接穿給你看</p><figcaption class="cr">店家日報（店家提供）</figcaption></figure>
+    <figure class="slide"><img src="img/hero4.jpg" alt="白色紗裙洋裝和格紋洋裝" loading="lazy"><p>女童洋裝</p><figcaption class="cr">店家日報（店家提供）</figcaption></figure>
+    <figure class="slide"><img src="img/hero3.jpg" alt="男童印花 T 恤和短褲" loading="lazy"><p>男童上衣、短褲</p><figcaption class="cr">店家日報（店家提供）</figcaption></figure>
+    <figure class="slide"><img src="img/hero5.jpg" alt="牛仔外套搭多層拼色長裙" loading="lazy"><p>外套、長裙一起搭好</p><figcaption class="cr">店家日報（店家提供）</figcaption></figure>
+    <figure class="slide"><img src="img/hero6.jpg" alt="小碎花上衣搭牛仔褲" loading="lazy"><p>小碎花上衣</p><figcaption class="cr">店家日報（店家提供）</figcaption></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中西屯　水湳市場旁的童裝店</p>
+    <h1>從幾個月大，<br>穿到 12 歲。</h1>
+    <p class="sub">老闆娘親自挑、每週實拍新品。不知道尺寸？報身高體重，店裡幫你找。</p>
+    <div class="cta">
+      <a class="btn rasp" href="tel:0422992583">打電話問款式</a>
+      <a class="btn ghost" href="#shop">看商品</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">每天 09:30 開門</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="story" data-ch="故事">
+  <div class="wrap story">
+    <div>
+      <p class="ch">故事</p>
+      <h2>水湳市場旁的<br>老字號童裝店。</h2>
+      <p class="motto">「孩子是父母的心頭寶，我們用心精心打造每一款童裝，品質保證，舒適度優異。」<small>— 老闆娘在臉書介紹春夏新裝時寫的話（2023/04）</small></p>
+    </div>
+    <ol class="tl">
+      <li><b>2000</b><h3>宜靜精品童裝登記成立</h3><p>經濟部商業登記，地址就是現在的中清路二段 189 巷 8 號。</p></li>
+      <li><b>一直以來</b><h3>每一件都自己挑</h3><p>店家自己的介紹：所有童裝由店家親自挑選與把關，清新、可愛到小小孩的時尚風格都有，不知道怎麼搭，店裡幫你配。</p></li>
+      <li><b>每一季</b><h3>新品實拍</h3><p>新款到貨，老闆娘在臉書貼「全新實品實拍」，有時是孫女穿給大家看，連模特兒身高體重都寫上，方便爸媽對照尺寸。</p></li>
+      <li><b>2026 秋冬</b><h3>韓系 FAIRYWORLD 上架</h3><p>大學 T、蛋糕長裙、蕾絲外套、緹花衫陸續到店。</p></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="相簿，可以左右滑">
+      <figure><img src="img/flat_knit.jpg" alt="粉色針織外套和蕾絲洋裝平拍" loading="lazy"><p>新品平拍</p><figcaption class="cr">店家臉書</figcaption></figure>
+      <figure><img src="img/flat_sweat.jpg" alt="灰色大學 T 和黑色短裙平拍" loading="lazy"><p>FAIRYWORLD 大學 T</p><figcaption class="cr">店家臉書</figcaption></figure>
+      <figure><img src="img/jacket.jpg" alt="牛仔外套、圓點裙和格紋裙的人台" loading="lazy"><p>店裡的人台</p><figcaption class="cr">店家日報（店家提供）</figcaption></figure>
+      <figure><img src="img/boys.jpg" alt="一排男童上衣" loading="lazy"><p>男童上衣牆</p><figcaption class="cr">店家日報（店家提供）</figcaption></figure>
+      <figure><img src="img/flat_blouse.jpg" alt="蕾絲領襯衫和黑色牛仔短裙平拍" loading="lazy"><p>吊牌上的 Fairy world</p><figcaption class="cr">店家臉書</figcaption></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="shop" data-ch="商品">
+  <div class="wrap">
+    <p class="ch">商品</p>
+    <h2>今天幫孩子挑哪件</h2>
+    <p class="lead">款式每季換，這裡放的是店家近期貼出來的款式和店內陳列。價格、尺寸、還有沒有貨，打電話問最準。</p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c0">秋冬新品</a><a href="#c1">女童</a><a href="#c2">男童・外套</a><a href="#c3">更多款式</a><a href="#c4">品牌</a><a href="#c5">年齡尺碼</a></nav></div>
+    <div class="cat" id="c0"><h3>秋冬新品<small>老闆娘臉書實拍，2026/08</small></h3>
+      <div class="cards">
+        <article class="card"><figure><img src="img/sweat.jpg" alt="灰色假兩件單肩開叉大學 T" loading="lazy"><figcaption class="cr">店家臉書</figcaption></figure><div class="b"><h4><span class="tag">新品</span>假兩件單肩微開叉大學 T</h4><p>單肩微開叉、假兩件層次，背面也有設計。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/plaid.jpg" alt="黑白格紋多層蛋糕長裙" loading="lazy"><figcaption class="cr">店家臉書</figcaption></figure><div class="b"><h4><span class="tag">新品</span>格紋蛋糕長裙</h4><p>份量感剪裁，多層次蛋糕裙襬，垂墜度好。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/vest.jpg" alt="黑色針織外套搭牛仔短裙" loading="lazy"><figcaption class="cr">店家臉書</figcaption></figure><div class="b"><h4><span class="tag">新品</span>溫控兩件式套</h4><p>背心加外套，忽冷忽熱的換季天可以分開穿。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/lacecoat.jpg" alt="粉色針織外套，下擺有蕾絲" loading="lazy"><figcaption class="cr">店家臉書</figcaption></figure><div class="b"><h4><span class="tag">新品</span>宮廷風雕花蕾絲外套</h4><p>針織外套，下擺一圈雕花蕾絲。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/flora.jpg" alt="白底粉色小碎花波浪洋裝" loading="lazy"><figcaption class="cr">店家臉書</figcaption></figure><div class="b"><h4><span class="tag">新品</span>雙層碎花波浪洋裝</h4><p>法式小碎花配星星拼布，裙擺雙層波浪。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/blouse.jpg" alt="米杏色蕾絲荷葉邊襯衫" loading="lazy"><figcaption class="cr">店家臉書</figcaption></figure><div class="b"><h4><span class="tag">新品</span>米杏緹花蕾絲衫</h4><p>立體波點蕾絲拼荷葉邊，冬天當內搭露出領口。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+      </div>
+    </div>
+    <div class="cat" id="c1"><h3>女童<small>洋裝、裙子、上衣</small></h3>
+      <div class="cards">
+        <article class="card"><figure><img src="img/dress.jpg" alt="白色紗裙洋裝和格紋洋裝" loading="lazy"><figcaption class="cr">店家日報（店家提供）</figcaption></figure><div class="b"><h4>紗裙洋裝・格紋洋裝</h4><p>白色蕾絲紗裙、藍白格紋，出門、拍照都適合。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/tier.jpg" alt="黃綠拼色多層長裙配牛仔外套" loading="lazy"><figcaption class="cr">店家日報（店家提供）</figcaption></figure><div class="b"><h4>拼色多層長裙</h4><p>白黃綠三層拼色，搭一件牛仔外套。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/denim.jpg" alt="牛仔吊帶裙" loading="lazy"><figcaption class="cr">店家日報（店家提供）</figcaption></figure><div class="b"><h4>牛仔吊帶裙</h4><p>荷葉裙襬的牛仔吊帶裙，內搭白色泡泡袖。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/floral.jpg" alt="藍色小碎花圓領上衣配牛仔寬褲" loading="lazy"><figcaption class="cr">店家日報（店家提供）</figcaption></figure><div class="b"><h4>小碎花圓領上衣</h4><p>藍色小碎花配娃娃領，下搭牛仔寬褲。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+      </div>
+    </div>
+    <div class="cat" id="c2"><h3>男童・外套<small>T 恤、短褲、外套</small></h3>
+      <div class="cards">
+        <article class="card"><figure><img src="img/puma.jpg" alt="深藍色 PUMA 大 logo T 恤" loading="lazy"><figcaption class="cr">店家日報（店家提供）</figcaption></figure><div class="b"><h4>PUMA 印花 T 恤</h4><p>店內陳列的 PUMA 大 logo 款，男女都能穿。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/checker.jpg" alt="白色熊熊 T 恤配黑白棋盤格短褲" loading="lazy"><figcaption class="cr">店家日報（店家提供）</figcaption></figure><div class="b"><h4>棋盤格短褲套</h4><p>黑白棋盤格短褲配印花 T，夏天整套穿。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/boys.jpg" alt="一整排男童上衣和短褲" loading="lazy"><figcaption class="cr">店家日報（店家提供）</figcaption></figure><div class="b"><h4>男童上衣・短褲</h4><p>運動風、卡通印花、撞色拼接都有。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+        <article class="card"><figure><img src="img/jacket.jpg" alt="牛仔外套和白色蕾絲上衣" loading="lazy"><figcaption class="cr">店家日報（店家提供）</figcaption></figure><div class="b"><h4>牛仔外套</h4><p>一年四季都用得到的牛仔外套。</p><p class="price">價格｜<b>待店家提供</b></p></div></article>
+      </div>
+    </div>
+    <div class="cat" id="c3"><h3>更多款式<small>店家臉書貼過的款，沒有照片</small></h3>
+      <ul class="rows">
+        <li><span class="n">FAIRYWORLD 韓系蝴蝶結滑板運動裙褲套組<small>運動科技面料、透氣彈力（2025/10）</small></span><span class="p">價格待店家提供</span></li>
+        <li><span class="n">FAIRYWORLD 赫本風繡花牛仔背心套<small>柔綿牛仔、繡花打褶設計</small></span><span class="p">價格待店家提供</span></li>
+        <li><span class="n">FAIRYWORLD 奶茶蕾絲領氣質系穿搭<small>實拍模特兒 139.5 cm／30.5 kg（2025/11）</small></span><span class="p">價格待店家提供</span></li>
+        <li><span class="n">貓耳帽 T<small>冬季新品</small></span><span class="p">價格待店家提供</span></li>
+        <li><span class="n">韓系波點純色精梳彈力棉七分打底褲<small>一組 2 件、高彈防走光（2023/05）</small></span><span class="p">價格待店家提供</span></li>
+        <li><span class="n">親子裝<small>訪客留言提到店裡有親子裝（2026/07）</small></span><span class="p">價格待店家提供</span></li>
+        <li><span class="n">學校運動服<small>大鵬國小附設幼兒園曾公告到本店套量購買，品項依學校最新公告</small></span><span class="p">來店前先電話確認</span></li>
+      </ul>
+    </div>
+    <div class="cat" id="c4"><h3>品牌</h3>
+      <div class="brandbox">
+        <div class="brandcard"><figure><img src="img/flat_blouse.jpg" alt="Fairy world 吊牌的蕾絲領襯衫" loading="lazy"><figcaption class="cr">店家臉書</figcaption></figure><div><h4>FAIRYWORLD</h4><p>韓系童裝，老闆娘臉書近兩年的新品大多是這個牌子：蕾絲、緹花、蛋糕裙、大學 T。</p></div></div>
+        <div class="brandcard"><figure><img src="img/puma.jpg" alt="PUMA T 恤" loading="lazy"><figcaption class="cr">店家日報（店家提供）</figcaption></figure><div><h4>PUMA</h4><p>2022 年店內陳列可以看到的運動品牌 T 恤。</p></div></div>
+      </div>
+      <p class="note">其他品牌待店家補充；店家日報的介紹是「各種童裝風格都能輕鬆駕馭」。</p>
+    </div>
+    <div class="cat" id="c5"><h3>年齡尺碼</h3>
+      <ul class="rows">
+        <li><span class="n">寶寶<small>幾個月大起</small></span><span class="p">有</span></li>
+        <li><span class="n">幼兒・小童</span><span class="p">有</span></li>
+        <li><span class="n">中大童<small>到 12 歲左右</small></span><span class="p">有</span></li>
+        <li><span class="n">親子裝<small>大人小孩一起穿</small></span><span class="p">有</span></li>
+      </ul>
+      <p class="note">年齡範圍依 Google 評論「年齡從幾個月到 12 歲都有」；實際尺碼表待店家提供。不確定穿哪號，往下看「量尺寸」。</p>
+    </div>
+  </div>
+</section>
+
+<section id="size" data-ch="量尺寸">
+  <div class="wrap">
+    <p class="ch">量尺寸</p>
+    <h2>報身高體重，<br>店裡幫你挑尺寸。</h2>
+    <p class="lead">從幾個月大到 12 歲都有。孩子一年長好幾公分，來店或打電話時說出身高、體重、年紀，店裡會幫你找合適的尺寸。</p>
+    <div class="sizewrap">
+      <div class="ruler" aria-label="身高尺示意：50 到 160 公分">
+        <div class="stick"><span style="bottom:0%">50</span><span style="bottom:18.18%">70</span><span style="bottom:36.36%">90</span><span style="bottom:54.54%">110</span><span style="bottom:72.72%">130</span><span style="bottom:90.9%">150</span></div>
+        <div class="marks">
+          <div class="mark" style="bottom:81.4%"><div><b>139.5 cm／30.5 kg</b>老闆娘臉書實拍模特兒的身材，對照看看</div></div>
+          <div class="mark" style="bottom:40%"><div><b>上幼兒園</b>學校運動服可來店套量</div></div>
+          <div class="mark" style="bottom:6%"><div><b>幾個月大</b>寶寶衣服就開始有</div></div>
+        </div>
+      </div>
+      <div class="ask" id="ask">
+        <h3>先問尺寸、先留款式<span class="demoTag">示範功能</span></h3>
+        <p class="lead" style="font-size:15.5px">在臉書看到喜歡的款、想問有沒有孩子的尺寸，填好送出，店家看到會回電。</p>
+        <form id="askForm">
+          <div class="two">
+            <label>孩子身高（cm）<input name="h" inputmode="decimal" required placeholder="例：118"></label>
+            <label>體重（kg）<input name="w" inputmode="decimal" placeholder="例：21"></label>
+          </div>
+          <div class="two">
+            <label>年紀<input name="age" placeholder="例：6 歲"></label>
+            <label>男生／女生<select name="sex"><option>女生</option><option>男生</option><option>都可以</option></select></label>
+          </div>
+          <label>想找什麼<textarea name="what" rows="2" required placeholder="例：臉書那件格紋蛋糕長裙，或過年要穿的洋裝"></textarea></label>
+          <div class="two">
+            <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+            <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+          </div>
+          <button class="btn ink" type="submit">送出詢問</button>
+          <p class="msg" id="askMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="消息">
+  <div class="wrap">
+    <p class="ch">最新消息</p>
+    <h2>店裡的公告</h2>
+    <div class="news">
+      <article><time datetime="2026-08-30">2026<b>8/30</b></time><div><h3>秋冬新品實拍上架</h3><p>FAIRYWORLD 大學 T、格紋蛋糕長裙、蕾絲外套陸續到店。</p></div></article>
+      <article><time datetime="2026-08-14">2026<b>8/14</b></time><div><h3>8/14～8/21 店休</h3><p>暑假店休一週，之後照常營業。</p></div></article>
+      <article><time datetime="2026-02">2026<b>春節</b></time><div><h3>過年營業公告</h3><p>年初一到初五店休，初六開始營業。</p></div></article>
+    </div>
+    <p class="src">店休會先公告在臉書；來店前不確定，先打 <a href="tel:0422992583">04-2299-2583</a>。</p>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch">評價</p>
+    <h2>買過的爸媽怎麼說</h2>
+    <div class="say">
+      <blockquote><q>小朋友出生到現在國中了還在那邊買，老闆娘人很好</q><cite>Threads 網友 wannil，2026/11　<a href="https://www.threads.com/@o_o6o3/post/DfptZV7E_vU" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>闆娘眼光好，店內童裝款式多也新穎，年齡從幾個月到12歲都有喔</q><cite>Google 評論 yu，約 2026/04　<a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E9%9D%9C%E7%B2%BE%E5%93%81%E7%AB%A5%E8%A3%9D" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>臉書的宜靜童裝，cp值高又好看不俗氣</q><cite>PTT BabyMother 板推文，2018/07　<a href="https://www.ptt.cc/bbs/BabyMother/M.1532146374.A.1BA.html" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>老闆娘超級熱心、不厭其煩的幫忙搜尋</q><cite>Google 評論 Summer LI，約 2021（找抓周穿的蓬裙）　<a href="https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E9%9D%9C%E7%B2%BE%E5%93%81%E7%AB%A5%E8%A3%9D" target="_blank" rel="noopener">原文</a></cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>4.3</b>Google 評分<br>（47 則，2026/12）</div>
+      <div><b>381</b>臉書打卡<br>（2026/12）</div>
+      <div><b>2000</b>商業登記<br>（經濟部）</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch">常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>有幾歲的衣服？</summary><p>從幾個月大的寶寶到 12 歲左右的中大童都有，也有親子裝。</p></details>
+      <details><summary>不知道孩子穿幾號怎麼辦？</summary><p>告訴店裡孩子的身高、體重和年紀，會幫你找合適的尺寸。可以先用上面的「量尺寸」詢問單，或直接打電話。</p></details>
+      <details><summary>架上高處的衣服可以看嗎？</summary><p>款式多半吊在上方展示，看中哪件跟店裡說一聲，會拿下來給你看、比尺寸。</p></details>
+      <details><summary>臉書上看到的款，店裡有嗎？</summary><p>臉書貼的都是到店的實品實拍，但熱門尺寸賣得快，來店前打電話問一下最保險。</p></details>
+      <details><summary>有賣學校運動服嗎？</summary><p>大鵬國小附設幼兒園曾公告家長到本店套量購買運動服；各校、各年度的品項以學校最新公告為準，請先打電話確認。</p></details>
+      <details><summary>哪天休息？</summary><p>平常每天都有開，週二到週六 09:30–18:00，週日、週一 09:30–17:00。過年、暑假等店休會先公告在臉書。</p></details>
+      <details><summary>可以網購或寄送嗎？</summary><p>目前沒有查到網路商店，想買請打電話或來店。正式上線前會跟店家確認。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" data-ch="來店" style="padding-top:56px">
+  <div class="wrap">
+    <p class="ch">來店</p>
+    <h2>怎麼來</h2>
+    <p class="lead">台中市西屯區中清路二段 189 巷 8 號，水湳市場一帶的巷子裡。</p>
+    <div class="visit">
+      <div class="shopc">
+        <div class="box">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="2,3,4,5,6"><th>週二～六</th><td>09:30–18:00</td></tr>
+            <tr data-d="0,1"><th>週日、一</th><td>09:30–17:00</td></tr>
+          </table>
+          <p class="addr"><a href="tel:0422992583">04-2299-2583</a></p>
+        </div>
+        <ul class="ways">
+          <li><b>地標</b><span>水湳市場附近，中清路二段 189 巷內</span></li>
+          <li><b>停車</b><span>待店家提供</span></li>
+          <li><b>公車</b><span>待店家提供最近的站牌</span></li>
+        </ul>
+        <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E9%9D%9C%E7%B2%BE%E5%93%81%E7%AB%A5%E8%A3%9D%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E6%B8%85%E8%B7%AF%E4%BA%8C%E6%AE%B5189%E5%B7%B78%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="宜靜精品童裝店地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E5%AE%9C%E9%9D%9C%E7%B2%BE%E5%93%81%E7%AB%A5%E8%A3%9D%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E6%B8%85%E8%B7%AF%E4%BA%8C%E6%AE%B5189%E5%B7%B78%E8%99%9F&z=17&output=embed"></iframe></div>
+    </div>
+    <p class="src">營業時間依 Google 商家（2026/12/24 查看），實際以店家公告為準。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">宜</span><b>宜靜精品童裝</b></a>
+    <div class="cols">
+      <div><h4>地址</h4>台中市西屯區中清路二段 189 巷 8 號</div>
+      <div><h4>電話</h4><a href="tel:0422992583">04-2299-2583</a></div>
+      <div><h4>臉書</h4><a href="https://www.facebook.com/pages/%E5%AE%9C%E9%9D%9C%E7%B2%BE%E5%93%81%E7%AB%A5%E8%A3%9D%E5%BA%97/467960573281847/" target="_blank" rel="noopener">宜靜精品童裝店</a><br><span style="font-size:12.5px">LINE：待店家提供帳號</span></div>
+    </div>
+    <p class="credit">本頁為店家地圖 SHOP MAP 為宜靜精品童裝店製作的提案範例，尚未經店家授權，非官方網站。<br>
+    照片與引文出處：店家臉書公開貼文（新品實拍）；店家日報 2022/10/13 報導（資料與照片由店家提供）；Google 評論；Threads；PTT BabyMother 板。版權屬原作者，正式上線前會全部換成店家提供的照片。孩童照片已裁去臉部。<br>
+    提案製作：店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn rasp" href="tel:0422992583">打電話</a>
+  <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E9%9D%9C%E7%B2%BE%E5%93%81%E7%AB%A5%E8%A3%9D%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E6%B8%85%E8%B7%AF%E4%BA%8C%E6%AE%B5189%E5%B7%B78%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// ── 尺寸詢問單：示範，不會真的送出
+document.getElementById('askForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('askMsg');
+  m.innerHTML = '這是示範畫面，資料沒有送出。正式上線後，這張單會直接傳到店家的 LINE，店家看到會回電。<br>現在要問請直接打 <a href="tel:0422992583">04-2299-2583</a>。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播：手指左右滑；桌機有左右箭頭；每 5 秒換一張，碰過就不自動換
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// ── 營業狀態：照固定營業時間（台灣時間）推算；不定期店休算不到，所以寫「營業時段」
+const HOURS = {0:[[570,1020]],1:[[570,1020]],2:[[570,1080]],3:[[570,1080]],4:[[570,1080]],5:[[570,1080]],6:[[570,1080]]};
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), today = HOURS[t.day];
+  const open = today.find(([a, b]) => t.min >= a && t.min < b), later = today.find(([a]) => t.min < a);
+  let label, txt;
+  if (open) { label = '營業時段'; txt = `今天 ${hm(open[1])} 打烊・實際以店家公告為準`; }
+  else if (later) { label = '還沒開門'; txt = `今天 ${hm(later[0])} 開`; }
+  else { label = '已打烊'; txt = `明天 ${hm(HOURS[(t.day + 1) % 7][0][0])} 開`; }
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', !!open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt;
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d.split(',').includes(String(t.day))));
+}
+status(); setInterval(status, 60000);
+
+// ── 章節：分頁列標出現在這一章並自己滑到看得到＋進度條；分類列跟著亮
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+let lastCat = -1;
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c !== lastCat && c >= 0) cats.scrollTo({left: catLinks[c].offsetLeft - cats.clientWidth / 2 + catLinks[c].clientWidth / 2, behavior: 'smooth'});
+  lastCat = c;
+}, {passive: true});
+// ── 橫向列：滑到最右邊就拿掉淡出和箭頭；箭頭點一下往右帶一段
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>

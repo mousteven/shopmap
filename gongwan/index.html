@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>手工噴水貢丸赤肉羹專賣（水湳市場）｜提案設計稿（店家地圖 SHOP MAP）</title>
+<meta name="description" content="台中西屯水湳市場的手工噴水貢丸與赤肉羹。溫體豬後腿肉每天現場修整，包肉貢丸、不加粉赤肉羹。">
+<meta name="theme-color" content="#A3182A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23A3182A'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23FBF1E1' font-family='sans-serif' font-weight='900'%3E丸%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","name":"手工噴水貢丸赤肉羹專賣（水湳市場）","telephone":"+886-933-467-069","address":{"@type":"PostalAddress","streetAddress":"大福里長安路二段323號","addressLocality":"西屯區","addressRegion":"台中市","postalCode":"407","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":24.1765143,"longitude":120.6669246},"openingHours":["Tu-Su 07:00-12:45"]}</script>
+<style>
+/* 配色取自攤位本身：紅色招牌、奶油色海報、粉紅品項招牌、不銹鋼鐵盤、羹湯的褐 */
+:root{--sign:#A3182A;--signDk:#7E0F1F;--cream:#FBF1E1;--paper:#FFF9EF;--pink:#F4D3CF;--broth:#4A3326;--ink:#2A1E17;--steel:#C7CDD0;--steelDk:#6E777C;--gold:#E2A93B;--line:#EADBC6;--mute:#7a6d62;
+  --head:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;--hand:'LXGW WenKai TC','Kaiti TC','DFKai-SB',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.7 var(--sans);color:var(--ink);background:var(--cream);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:900;line-height:1.25;letter-spacing:.03em}
+h2{font-size:clamp(30px,7.2vw,46px);color:var(--sign)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.src{font-size:12.5px;color:var(--mute);margin-top:10px}
+figure{position:relative}
+figcaption.cr{position:absolute;right:7px;bottom:7px;font-size:10.5px;line-height:1.3;color:#fff;background:rgba(0,0,0,.5);padding:2px 6px;border-radius:5px}
+.hand{font-family:var(--hand)}
+
+.demo{background:#1b1310;color:#efe4d4;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.demo b{color:#fff}
+
+/* 品牌列：跟著頁面滑走 */
+.nav{background:var(--cream)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo{flex:none;width:38px;height:38px;border-radius:50%;background:var(--sign);color:var(--cream);display:grid;place-items:center;font:900 21px/1 var(--head);box-shadow:inset 0 0 0 2px var(--cream),0 0 0 2px var(--sign)}
+.brand b{font:900 19px/1.2 var(--head);letter-spacing:.06em;white-space:nowrap}
+.brand small{display:block;font:600 11.5px var(--sans);color:var(--mute);letter-spacing:.04em}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--ink)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+/* 章節分頁列：固定在頂部，現在這章底下紅線 */
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(251,241,225,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:700;color:#85776b;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--sign);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--steelDk);margin-bottom:12px;letter-spacing:.08em}
+.ch i{font-style:normal;font-weight:900;background:var(--sign);color:var(--cream);border-radius:6px;padding:0 7px}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35}
+.lead{font-size:17.5px;max-width:34em;margin-top:12px;color:#4d4036}
+
+/* 雨棚：攤位上的條紋帆布邊 */
+.awning{height:16px;background:radial-gradient(circle at 10px 0,var(--sign) 9.5px,transparent 10px) 0 0/20px 16px repeat-x}
+
+/* 首屏 */
+.hero{padding:0;background:var(--broth);color:var(--cream);position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:46svh;min-height:290px;max-height:580px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(0,0,0,.55);padding:3px 10px;border-radius:99px;color:#fff}
+.slide figcaption.cr{bottom:auto;top:10px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:#fff}
+.arrow{display:none}
+.heroText{padding:24px 0 34px}
+.heroText .k{font-size:14px;opacity:.85;letter-spacing:.06em}
+.heroText h1{font-size:clamp(40px,11vw,84px);margin-top:6px}
+.heroText h1 em{font-style:normal;color:var(--gold)}
+.heroText .sub{margin-top:12px;font-size:16px;opacity:.92;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.red{background:var(--sign);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn.dark{background:var(--broth);color:var(--cream)}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:#e6d6c2}
+
+/* 故事 */
+.story{display:grid;gap:30px}
+.motto{font:700 clamp(21px,5vw,28px)/1.6 var(--hand);margin-top:16px;color:var(--broth)}
+.motto small{display:block;font:500 14px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.vows{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;list-style:none}
+.vows li{font-weight:700;font-size:15px;color:var(--sign);border:2px solid var(--sign);border-radius:8px;padding:4px 12px;background:var(--paper)}
+.tl{list-style:none;position:relative;margin-top:8px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 22px 32px}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--cream);border:3px solid var(--sign)}
+.tl li:last-child{padding-bottom:0}
+.tl b{display:block;font:900 16px var(--head);color:var(--sign);letter-spacing:.04em}
+.tl h3{font-size:19px;margin:2px 0 4px}
+.tl p{font-size:15.5px;color:#584a3f}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 66%;scroll-snap-align:start;border-radius:14px;overflow:hidden;background:var(--steel)}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(0,0,0,.55);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 品項：重現攤位那塊粉紅直書招牌，點一格就跳到那一項 */
+#menu{background:var(--paper)}
+.board{margin-top:26px;background:var(--pink);border-radius:14px;padding:14px 12px;box-shadow:inset 0 0 0 6px #fff,inset 0 0 0 8px #E7B7B1;display:flex;justify-content:center;gap:2px;flex-direction:row-reverse}
+.board a{writing-mode:vertical-rl;text-orientation:upright;font:900 clamp(19px,5.2vw,30px)/1 var(--head);letter-spacing:.12em;color:#8A1B26;text-decoration:none;padding:12px 4px;border-radius:8px;flex:1;max-width:76px;display:flex;align-items:center}
+.board a:hover,.board a:focus-visible{background:rgba(255,255,255,.55)}
+.boardNote{font-size:13px;color:var(--mute);margin-top:8px}
+.catbar{position:sticky;top:45px;z-index:6;background:#FFF9EF;margin:26px -20px 0;border-bottom:1px solid var(--line)}   /* 不透明底：淡出時不透出下面內容 */
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:700;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--cream);color:#5e5046}
+.cats a.on{background:var(--sign);color:#fff}
+.cat{padding-top:30px;scroll-margin-top:110px}
+.cat h3{font-size:24px;display:flex;align-items:baseline;gap:10px}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+/* 卡片做成不銹鋼鐵盤的樣子 */
+.card{border-radius:14px;overflow:hidden;background:linear-gradient(160deg,#EEF1F2,#C9CFD2);padding:6px;display:flex;flex-direction:column;box-shadow:0 1px 0 #fff inset,0 2px 6px rgba(60,50,40,.12)}
+.card figure{flex:none;border-radius:9px;overflow:hidden}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .b{padding:10px 8px 8px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h4{font:900 17px/1.35 var(--head)}
+.card p{font-size:13.5px;line-height:1.55;color:#4f4740}
+.price{align-self:flex-start;margin-top:auto;font-size:12px;font-weight:700;color:var(--steelDk);background:#fff;border:1px dashed #9aa3a8;border-radius:6px;padding:1px 7px}
+.card.big{grid-column:span 2}
+.card.big img{aspect-ratio:16/10}
+.card.big h4{font-size:22px}
+.tag{font-size:11px;font-weight:700;color:#fff;background:var(--sign);border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:3px;white-space:nowrap;font-family:var(--sans)}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #DCC9B3;font-size:16px}
+.rows .n{flex:1;font-weight:700}
+.rows .n small{display:block;font-weight:400;color:var(--mute);font-size:13.5px}
+.rows .p{font-size:12.5px;color:var(--steelDk);white-space:nowrap}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.strip figure{border-radius:12px;overflow:hidden}
+.strip img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* 預訂詢問單（示範） */
+.order{margin-top:40px;background:var(--cream);border-radius:18px;padding:22px;border:1px solid var(--line)}
+.order h3{font-size:22px}
+.demoTag{display:inline-block;font-size:12px;font-weight:700;color:#8a5a00;background:#FFF1C9;border-radius:6px;padding:1px 8px;margin-left:6px;vertical-align:3px;font-family:var(--sans)}
+.order form{display:grid;gap:12px;margin-top:14px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.order input,.order textarea,.order select{font:16px var(--sans);padding:11px 12px;border:1px solid #d9c7b0;border-radius:10px;background:#fff;width:100%;color:var(--ink)}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .msg{display:none;background:#F7E6D3;border-radius:12px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+/* 做法 */
+#craft{background:var(--broth);color:#efe2d1}
+#craft h2{color:var(--cream)}
+#craft .ch{color:#cdb8a2}
+#craft .lead{color:#dccbb7}
+.steps{list-style:none;display:grid;gap:14px;margin-top:28px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:42% 1fr;gap:14px;align-items:center;background:rgba(255,255,255,.06);border-radius:16px;overflow:hidden}
+.steps figure{height:100%}
+.steps img{width:100%;height:100%;min-height:150px;aspect-ratio:3/4;object-fit:cover}
+.steps .t{padding:14px 14px 14px 0}
+.steps .t::before{counter-increment:s;content:"0" counter(s);display:block;font:900 15px var(--head);color:var(--gold);letter-spacing:.1em}
+.steps h3{font-size:19px;color:var(--cream);margin:2px 0 4px}
+.steps p{font-size:14.5px;color:#d8c6b2}
+.steps q{quotes:"「" "」"}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time{font:900 13px/1.2 var(--head);color:#fff;background:var(--sign);border-radius:10px;padding:8px 10px;text-align:center;min-width:64px}
+.news time b{display:block;font-size:21px}
+.news h3{font-size:18px}
+.news p{font-size:15px;color:#584a3f;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:3px solid var(--gold);padding:2px 0 2px 16px}
+.say q{font:700 21px/1.55 var(--hand);quotes:"「" "」"}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.owner{margin-top:26px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:15.5px}
+.owner b{display:block;font-size:13px;color:var(--sign);margin-bottom:2px}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.score b{display:block;font:900 30px/1.1 var(--head);color:var(--ink);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:400 28px var(--sans);color:var(--sign);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#584a3f;font-size:16px}
+
+/* 來店 */
+.find{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;margin-top:16px}
+.find figure{width:140px;border-radius:10px;overflow:hidden}
+.find p{font:700 clamp(20px,5vw,30px)/1.45 var(--head)}
+.find em{font-style:normal;color:var(--sign)}
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:6px 14px 6px 0;width:1%;color:#584a3f}
+.shop td{font-weight:700;font-size:17px;padding:6px 0;font-variant-numeric:tabular-nums}
+.shop tr.me th,.shop tr.me td{color:var(--sign)}
+.shop .off td{font-weight:400;font-size:15px;color:#8a7d72}
+.shop .addr{margin-top:10px;font-size:15px;color:#584a3f}
+.shop .addr a{font-weight:700;color:var(--sign)}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#e9dfd0;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.tbd{background:var(--paper);border:1px dashed #cdb79c;border-radius:16px;padding:14px 18px;font-size:15px;color:#584a3f}
+
+footer{background:#1d1410;color:#b8a898;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .brand small{color:#a99886}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#e5d7c6}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #3a2c24;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,241,225,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--sign);color:#fff;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+  .brand small{display:none}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock,.hero .awning{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(78svh,720px);max-height:none}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,26,18,.88) 0,rgba(40,26,18,.55) 38%,rgba(40,26,18,0) 66%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 70px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:440px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(78svh,720px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:30%}
+  .album{margin:30px 0 0;padding:0}
+  .board{padding:20px 40px}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .card.big img{aspect-ratio:2/1}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .strip{grid-template-columns:repeat(4,1fr)}
+  .order{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start;padding:30px}
+  .order form{margin-top:0}
+  .steps{grid-template-columns:1fr 1fr}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:repeat(3,1fr);gap:28px}
+  .rev2{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;align-items:stretch;margin-top:26px}
+  .rev2 .owner,.rev2 .score{margin-top:0}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .side{display:grid;gap:14px;align-content:start}
+  .visit .map{aspect-ratio:auto;min-height:420px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (max-width:859px){.visit .side{display:grid;gap:14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="demo"><b>提案設計稿</b>　店家地圖 SHOP MAP 為「手工噴水貢丸赤肉羹專賣」製作的提案範例，尚未經店家授權，非店家官方網站；圖文版權屬原作者。</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">丸</span><span><b>噴水貢丸</b><small>赤肉羹專賣・水湳市場</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">故事</a><a href="#menu">品項</a><a href="#craft">做法</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="攤位照片，可以左右滑">
+    <figure class="slide"><img src="img/front.jpg" alt="水湳市場裡的紅色招牌：手工現做噴水貢丸，絕不添加防腐劑、硼砂" style="object-position:78% 45%"><p>水湳市場裡的紅招牌</p><figcaption class="cr">Google 地圖</figcaption></figure>
+    <figure class="slide"><img src="img/stall.jpg" alt="攤位上一盤盤貢丸與火鍋料" loading="lazy" style="object-position:50% 45%"><p>一早擺滿的鐵盤</p><figcaption class="cr">店家提供</figcaption></figure>
+    <figure class="slide"><img src="img/gongwan.jpg" alt="切開的噴水貢丸，看得到裡面的內餡" loading="lazy"><p>包肉貢丸，切開有內餡</p><figcaption class="cr">粉絲專頁</figcaption></figure>
+    <figure class="slide"><img src="img/geng.jpg" alt="三盤赤肉羹" loading="lazy" style="object-position:50% 55%"><p>手工赤肉羹</p><figcaption class="cr">店家提供</figcaption></figure>
+    <figure class="slide"><img src="img/trim1.jpg" alt="在砧板上修整豬後腿肉" loading="lazy" style="object-position:50% 55%"><p>每天現場修後腿肉</p><figcaption class="cr">店家提供</figcaption></figure>
+    <figure class="slide"><img src="img/balls.jpg" alt="鐵盤上的各式貢丸" loading="lazy"><p>大的、小的、蔬菜、香菇</p><figcaption class="cr">店家提供</figcaption></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button><button aria-label="第 6 張"></button></div>
+  <div class="awning" aria-hidden="true" style="background-color:var(--broth)"></div>
+  <div class="wrap heroText">
+    <p class="k">台中西屯・水湳市場　長安路二段 323 號</p>
+    <h1>手工現做，<br><em>噴水貢丸</em>。</h1>
+    <p class="sub">溫體豬後腿肉每天在攤上修、反覆摔打。包肉的噴水貢丸，不加粉的赤肉羹。</p>
+    <div class="cta">
+      <a class="btn red" href="tel:0933467069">打電話問今天有什麼</a>
+      <a class="btn ghost" href="#menu">看品項</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">週二～週日 07:00–12:45</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="story" data-ch="故事">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>故事</p>
+      <h2>市場裡的老攤，<br>只做手工的。</h2>
+      <p class="motto">「感謝眾位客戶十多年來的支持與分享宣傳，我們定秉持良心的初衷永續經營。」<small>— 店家在 Google 評論底下的回覆</small></p>
+      <ul class="vows" aria-label="店家寫在招牌和粉專上的承諾">
+        <li>絕不添加防腐劑・硼砂</li><li>不使用組合肉</li><li>赤肉不加粉</li>
+      </ul>
+    </div>
+    <ol class="tl">
+      <li><b>2018 前後</b><h3>「十多年來的支持」</h3><p>店家回覆老客人時這樣寫：那時就已經做了十多年。</p></li>
+      <li><b>2019.01</b><h3>粉專寫下一句話</h3><p>「台中市西屯區水湳市場手工現做的包肉貢丸及不加粉赤肉。」</p></li>
+      <li><b>2023.07</b><h3>海報貼出來</h3><p>手作噴水貢丸、赤肉羹。週一公休，連假期間週一照常營業。</p></li>
+      <li><b>2025.12</b><h3>把做法寫清楚</h3><p>溫體豬後腿肉反覆摔打；赤肉手工切片、手工抓醃；羹湯用柴魚和蔬果慢熬。</p></li>
+      <li><b>2026.12</b><h3>拍下每天的工作</h3><p>攤上現場修整豬後腿肉的照片，就是這一頁「做法」那一章。</p></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="相簿，可以左右滑">
+      <figure><img src="img/redsign.jpg" alt="紅色招牌" loading="lazy"><p>紅色招牌</p><figcaption class="cr">Google 地圖</figcaption></figure>
+      <figure><img src="img/poster.jpg" alt="店家海報：手作噴水貢丸赤肉羹" loading="lazy"><p>店家海報</p><figcaption class="cr">店家提供</figcaption></figure>
+      <figure><img src="img/stall.jpg" alt="攤位全景" loading="lazy"><p>攤位</p><figcaption class="cr">店家提供</figcaption></figure>
+      <figure><img src="img/balls2.jpg" alt="兩盤不同顏色的貢丸" loading="lazy"><p>剛做好的貢丸</p><figcaption class="cr">粉絲專頁</figcaption></figure>
+      <figure><img src="img/geng2.jpg" alt="一整盤赤肉羹" loading="lazy"><p>一整盤赤肉羹</p><figcaption class="cr">Google 地圖</figcaption></figure>
+      <figure><img src="img/pinksign.jpg" alt="粉紅色的品項招牌" loading="lazy" style="object-position:30% 50%"><p>品項招牌</p><figcaption class="cr">店家提供</figcaption></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="menu" data-ch="品項">
+  <div class="wrap">
+    <p class="ch"><i>03</i>品項</p>
+    <h2>招牌上寫的七樣</h2>
+    <p class="lead">照攤位那塊粉紅招牌排的，點一格就跳到那一項。價格還沒拿到，正式上線前會換成店家的價目。</p>
+    <nav class="board" aria-label="攤位品項招牌（點了跳到那一項）">
+      <a href="#i-penshui">噴水貢丸</a><a href="#i-big">大貢丸</a><a href="#i-small">小貢丸</a><a href="#i-veg">蔬菜貢丸</a><a href="#i-paste">上品肉漿</a><a href="#i-geng">鮮味肉羹</a><a href="#i-mush">香菇貢丸</a>
+    </nav>
+    <p class="boardNote">招牌由右往左讀，跟攤位上的一樣。</p>
+
+    <div class="catbar"><nav class="cats" id="cats" aria-label="品項分類"><a href="#c0">貢丸</a><a href="#c1">肉羹</a><a href="#c2">肉漿</a><a href="#c3">攤上還有</a></nav></div>
+    <div id="menuBody">
+      <div class="cat" id="c0"><h3>貢丸<small>五種</small></h3>
+        <div class="cards">
+          <article class="card big" id="i-penshui"><figure><img src="img/gongwan.jpg" alt="切開的噴水貢丸，裡面有內餡" loading="lazy" style="object-position:50% 40%"><figcaption class="cr">粉絲專頁</figcaption></figure>
+            <div class="b"><h4>噴水貢丸<span class="tag">招牌</span></h4><p>溫體豬後腿肉反覆摔打、搓揉，外層包著內餡。粉專說煮湯、火鍋、乾吃都可以。</p><span class="price">價格待店家提供</span></div></article>
+        </div>
+        <ul class="rows">
+          <li id="i-big"><span class="n">大貢丸<small>招牌上的品項，細節待店家補充</small></span><span class="p">價格待提供</span></li>
+          <li id="i-small"><span class="n">小貢丸<small>Google 評論：「肉羹、小貢丸最合味」</small></span><span class="p">價格待提供</span></li>
+          <li id="i-veg"><span class="n">蔬菜貢丸<small>招牌上的品項，細節待店家補充</small></span><span class="p">價格待提供</span></li>
+          <li id="i-mush"><span class="n">香菇貢丸<small>招牌上的品項，細節待店家補充</small></span><span class="p">價格待提供</span></li>
+        </ul>
+        <div class="strip">
+          <figure><img src="img/balls.jpg" alt="鐵盤上的各式貢丸" loading="lazy"><figcaption class="cr">店家提供</figcaption></figure>
+          <figure><img src="img/balls2.jpg" alt="兩盤不同顏色的貢丸" loading="lazy"><figcaption class="cr">粉絲專頁</figcaption></figure>
+        </div>
+        <p class="src">照片是攤上的各式貢丸，哪一盤是哪一種，正式版請店家標。</p>
+      </div>
+      <div class="cat" id="c1"><h3>肉羹<small>招牌寫「鮮味肉羹」</small></h3>
+        <div class="cards">
+          <article class="card big" id="i-geng"><figure><img src="img/geng.jpg" alt="三盤赤肉羹" loading="lazy" style="object-position:50% 60%"><figcaption class="cr">店家提供</figcaption></figure>
+            <div class="b"><h4>赤肉羹<span class="tag">招牌</span></h4><p>純豬後腿肉手工切片、手工抓醃，不加粉、不用組合肉。羹湯用柴魚和蔬果慢熬。</p><span class="price">價格待店家提供</span></div></article>
+          <article class="card"><figure><img src="img/gengclose.jpg" alt="赤肉羹特寫" loading="lazy"><figcaption class="cr">店家提供</figcaption></figure>
+            <div class="b"><h4>赤肉羹（近看）</h4><p>一片一片手工切的赤肉。</p><span class="price">價格待店家提供</span></div></article>
+        </div>
+      </div>
+      <div class="cat" id="c2"><h3>肉漿</h3>
+        <ul class="rows">
+          <li id="i-paste"><span class="n">上品肉漿<small>招牌上的品項，細節待店家補充</small></span><span class="p">價格待提供</span></li>
+        </ul>
+      </div>
+      <div class="cat" id="c3"><h3>攤上還有<small>火鍋料</small></h3>
+        <div class="cards">
+          <article class="card"><figure><img src="img/hotpot.jpg" alt="一格一格的火鍋料" loading="lazy"><figcaption class="cr">Google 地圖</figcaption></figure>
+            <div class="b"><h4>各式火鍋料</h4><p>照片裡看得到魚板、蟹肉棒、豆腐類，品項以現場為準。</p><span class="price">價格待店家提供</span></div></article>
+          <article class="card"><figure><img src="img/hotpot2.jpg" alt="鐵盤上的丸子和火鍋料" loading="lazy"><figcaption class="cr">Google 地圖</figcaption></figure>
+            <div class="b"><h4>丸子、炸物</h4><p>攤上鐵盤一字排開，現場挑。</p><span class="price">價格待店家提供</span></div></article>
+        </div>
+      </div>
+    </div>
+    <p class="src">品項依攤位招牌與粉絲專頁 2025-12 的介紹；網路上查不到價格，實際以現場為準。</p>
+
+    <div class="order" id="order">
+      <div>
+        <h3>先訂好，到了直接拿<span class="demoTag">示範功能</span></h3>
+        <p class="lead" style="font-size:15.5px">煮火鍋、家裡拜拜、要買比較多的時候，先填好，店家看到會回電確認。</p>
+      </div>
+      <form id="orderForm">
+        <label>要買什麼<textarea name="what" rows="2" required placeholder="例：噴水貢丸 2 斤、赤肉羹 1 斤"></textarea></label>
+        <div class="two">
+          <label>哪天來拿<input name="when" required placeholder="例：週六早上 9 點"></label>
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+        </div>
+        <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        <button class="btn red" type="submit">送出詢問</button>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="craft" data-ch="做法">
+  <div class="wrap">
+    <p class="ch"><i>04</i>做法</p>
+    <h2>一早在攤上做的事</h2>
+    <p class="lead">照片是店家 2026 年 12 月拍的，文字是店家自己在粉專寫的。</p>
+    <ol class="steps">
+      <li><figure><img src="img/trim1.jpg" alt="在木砧板上修整豬後腿肉" loading="lazy"><figcaption class="cr">店家提供</figcaption></figure><div class="t"><h3>修後腿肉</h3><p>用的是新鮮溫體豬後腿肉，每天在攤上現場修整。</p></div></li>
+      <li><figure><img src="img/trim2.jpg" alt="修整好的瘦肉放在橘色托盤上" loading="lazy"><figcaption class="cr">店家提供</figcaption></figure><div class="t"><h3>反覆摔打、搓揉</h3><p><q>使貢丸呈現Q彈脆口的獨特口感</q>，一顆顆紮實不空心。</p></div></li>
+      <li><figure><img src="img/trim3.jpg" alt="鋼盆裡的豬後腿肉" loading="lazy"><figcaption class="cr">店家提供</figcaption></figure><div class="t"><h3>赤肉手工切、手工抓醃</h3><p>純豬後腿肉，全程手工，<q>不使用組合肉</q>。</p></div></li>
+      <li><figure><img src="img/gengclose.jpg" alt="赤肉羹特寫" loading="lazy"><figcaption class="cr">店家提供</figcaption></figure><div class="t"><h3>柴魚、蔬果熬羹湯</h3><p>羹湯慢熬，<q>清甜不死鹹</q>，單吃、配飯都合適。</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="news" data-ch="消息">
+  <div class="wrap">
+    <p class="ch"><i>05</i>最新消息</p>
+    <h2>攤上的公告</h2>
+    <div class="news">
+      <article><time datetime="2026-12-20">2026<b>12/20</b></time><div><h3>粉專上了新短片</h3><p>攤上現場的 15 秒短片，<a href="https://www.facebook.com/share/r/1MTskUV7FJ/" target="_blank" rel="noopener">到粉專看</a>。</p></div></article>
+      <article><time>每週</time><div><h3>週一公休</h3><p>海報寫「不要撲空」：週一休息，但連假期間的週一照常營業。</p></div></article>
+      <article><time datetime="2025-12-04">2025<b>12/4</b></time><div><h3>把貢丸和肉羹的做法寫出來</h3><p>溫體豬後腿肉、無添加漂白和防腐劑、羹湯柴魚蔬果慢熬。</p></div></article>
+    </div>
+    <p class="src">公告來源：<a href="https://www.facebook.com/p/%E5%99%B4%E6%B0%B4%E8%B2%A2%E4%B8%B8-100054276668286/" target="_blank" rel="noopener">噴水貢丸粉絲專頁</a>與攤位海報（2023-07）。</p>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>06</i>評價</p>
+    <h2>買過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>貢丸和肉羹都是手工做的 看得出老闆的用料非常實在</q><cite>ZY Ts，Google 評論（2026/12 查詢時顯示「4 年前」）　<a href="https://www.google.com/maps/place/%E6%89%8B%E5%B7%A5%E5%99%B4%E6%B0%B4%E8%B2%A2%E4%B8%B8%E8%B5%A4%E8%82%89%E7%BE%B9%E5%B0%88%E8%B3%A3%EF%BC%88%E6%B0%B4%E6%B9%B3%E5%B8%82%E5%A0%B4%EF%BC%89/@24.1765143,120.6669246,17z/data=!3m1!4b1!4m6!3m5!1s0x346917d2a4362af7:0x60cf984b977f3405!8m2!3d24.1765143!4d120.6669246!16s%2Fg%2F11ggh38qvf" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>種類多可以選自己喜歡的👍 而且品質有保證！老闆和闆娘人也很好🥰</q><cite>Stanley O.o，Google 評論（顯示「4 年前」）　<a href="https://www.google.com/maps/place/%E6%89%8B%E5%B7%A5%E5%99%B4%E6%B0%B4%E8%B2%A2%E4%B8%B8%E8%B5%A4%E8%82%89%E7%BE%B9%E5%B0%88%E8%B3%A3%EF%BC%88%E6%B0%B4%E6%B9%B3%E5%B8%82%E5%A0%B4%EF%BC%89/@24.1765143,120.6669246,17z/data=!3m1!4b1!4m6!3m5!1s0x346917d2a4362af7:0x60cf984b977f3405!8m2!3d24.1765143!4d120.6669246!16s%2Fg%2F11ggh38qvf" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>肉羹、小貢丸最合味</q><cite>洪景豪，Google 評論（顯示「6 年前」）　<a href="https://www.google.com/maps/place/%E6%89%8B%E5%B7%A5%E5%99%B4%E6%B0%B4%E8%B2%A2%E4%B8%B8%E8%B5%A4%E8%82%89%E7%BE%B9%E5%B0%88%E8%B3%A3%EF%BC%88%E6%B0%B4%E6%B9%B3%E5%B8%82%E5%A0%B4%EF%BC%89/@24.1765143,120.6669246,17z/data=!3m1!4b1!4m6!3m5!1s0x346917d2a4362af7:0x60cf984b977f3405!8m2!3d24.1765143!4d120.6669246!16s%2Fg%2F11ggh38qvf" target="_blank" rel="noopener">原文</a></cite></blockquote>
+    </div>
+    <div class="rev2">
+      <p class="owner"><b>店家回覆</b>「感謝眾位客戶十多年來的支持與分享宣傳，我們定秉持良心的初衷永續經營。謝謝！」</p>
+      <div class="score">
+        <div><b>4.5</b>Google 評分<br>（4 則，2026/12）</div>
+        <div><b>528</b>粉絲專頁追蹤<br>（2026/12）</div>
+      </div>
+    </div>
+    <p class="src">評論都是幾年前留下的；正式上線後可以請熟客到 Google 留新的評論。</p>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>幾點開？幾點收？</summary><p>週二到週日早上 7:00 到中午 12:45。市場攤位賣完可能提早收，晚來的話先打電話問。</p></details>
+      <details><summary>週一有開嗎？</summary><p>週一公休。海報寫：連假期間的週一照常營業。</p></details>
+      <details><summary>「噴水貢丸」是什麼？</summary><p>粉專的說法是「包肉貢丸」：貢丸外層裡面還包著內餡，切開看得到。</p></details>
+      <details><summary>有加防腐劑嗎？</summary><p>紅色招牌寫「絕不添加防腐劑・硼砂」，粉專也寫「無添加漂白和防腐劑」。</p></details>
+      <details><summary>赤肉羹有加粉嗎？</summary><p>粉專寫的是「不加粉赤肉」，純豬後腿肉手工切片、手工抓醃，不使用組合肉。</p></details>
+      <details><summary>貢丸怎麼吃？</summary><p>粉專說煮湯、火鍋、乾吃都可以。</p></details>
+      <details><summary>多少錢？</summary><p>網路上還沒有公開價目，請到攤上問或打 0933-467-069。正式版會放上店家的價目表。</p></details>
+      <details><summary>在市場的哪裡？</summary><p>長安路二段 323 號，找紅底白字「手工現做 噴水貢丸」的招牌。</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="awning" aria-hidden="true"></div>
+<section id="visit" data-ch="來店" style="padding-top:56px">
+  <div class="wrap">
+    <p class="ch"><i>08</i>來店</p>
+    <h2>怎麼來</h2>
+    <div class="find">
+      <figure><img src="img/redsign.jpg" alt="紅色招牌：手工現做噴水貢丸" loading="lazy"><figcaption class="cr">Google 地圖</figcaption></figure>
+      <p>進水湳市場，<br>找<em>紅色招牌</em>。</p>
+    </div>
+    <div class="visit">
+      <div class="side">
+        <div class="shop">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="2,3,4,5,6,0"><th>週二～週日</th><td>07:00–12:45</td></tr>
+            <tr data-d="1" class="off"><th>週一</th><td>公休（連假期間照常營業）</td></tr>
+          </table>
+          <p class="addr">台中市西屯區大福里長安路二段 323 號（水湳市場）<br>電話 <a href="tel:0933467069">0933-467-069</a></p>
+        </div>
+        <p class="tbd">停車、公車、從市場哪個入口進來比較近：待店家提供，正式版補上。</p>
+        <a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=%E6%89%8B%E5%B7%A5%E5%99%B4%E6%B0%B4%E8%B2%A2%E4%B8%B8%E8%B5%A4%E8%82%89%E7%BE%B9%E5%B0%88%E8%B3%A3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E9%95%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5323%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="攤位地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=24.1765143,120.6669246&z=17&output=embed"></iframe></div>
+    </div>
+    <p class="src">營業時間依 Google 商家（2026-12 查核）與店家海報，實際以店家公告為準。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">丸</span><span><b>噴水貢丸</b><small>赤肉羹專賣・水湳市場</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>台中市西屯區大福里長安路二段 323 號（水湳市場）</div>
+      <div><h4>電話</h4><a href="tel:0933467069">0933-467-069</a></div>
+      <div><h4>粉絲專頁</h4><a href="https://www.facebook.com/p/%E5%99%B4%E6%B0%B4%E8%B2%A2%E4%B8%B8-100054276668286/" target="_blank" rel="noopener">facebook「噴水貢丸」</a><br><span style="font-size:12.5px">LINE：待店家提供</span></div>
+    </div>
+    <p class="credit">本頁為店家地圖 SHOP MAP 為「手工噴水貢丸赤肉羹專賣（水湳市場）」製作的提案範例，尚未經店家授權，非官方網站。<br>
+    照片與引文出處：店家提供給 Gearly 的攤位照片（2026-12）；噴水貢丸粉絲專頁；Google 地圖公開相片與評論。版權屬原作者，正式上線前會全部換成店家提供的照片。<br>
+    提案製作：店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn red" href="tel:0933467069">打電話</a>
+  <a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=%E6%89%8B%E5%B7%A5%E5%99%B4%E6%B0%B4%E8%B2%A2%E4%B8%B8%E8%B5%A4%E8%82%89%E7%BE%B9%E5%B0%88%E8%B3%A3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E9%95%B7%E5%AE%89%E8%B7%AF%E4%BA%8C%E6%AE%B5323%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// ── 預訂詢問單：示範，不會真的送出
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '這是示範畫面，資料沒有送出。正式上線後，這張單會直接傳給店家，店家看到會回電。<br>現在要訂請直接打 <a href="tel:0933467069">0933-467-069</a>。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播：手指左右滑；桌機有左右箭頭；每 5 秒換一張，碰過就不自動換
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// ── 營業狀態：照固定營業時間（台灣時間）推算；連假週一照常營業算不到，所以寫「營業時段」
+const T = [[420, 765]], HOURS = {0: T, 1: [], 2: T, 3: T, 4: T, 5: T, 6: T};
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), today = HOURS[t.day];
+  const open = today.find(([a, b]) => t.min >= a && t.min < b), later = today.find(([a]) => t.min < a);
+  let label, txt;
+  if (open) { label = '營業時段'; txt = `今天 ${hm(open[1])} 收・實際以店家公告為準`; }
+  else if (later) { label = '還沒開'; txt = `今天 ${hm(later[0])} 開`; }
+  else { let d = t.day, k = 0; do { d = (d + 1) % 7; k++; } while (!HOURS[d].length);
+    label = today.length ? '已收攤' : '今天公休';
+    txt = `${k === 1 ? '明天' : '週' + '日一二三四五六'[d]} ${hm(HOURS[d][0][0])} 開`; }
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', !!open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt;
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d.split(',').includes(String(t.day))));
+}
+status(); setInterval(status, 60000);
+
+// ── 章節：分頁列標出現在這一章並自己滑到看得到＋進度條；品項分類跟著亮
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+}, {passive: true});
+// ── 橫向列：滑到最右邊就拿掉淡出和箭頭；箭頭點一下往左帶一段
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>

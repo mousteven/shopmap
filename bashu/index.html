@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>巴蜀牛滷｜提案設計稿（店家地圖 SHOP MAP）</title>
+<meta name="description" content="台中西區向上市場的川味牛滷。每日清晨滷製六小時，安格斯黑牛腱、牛筋、牛肚，和十四種香料滷的麻辣鴨貨。">
+<meta name="theme-color" content="#0F2244">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"巴蜀牛滷（向上市場創始店）","servesCuisine":"川味滷味","telephone":"+886-905-698-929","address":{"@type":"PostalAddress","streetAddress":"華美街214號（中美街193巷口）","addressLocality":"西區","addressRegion":"臺中市","postalCode":"403","addressCountry":"TW"},"openingHours":["Tu,We,Fr 08:00-13:00","Sa,Su 07:30-13:00"],"priceRange":"$$"}</script>
+<style>
+:root{--navy:#0F2244;--night:#0A1730;--board:#16305A;--gold:#C8A55C;--pale:#E6CF96;--chili:#B3261E;--paper:#EFEBE3;--ink:#1B2230;--line:#DCD3C2;--mute:#6B6A66;
+  --serif:'Noto Serif TC',serif;--num:'Playfair Display',Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;font-variant-numeric:lining-nums !important}
+html{scroll-behavior:smooth;scroll-padding-top:48px;-webkit-text-size-adjust:100%}
+body{font:17px/1.7 var(--sans);color:var(--ink);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:900;line-height:1.3;letter-spacing:.04em}
+h2{font-size:clamp(30px,7vw,46px);color:var(--navy)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--num);font-weight:700;font-variant-numeric:lining-nums tabular-nums}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.src{font-size:12.5px;color:var(--mute);margin-top:12px}
+figure{position:relative}
+figcaption.cr{position:absolute;right:7px;bottom:7px;font-size:10.5px;line-height:1.3;color:#fff;background:rgba(0,0,0,.5);padding:2px 6px;border-radius:4px}
+
+.demo{background:#000;color:#ddd6c8;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.demo b{color:#fff}
+
+/* 品牌列：跟著頁面滑走 */
+.nav{background:var(--night);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:38px;height:38px;border-radius:50%}
+.brand b{font:900 20px var(--serif);letter-spacing:.12em}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(200,165,92,.5);white-space:nowrap;color:#f3ecdc}
+.pill i{width:8px;height:8px;border-radius:50%;background:#8b8b8b}
+.pill.on i{background:#3fcf72;box-shadow:0 0 0 3px rgba(63,207,114,.22)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+/* 章節分頁列：固定頂部，現在這章金線 */
+.tabbar{position:sticky;top:0;z-index:20;height:48px;background:rgba(15,34,68,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(200,165,92,.35)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;position:relative;padding:11px 13px;line-height:24px;font-size:15px;font-weight:600;color:#a9b3c6;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:13px;right:13px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--gold);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:#fff}
+.tabs a.on::after{transform:none}
+.more{display:none}
+
+/* 章節開頭：壹貳參 */
+section{padding:72px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:#8a6d2f;margin-bottom:12px;letter-spacing:.1em}
+.ch i{font:900 15px/30px var(--serif);font-style:normal;width:32px;height:32px;text-align:center;border:1.5px solid currentColor;border-radius:50%}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.3}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#3d4350}
+
+/* 首屏 */
+.hero{padding:0;background:var(--night);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:46svh;min-height:290px;max-height:560px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(10,23,48,.72);border:1px solid rgba(200,165,92,.5);padding:3px 11px;border-radius:99px}
+.slide figcaption.cr{bottom:auto;top:10px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--gold)}
+.arrow{display:none}
+.heroText{padding:26px 0 34px}
+.heroText .k{font-size:14px;color:var(--pale);letter-spacing:.12em}
+.heroText h1{font-size:clamp(44px,12vw,92px);margin-top:6px;color:#fff;letter-spacing:.06em}
+.heroText .sub{margin-top:12px;font-size:16px;color:#d5dbe6;max-width:28em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.gold{background:var(--gold);color:var(--night)}
+.btn.chili{background:var(--chili);color:#fff}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(230,207,150,.6)}
+.btn.navy{background:var(--navy);color:#fff}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(200,165,92,.25);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:var(--pale)}
+
+/* 故事 */
+.story{display:grid;gap:30px}
+.motto{font:900 clamp(21px,5vw,28px)/1.6 var(--serif);margin-top:18px;color:var(--navy)}
+.motto small{display:block;font:500 14px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.tl{list-style:none;position:relative;margin-top:6px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 22px 32px}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--gold)}
+.tl li:last-child{padding-bottom:0}
+.tl b{display:block;font:700 19px var(--num);color:#8a6d2f}
+.tl h3{font-size:20px;margin:2px 0 4px;color:var(--navy)}
+.tl p{font-size:15.5px;color:#454b57}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pick span{font-size:14px;font-weight:600;padding:5px 12px;border-radius:99px;background:#fff;border:1px solid var(--line);color:var(--navy)}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 68%;scroll-snap-align:start;border-radius:12px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(10,23,48,.65);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 菜單：深藍菜單板，金框分類，跟店裡那張一樣 */
+#menu{background:var(--navy);color:#E9E4D8;background-image:radial-gradient(rgba(200,165,92,.07) 1px,transparent 1.5px);background-size:22px 22px}
+#menu h2{color:#fff}
+#menu .ch{color:var(--gold)}
+#menu .lead{color:#c3cad8}
+.catbar{position:sticky;top:47px;z-index:6;background:var(--night);margin:26px -20px 0;border-bottom:1px solid rgba(200,165,92,.3)}   /* 不透明底：淡出時不透出下面內容 */
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:6px 14px;border-radius:99px;border:1px solid rgba(200,165,92,.45);color:#e6dcc4}
+.cats a.on{background:var(--gold);border-color:var(--gold);color:var(--night)}
+.cat{padding-top:34px;scroll-margin-top:118px}
+.cat h3{display:inline-flex;align-items:baseline;gap:12px;font-size:23px;color:var(--pale);padding:6px 16px;border:1px solid var(--gold);box-shadow:inset 0 0 0 3px var(--navy),inset 0 0 0 4px rgba(200,165,92,.55);border-radius:4px}
+.cat h3 small{font:500 13.5px var(--sans);color:#c3cad8;letter-spacing:0}
+.say1{font:600 15px/1.6 var(--serif);color:#c9cfdb;margin-top:10px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.card{border-radius:10px;overflow:hidden;background:var(--board);display:flex;flex-direction:column;border:1px solid rgba(200,165,92,.22)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h4{font:600 16px/1.4 var(--serif);color:#fff;display:flex;justify-content:space-between;gap:6px}
+.card h4 .num{font-size:24px;color:var(--pale);line-height:1;white-space:nowrap}
+.card h4 .ask{font:500 12.5px var(--sans);color:#aab3c4;white-space:nowrap;align-self:center}
+.card p{font-size:13.5px;line-height:1.55;color:#c3cad8}
+.card.big{grid-column:span 2}
+.card.big img{aspect-ratio:16/10}
+.card.big h4{font-size:21px}
+.tag{font:700 11px var(--sans);color:#fff;background:var(--chili);border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:3px;white-space:nowrap}
+.tag.lim{background:transparent;color:var(--pale);border:1px solid var(--gold)}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed rgba(200,165,92,.28);font-size:16px}
+.rows .n{flex:1;color:#f1ece0}
+.rows .n small{display:block;color:#aab3c4;font-size:13px}
+.rows .p{font:500 13px var(--sans);color:#aab3c4;white-space:nowrap}
+.rows .p.num{font:700 21px var(--num);color:var(--pale)}
+.addon{font-size:13.5px;color:#aab3c4;margin-top:8px}
+.chili{display:grid;margin-top:44px;background:var(--night);border:1px solid rgba(200,165,92,.4);border-radius:14px;overflow:hidden}
+.chili img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.chili .b{padding:22px}
+.chili h3{font-size:24px;color:var(--pale)}
+.chili p{color:#c3cad8;margin:8px 0 14px;font-size:15.5px}
+.chili .num{font-size:36px;color:var(--pale)}
+#menu .src{color:#99a3b6}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.boards figure{border-radius:10px;overflow:hidden;border:1px solid rgba(200,165,92,.3)}
+.boards p{font-size:13px;color:#aab3c4;padding:6px 2px 0}
+
+/* 年菜 */
+#ny{background:#3A0E0B;color:#f1e3d2;background-image:linear-gradient(180deg,#4a120e,#2c0a08)}
+#ny h2{color:#fff}
+#ny .ch{color:var(--pale)}
+#ny .lead{color:#e3cdb8}
+.nywrap{display:grid;gap:28px}
+.sets{list-style:none;margin-top:20px}
+.sets li{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid rgba(230,207,150,.2)}
+.sets .n{flex:1;font-weight:600}
+.sets .n small{display:block;font-weight:400;color:#cdb39b;font-size:13px}
+.sets .p{font:700 26px var(--num);color:var(--pale)}
+.nyimg{border-radius:12px;overflow:hidden;border:1px solid rgba(230,207,150,.35);max-width:460px}
+.order{margin-top:26px;background:rgba(0,0,0,.25);border:1px solid rgba(230,207,150,.3);border-radius:14px;padding:22px}
+.order h3{font-size:21px;color:#fff}
+.demoTag{display:inline-block;font:700 12px var(--sans);color:#6b4a00;background:#FFE7A6;border-radius:5px;padding:1px 8px;margin-left:6px;vertical-align:3px}
+.order form{display:grid;gap:12px;margin-top:14px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.order input,.order textarea,.order select{font:16px var(--sans);padding:11px 12px;border:1px solid #d7c6ae;border-radius:8px;background:#fffaf2;color:var(--ink);width:100%}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .msg{display:none;background:#fff6e2;color:var(--ink);border-radius:10px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.news time{font:700 15px/1.2 var(--num);color:var(--pale);background:var(--navy);border-radius:8px;padding:8px 10px;text-align:center;min-width:66px}
+.news time b{display:block;font-size:25px;color:#fff}
+.news h3{font-size:18px;color:var(--navy)}
+.news p{font-size:15px;color:#454b57;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:3px solid var(--gold);padding:2px 0 2px 16px}
+.say q{font:600 19px/1.6 var(--serif);quotes:"「" "」";color:var(--navy)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:6px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.score b{display:block;font:700 36px/1.05 var(--num);color:var(--navy);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:600 28px var(--num);color:#8a6d2f;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#454b57;font-size:16px}
+
+/* 來店 */
+.corner{font:900 clamp(24px,6vw,36px)/1.45 var(--serif);margin-top:10px;color:var(--navy)}
+.visit{display:grid;gap:14px;margin-top:24px}
+.shops{display:grid;gap:12px;align-content:start}
+.shop{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;color:var(--navy)}
+.shop .pill{font-family:var(--sans);background:var(--navy)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:5px 14px 5px 0;width:1%;color:#454b57}
+.shop td{font:700 19px var(--num);padding:5px 0}
+.shop tr.me th,.shop tr.me td{color:var(--chili)}
+.shop .off td{font:400 15px var(--sans);color:#8a857b}
+.shop .note{font-size:13px;color:var(--mute);margin-top:6px}
+.map{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#e4dfd4;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--navy)}
+.line2{display:flex;flex-wrap:wrap;gap:10px}
+
+footer{background:var(--night);color:#a7b0c2;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .cols{display:grid;gap:18px}
+footer h4{color:var(--pale);font-size:14px;margin-bottom:4px}
+footer a{color:#dfe4ee}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #23324f;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,23,48,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(200,165,92,.35)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:10px;width:28px;height:28px;border-radius:50%;border:0;background:var(--gold);color:var(--night);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.3);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(78svh,720px);max-height:none}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,23,48,.92) 0,rgba(10,23,48,.6) 36%,rgba(10,23,48,0) 64%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 70px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:440px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(78svh,720px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,23,48,.75);color:var(--pale);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:30%}
+  .album{margin:30px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .card.big img{aspect-ratio:2/1}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .chili{grid-template-columns:1fr 1.1fr;align-items:center}
+  .chili img{height:100%;aspect-ratio:auto}
+  .boards{grid-template-columns:repeat(3,1fr);gap:16px}
+  .nywrap{grid-template-columns:1.1fr 1fr;gap:60px;align-items:start}
+  .order{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start;padding:30px;grid-column:span 2}
+  .order form{margin-top:0}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:repeat(3,1fr);gap:28px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after,.dots button{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="demo"><b>提案設計稿</b>　店家地圖 SHOP MAP 為巴蜀牛滷製作的提案範例，尚未經店家授權，非巴蜀牛滷官方網站；圖文版權屬原作者。</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><b>巴蜀牛滷</b></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">故事</a><a href="#menu">菜單</a><a href="#ny">年菜預購</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+    <figure class="slide"><img src="img/sanbao.jpg" alt="一盒牛腱、牛筋、牛肚，筷子夾起一塊牛筋" style="object-position:50% 45%"><p>綜合牛三寶</p><figcaption class="cr">店家 IG</figcaption></figure>
+    <figure class="slide"><img src="img/stall.jpg" alt="向上市場裡的巴蜀牛滷攤位，玻璃櫃上擺著滷味" loading="lazy"><p>向上市場，中美街 193 巷口</p><figcaption class="cr">Google 地圖相片</figcaption></figure>
+    <figure class="slide"><img src="img/wings.jpg" alt="一大盆麻辣鴨翅，滿滿乾辣椒" loading="lazy" style="object-position:50% 55%"><p>十四種香料滷的麻辣鴨翅</p><figcaption class="cr">店家 IG</figcaption></figure>
+    <figure class="slide"><img src="img/shank.jpg" alt="滷好的牛腱和蜂巢牛肚特寫" loading="lazy"><p>安格斯黑牛腱</p><figcaption class="cr">粉絲專頁</figcaption></figure>
+    <figure class="slide"><img src="img/queue.jpg" alt="早上攤位前排隊的客人" loading="lazy" style="object-position:50% 40%"><p>一早就有人排</p><figcaption class="cr">店家 IG</figcaption></figure>
+    <figure class="slide"><img src="img/chili.jpg" alt="兩罐巴蜀牛滷辣油和乾辣椒" loading="lazy"><p>蜀山油潑辣子</p><figcaption class="cr">店家 IG</figcaption></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button><button aria-label="第 6 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中西區　向上市場　EST. 2023</p>
+    <h1>一鍋火候，<br>百味人生。</h1>
+    <p class="sub">每日清晨滷製六小時。安格斯黑牛腱、牛筋、牛肚，和川椒滷的麻辣鴨貨。每天限量，賣完就收。</p>
+    <div class="cta">
+      <a class="btn gold" href="tel:0905698929">打電話預訂</a>
+      <a class="btn ghost" href="#menu">看菜單</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt"></span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="story" data-ch="故事">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>貳</i>故事</p>
+      <h2>奶奶的炭火爐，<br>四川的醬牛肉。</h2>
+      <p class="motto">「這不只是一碗牛滷，是一段，滷進記憶裡的靈魂。」<small>— 闆闆寫在 IG 上的話（2025/05）</small></p>
+      <div class="pick" aria-label="用的食材">
+        <span>美國安格斯黑牛腱</span><span>紐西蘭牛肚</span><span>澳洲牛筋</span><span>花蓮玉里鴨</span><span>大紅袍花椒</span><span>二荊條辣椒</span>
+      </div>
+    </div>
+    <ol class="tl">
+      <li><b>小時候</b><h3>門口那只炭火爐</h3><p>爺爺不吃牛，奶奶就在門口的小爐上，把牛腱、牛筋慢慢煨到軟嫩入味。那鍋紅燒牛肉，是闆闆最期待的味道。</p></li>
+      <li><b>長大後</b><h3>去了四川</h3><p>四川的醬牛肉沒有鋪張的調味，只有樸實。闆闆說，他在那裡找回了家的溫度。</p></li>
+      <li><b>2023.06</b><h3>向上市場開張</h3><p>回台灣創立巴蜀牛滷。選安格斯黑牛腱，用大紅袍花椒、二荊條、燈籠椒、子彈頭辣椒，把兩段記憶滷在同一鍋。</p></li>
+      <li><b>2025.11</b><h3>新菜單上線</h3><p>「新菜單不是改味道，是改心情。滷得更有個性一點、辣得更有邏輯一點。」</p></li>
+      <li><b>2026</b><h3>二店：蜀山鵝滷</h3><p>潮汕滷鵝、豉油雞，週五到週日早上開，售完即收。</p></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="相簿，可以左右滑">
+      <figure><img src="img/boss.jpg" alt="闆闆在攤位上切滷味" loading="lazy" style="object-position:30% 50%"><p>現切</p><figcaption class="cr">店家 IG</figcaption></figure>
+      <figure><img src="img/pot.jpg" alt="滷鍋裡浮著滿滿乾辣椒" loading="lazy"><p>麻辣滷鍋</p><figcaption class="cr">Google 地圖相片</figcaption></figure>
+      <figure><img src="img/duckset.jpg" alt="鴨翅、鴨掌、鴨舌和一罐辣油擺在砧板上" loading="lazy" style="object-position:62% 50%"><p>麻辣鴨貨</p><figcaption class="cr">店家 IG</figcaption></figure>
+      <figure><img src="img/pack.jpg" alt="闆闆裝袋出餐，客人在旁邊等" loading="lazy"><p>裝袋出餐</p><figcaption class="cr">Google 地圖相片</figcaption></figure>
+      <figure><img src="img/counter.jpg" alt="攤位玻璃櫃和菜單立牌" loading="lazy"><p>攤位</p><figcaption class="cr">粉絲專頁</figcaption></figure>
+      <figure><img src="img/boss2.jpg" alt="攤位上的滷味盤" loading="lazy"><p>出餐盤</p><figcaption class="cr">店家 IG</figcaption></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="menu" data-ch="菜單">
+  <div class="wrap">
+    <p class="ch"><i>參</i>菜單</p>
+    <h2>今天滷了什麼</h2>
+    <p class="lead">每一樣都是單獨火候，不拼盤。菜單板上只標了牛三寶和辣油的價格，其他品項請打電話或到攤位問當天的價錢。</p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="菜單分類"><a href="#c0">招牌三寶</a><a href="#c1">經典牛味</a><a href="#c2">限量珍品</a><a href="#c3">麻辣鴨貨</a><a href="#c4">私房・小食</a><a href="#c5">辣油</a></nav></div>
+
+    <div class="cat" id="c0"><h3>入門之選<small>初識滷香</small></h3>
+      <p class="say1">給第一次走進巴蜀的你，經典三寶，一盤見真章。</p>
+      <div class="cards">
+        <article class="card big"><figure><img src="img/sanbao.jpg" alt="綜合牛三寶" loading="lazy" style="object-position:50% 60%"><figcaption class="cr">店家 IG</figcaption></figure>
+          <div class="b"><h4><span>綜合牛三寶<span class="tag">招牌</span></span><span class="num">300 <small style="font:500 13px var(--sans);color:#aab3c4">單人</small></span></h4><p>牛腱 × 牛筋 × 牛肚，一次吃到三樣。雙人份 500 元。店家建議：初次來訪或外帶首選。</p></div></article>
+      </div>
+      <ul class="rows"><li><span class="n">綜合牛三寶<small>雙人份</small></span><span class="p num">500</span></li></ul>
+    </div>
+
+    <div class="cat" id="c1"><h3>經典牛味<small>滷之深味</small></h3>
+      <p class="say1">滷，不只是入味，而是火候的修行。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/shank.jpg" alt="安格斯黑牛腱" loading="lazy"><figcaption class="cr">粉絲專頁</figcaption></figure>
+          <div class="b"><h4><span>美國安格斯黑牛腱<span class="tag">招牌</span></span><span class="ask">價格洽詢</span></h4><p>香氣厚實。店裡的招牌，半筋半肉。</p></div></article>
+        <article class="card"><figure><img src="img/tripe.jpg" alt="蜂巢牛肚" loading="lazy"><figcaption class="cr">Google 地圖相片</figcaption></figure>
+          <div class="b"><h4><span>紐西蘭牛肚</span><span class="ask">價格洽詢</span></h4><p>蜂巢牛肚，清洗汆燙去腥後再滷，Q 彈好嚼。</p></div></article>
+      </div>
+      <ul class="rows"><li><span class="n">澳洲牛筋<small>Q 韌帶膠香</small></span><span class="p">價格洽詢</span></li></ul>
+      <p class="addon">經典牛味都可以免費升級成麻辣滷味。</p>
+    </div>
+
+    <div class="cat" id="c2"><h3>限量珍品<small>週末才有的</small></h3>
+      <ul class="rows">
+        <li><span class="n">澳洲和牛舌<span class="tag lim">六日限定</span><small>細膩層次</small></span><span class="p">價格洽詢</span></li>
+        <li><span class="n">美國安格斯牛肋條<small>薄筋肉香的完美比例</small></span><span class="p">價格洽詢</span></li>
+        <li><span class="n">特選級安格斯牛小排<span class="tag lim">六日限定</span><small>脂香滲骨。年菜單點 1,000 元起</small></span><span class="p">價格洽詢</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c3"><h3>川魂之選<small>麻辣無界</small></h3>
+      <p class="say1">一辣一香，各有風骨。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/wings.jpg" alt="麻辣玉里鴨翅" loading="lazy"><figcaption class="cr">店家 IG</figcaption></figure>
+          <div class="b"><h4><span>麻辣玉里鴨翅<small style="font:400 12px var(--sans);color:#aab3c4"> 4 入</small><span class="tag">招牌</span></span><span class="ask">價格洽詢</span></h4><p>花蓮玉里鴨，勁辣入骨。</p></div></article>
+        <article class="card"><figure><img src="img/wings2.jpg" alt="麻辣鴨掌" loading="lazy"><figcaption class="cr">Google 地圖相片</figcaption></figure>
+          <div class="b"><h4><span>麻辣鴨掌<small style="font:400 12px var(--sans);color:#aab3c4"> 8 入</small></span><span class="ask">價格洽詢</span></h4><p>膠滑生香。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">麻辣鴨舌<small>8 入組，麻香鮮脆</small></span><span class="p">價格洽詢</span></li>
+        <li><span class="n">麻辣鴨胗<small>3 入組，香韻持久</small></span><span class="p">價格洽詢</span></li>
+      </ul>
+      <p class="addon">店家說：熱的吃、冰的吃、配飯吃都對味。真空包裝，可以放冰箱。</p>
+    </div>
+
+    <div class="cat" id="c4"><h3>私房滷香・川味小食<small>看日子供應</small></h3>
+      <ul class="rows">
+        <li><span class="n">五香豬肋排<small>依骨頭支數供應</small></span><span class="p">價格洽詢</span></li>
+        <li><span class="n">潮汕滷花枝<span class="tag lim">季節限定</span></span><span class="p">價格洽詢</span></li>
+        <li><span class="n">麻辣豆干<span class="tag lim">假日限定</span></span><span class="p">價格洽詢</span></li>
+        <li><span class="n">陳醋川耳<span class="tag lim">週六限定</span></span><span class="p">價格洽詢</span></li>
+        <li><span class="n">熗拌酸辣蓮藕<span class="tag lim">週二、五限定</span></span><span class="p">價格洽詢</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c5"><h3>帶一罐回家<small>辣油</small></h3>
+      <div class="chili">
+        <figure><img src="img/chili.jpg" alt="蜀山油潑辣子" loading="lazy"><figcaption class="cr">店家 IG</figcaption></figure>
+        <div class="b">
+          <h3 style="border:0;box-shadow:none;padding:0">蜀山油潑辣子</h3>
+          <p>四川大紅袍花椒，加二荊條、子彈頭、燈籠椒，用菜籽油做。店家說它「麻而不燥，香辣適中」，拌麵、炒菜、沾水餃都好用。從試營運就有了。</p>
+          <p style="margin:0 0 14px"><span class="num">250</span>　元／200g 罐裝</p>
+          <a class="btn gold" href="tel:0905698929">打電話訂一罐</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="boards">
+      <figure><img src="img/menu2025b.jpg" alt="2025 年 11 月新菜單：入門之選、職人之選、川魂之選、佐味小品" loading="lazy"><figcaption class="cr">店家 IG</figcaption></figure>
+      <figure><img src="img/menu2025.jpg" alt="菜單板：經典牛味、限量珍品、私房滷香、川味小食" loading="lazy"><figcaption class="cr">店家 IG</figcaption></figure>
+    </div>
+    <p class="src">品項與價格依 2025/11 店家 IG 公布的新菜單，實際以現場為準。每日新鮮現做，數量有限，建議提前預訂。</p>
+  </div>
+</section>
+
+<section id="ny" data-ch="年菜預購">
+  <div class="wrap nywrap">
+    <div>
+      <p class="ch"><i>肆</i>年菜預購</p>
+      <h2>好好過年，好好吃飯。</h2>
+      <p class="lead">2027 新春限定，現在開放預購。今年新增代切服務，年夜飯的牛三寶，切好帶回家就能上桌。</p>
+      <ul class="sets">
+        <li><span class="n">新春套組<small>經典牛三寶：牛腱、牛筋、牛肚</small></span><span class="p">600</span></li>
+        <li><span class="n">新春套組</span><span class="p">800</span></li>
+        <li><span class="n">新春套組</span><span class="p">1,600</span></li>
+        <li><span class="n">滷牛小排<small>單點</small></span><span class="p">1,000 起</span></li>
+      </ul>
+      <p class="src" style="color:#cdb39b">另可單點滷牛腱（一顆）、滷牛肚（半顆）、滷牛筋（一條）、滷牛肋條（一條）、滷豬肋排（五隻），麻辣鴨腳、鴨舌、鴨翅（一組）。各套組內容與單點價格請洽店家。年節期間現場真空包裝要等比較久，要代切或真空包裝請先預約。</p>
+    </div>
+    <figure class="nyimg"><img src="img/ny2027.jpg" alt="巴蜀牛滷 2027 新春年味限定預購海報" loading="lazy"><figcaption class="cr">店家 IG</figcaption></figure>
+    <div class="order" id="order">
+      <div>
+        <h3>年菜、預留預訂<span class="demoTag">示範功能</span></h3>
+        <p class="lead" style="font-size:15.5px;color:#e3cdb8">常常不到中午就賣完。先填好要什麼、哪天來拿，店家看到會回電確認。</p>
+      </div>
+      <form id="orderForm">
+        <label>要訂什麼<textarea name="what" rows="2" required placeholder="例：新春套組 800 一份、麻辣鴨翅兩組，要代切"></textarea></label>
+        <div class="two">
+          <label>取貨日期<input name="when" type="date" required></label>
+          <label>取貨方式<select name="how"><option>到攤位自取</option><option>冷凍宅配</option></select></label>
+        </div>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <button class="btn gold" type="submit">送出預訂</button>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="消息">
+  <div class="wrap">
+    <p class="ch"><i>伍</i>最新消息</p>
+    <h2>攤位的公告</h2>
+    <div class="news">
+      <article><time datetime="2026-11-30">2026<b>11/30</b></time><div><h3>2027 年菜開放預購</h3><p>牛三寶套組 600／800／1,600 元，今年新增代切。私訊或打電話預訂。</p></div></article>
+      <article><time datetime="2026-06-12">2026<b>6月</b></time><div><h3>二店蜀山鵝滷</h3><p>潮汕滷鵝、豉油雞（高雄月世界放牧土雞），週五到週日 08:00–12:00，售完即收。</p></div></article>
+      <article><time datetime="2025-11-05">2025<b>11/5</b></time><div><h3>新菜單上線</h3><p>分成入門、職人、川魂、佐味四區；新增週末限定的和牛舌、牛小排。</p></div></article>
+    </div>
+    <p class="src">最新公告看 <a href="https://www.instagram.com/bashu__2023/" target="_blank" rel="noopener">Instagram @bashu__2023</a>。</p>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>陸</i>評價</p>
+    <h2>買過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>牛腱切得很厚實，吃起來軟嫩不會柴，牛筋也是滷到超Q超入味</q><cite>Rick chen，Google 評論，2026/12　<a href="https://www.google.com/maps/place/%E5%B7%B4%E8%9C%80%E7%89%9B%E6%BB%B7%EF%BC%88%E5%90%91%E4%B8%8A%E5%B8%82%E5%A0%B4%E5%89%B5%E5%A7%8B%E5%BA%97%EF%BC%89/@24.1472053,120.6589818,17z" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>買牛肉製品可以附滷湯，稀釋後下麵下青菜，就是一碗牛肉麵了</q><cite>PingTse Chan，Google 評論，約 2024　<a href="https://www.google.com/maps/place/%E5%B7%B4%E8%9C%80%E7%89%9B%E6%BB%B7%EF%BC%88%E5%90%91%E4%B8%8A%E5%B8%82%E5%A0%B4%E5%89%B5%E5%A7%8B%E5%BA%97%EF%BC%89/@24.1472053,120.6589818,17z" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>每個星期必買的美食……先預訂可省去許多時間</q><cite>大漢D.H.，Google 評論，約 2025　<a href="https://www.google.com/maps/place/%E5%B7%B4%E8%9C%80%E7%89%9B%E6%BB%B7%EF%BC%88%E5%90%91%E4%B8%8A%E5%B8%82%E5%A0%B4%E5%89%B5%E5%A7%8B%E5%BA%97%EF%BC%89/@24.1472053,120.6589818,17z" target="_blank" rel="noopener">原文</a></cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>4.7</b>Google 評分<br>（47 則，2026/12）</div>
+      <div><b>296</b>Instagram 粉絲<br>（2026/12）</div>
+      <div><b>202</b>Facebook 追蹤<br>（2026/12）</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>柒</i>常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>幾點去比較買得到？</summary><p>每天只滷固定的量，熱門品項常提前賣完。Google 評論常有人說 10、11 點到就剩不多，建議早點去或先預訂。</p></details>
+      <details><summary>怎麼預訂？</summary><p>打 0905-698-929，或加入菜單板上 QR code 的 LINE 群組，也可以在 Instagram 私訊。</p></details>
+      <details><summary>可以宅配嗎？</summary><p>可以，店家有冷凍宅配和店取。運費與出貨日請先問店家。</p></details>
+      <details><summary>不吃辣也能買嗎？</summary><p>可以。牛腱、牛筋、牛肚是原味滷，想吃辣可以免費升級成麻辣滷味。鴨翅、鴨掌、鴨舌、鴨胗是麻辣的。</p></details>
+      <details><summary>限定品哪天有？</summary><p>和牛舌、牛小排是週六日；陳醋川耳週六；麻辣豆干假日；熗拌酸辣蓮藕週二、週五；潮汕滷花枝看季節。</p></details>
+      <details><summary>可以停車嗎？</summary><p>攤位在向上市場裡，汽車不好停，建議走路或騎機車來。</p></details>
+      <details><summary>哪天休息？</summary><p>每週一、週四公休。其他天大約中午到下午一點收，售完就提早收。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" data-ch="來店" style="padding-top:56px;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <p class="ch"><i>捌</i>來店</p>
+    <h2>怎麼來</h2>
+    <p class="corner">向上市場裡，<br>中美街 193 巷口。</p>
+    <p class="lead">403 臺中市西區華美街 214 號（店面在中美街 193 巷口）。</p>
+    <div class="visit">
+      <div class="shops">
+        <div class="shop">
+          <h3>巴蜀牛滷 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="巴蜀牛滷營業時間">
+            <tr data-d="2,3,5"><th>週二、三、五</th><td>08:00–13:00</td></tr>
+            <tr data-d="6,0"><th>週六、日</th><td>07:30–13:00</td></tr>
+            <tr data-d="1,4" class="off"><th>週一、四</th><td>公休</td></tr>
+          </table>
+          <p class="note">售完為止。Instagram 簡介寫平日 12:00 收，晚來可能已經收攤。</p>
+        </div>
+        <ul class="ways">
+          <li><b>停車</b><span>市場內不好停，建議走路或騎機車</span></li>
+          <li><b>預訂</b><span>電話 <a href="tel:0905698929">0905-698-929</a>，或 LINE 群組、IG 私訊</span></li>
+        </ul>
+        <div class="line2">
+          <a class="btn navy" href="https://www.google.com/maps/search/?api=1&query=%E5%B7%B4%E8%9C%80%E7%89%9B%E6%BB%B7%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A1%97214%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+          <a class="btn ghost" style="color:var(--navy);border-color:var(--gold)" href="https://line.me/ti/g2/YgObgQlppNNDTDrMwRBimEq25_7jiPPGIbwhTA" target="_blank" rel="noopener">加入 LINE 訂購群組</a>
+        </div>
+      </div>
+      <div class="map"><iframe title="巴蜀牛滷地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=24.1472053,120.6589818&z=17&hl=zh-TW&output=embed"></iframe></div>
+    </div>
+    <p class="src">營業時間依 2026/12 Google 地圖，實際以店家公告為準。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><b>巴蜀牛滷</b></a>
+    <div class="cols">
+      <div><h4>地址</h4>403 臺中市西區華美街 214 號（中美街 193 巷口）</div>
+      <div><h4>訂購專線</h4><a href="tel:0905698929">0905-698-929</a></div>
+      <div><h4>社群</h4><a href="https://www.instagram.com/bashu__2023/" target="_blank" rel="noopener">Instagram @bashu__2023</a><br><a href="https://www.facebook.com/100093853620494" target="_blank" rel="noopener">Facebook 巴蜀牛滷</a></div>
+    </div>
+    <p class="credit">本頁為店家地圖 SHOP MAP 為巴蜀牛滷製作的提案範例，尚未經店家授權，非官方網站。<br>
+    照片與引文出處：巴蜀牛滷 Instagram 與 Facebook 粉絲專頁；Google 地圖商家相片與評論（經 Gearly 介紹頁整理）。版權屬原作者，正式上線前會全部換成店家提供的照片。<br>
+    提案製作：店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn gold" href="tel:0905698929">打電話</a>
+  <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E5%B7%B4%E8%9C%80%E7%89%9B%E6%BB%B7%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E8%8F%AF%E7%BE%8E%E8%A1%97214%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// 預訂單：示範，不會真的送出
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '這是示範畫面，資料沒有送出。正式上線後，這張單會直接傳給店家，店家看到會回電確認。<br>現在要訂請直接打 <a href="tel:0905698929">0905-698-929</a>。';
+  m.classList.add('on');
+});
+
+// 首屏輪播：手指左右滑；桌機有箭頭；每 5 秒換一張，碰過就停
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// 營業狀態：照固定營業時間（台灣時間）推算；售完提早收算不到，所以寫「營業時段」
+const HOURS = {0:[[450,780]],1:[],2:[[480,780]],3:[[480,780]],4:[],5:[[480,780]],6:[[450,780]]};
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), today = HOURS[t.day];
+  const open = today.find(([a, b]) => t.min >= a && t.min < b), later = today.find(([a]) => t.min < a);
+  let label, txt;
+  if (open) { label = '營業時段'; txt = `今天 ${hm(open[1])} 收，售完為止`; }
+  else if (later) { label = '還沒開'; txt = `今天 ${hm(later[0])} 開`; }
+  else { let d = t.day, k = 0; do { d = (d + 1) % 7; k++; } while (!HOURS[d].length);
+    label = today.length ? '已收攤' : '今天公休';
+    txt = `${k === 1 ? '明天' : '週' + '日一二三四五六'[d]} ${hm(HOURS[d][0][0])} 開`; }
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', !!open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt;
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d.split(',').includes(String(t.day))));
+}
+status(); setInterval(status, 60000);
+
+// 章節：分頁列亮現在這章並滑到看得到＋進度條；菜單分類跟著亮
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+let lastC = -2;
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 170) c = i; });
+  if (c === lastC) return; lastC = c;
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) cats.scrollTo({left: catLinks[c].offsetLeft - cats.clientWidth / 2 + catLinks[c].clientWidth / 2});
+}, {passive: true});
+// 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>

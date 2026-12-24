@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>光之遇見·美｜提案設計稿（店家地圖 SHOP MAP）</title>
+<meta name="description" content="台中北區山西路的一樓店面：霧眉、男士眉、美瞳線、美睫、洛靈神性覺察陪伴與霧眉教學。每天 09:00–19:00，預約制。">
+<meta name="theme-color" content="#22233A">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"光之遇見·美 Shiny Beauty","telephone":"+886-909-138-866","address":{"@type":"PostalAddress","streetAddress":"山西路二段8巷21號1樓","addressLocality":"北區","addressRegion":"台中市","addressCountry":"TW"},"openingHours":"Mo-Su 09:00-19:00","priceRange":"$$"}</script>
+<style>
+:root{--night:#22233A;--night2:#2E3050;--gold:#A87B32;--gold2:#D6B26E;--ivory:#FAF6EF;--mist:#F1EADF;--line:#E4D9C8;--ink:#2B2622;--mute:#7A6F63;--dusk:#56688A;
+  --serif:'Noto Serif TC',serif;--latin:'Cormorant Garamond','Noto Serif TC',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:16.5px/1.75 var(--sans);color:var(--ink);background:var(--ivory);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.3;letter-spacing:.04em}
+h2{font-size:clamp(28px,6.6vw,42px);color:var(--night)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.en{font-family:var(--latin);font-style:italic;font-weight:500;letter-spacing:.02em}
+.num{font-family:var(--latin);font-weight:600;font-variant-numeric:lining-nums tabular-nums}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.src{font-size:12.5px;color:var(--mute);margin-top:12px}
+figure{position:relative}
+figcaption.cr{position:absolute;right:7px;bottom:7px;font-size:10.5px;line-height:1.3;color:#fff;background:rgba(0,0,0,.42);padding:2px 6px;border-radius:5px}
+
+.demo{background:#111;color:#e9e3d6;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.demo b{color:#fff}
+
+/* 品牌列（跟著頁面滑走） */
+.nav{background:var(--ivory)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{height:38px;width:auto}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--ink)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#a39a8f}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--gold2);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+/* 章節分頁列：固定在頂部 */
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(250,246,239,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#8a7f72;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--gold);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--night)}
+.tabs a.on::after{transform:none}
+.more{display:none}
+
+/* 章節開頭：月牙＋號碼＋名稱 */
+section{padding:76px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:700;letter-spacing:.12em;color:var(--gold);margin-bottom:14px}
+.ch i{font:600 17px var(--latin);font-style:normal;letter-spacing:0}
+.ch::before{content:"";width:14px;height:14px;border-radius:50%;box-shadow:-4px 3px 0 0 currentColor;transform:rotate(-20deg);flex:none;margin-left:4px}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.3}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#4d453e}
+
+/* 首屏 */
+.hero{padding:0;background:var(--night);color:#F4EEE3;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:46svh;min-height:280px;max-height:560px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(20,20,35,.55);padding:3px 11px;border-radius:99px;color:#fff}
+.slide figcaption.cr{bottom:auto;top:10px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:#fff}
+.arrow{display:none}
+.heroText{padding:28px 0 36px}
+.heroText .k{font-size:14px;color:var(--gold2);letter-spacing:.1em}
+.heroText h1{font-size:clamp(34px,9vw,68px);font-weight:500;margin-top:8px;letter-spacing:.06em;line-height:1.35}
+.heroText h1 em{font-style:normal;color:var(--gold2)}
+.heroText .sub{margin-top:12px;font-size:15.5px;opacity:.9;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:99px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;letter-spacing:.04em}
+.btn.gold{background:var(--gold2);color:var(--night)}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn.night{background:var(--night);color:#fff}
+.btn.line{background:#06C755;color:#fff}
+.today{display:flex;align-items:center;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:#cfc8bb}
+
+/* 品牌 */
+.story{display:grid;gap:30px}
+.motto{font:500 clamp(21px,5vw,28px)/1.7 var(--serif);margin-top:18px;color:var(--night)}
+.motto small{display:block;font:500 13.5px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.tl{list-style:none;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:var(--gold2)}
+.tl li{position:relative;padding:0 0 22px 32px}
+.tl li::before{content:"";position:absolute;left:0;top:8px;width:15px;height:15px;border-radius:50%;background:var(--ivory);border:2px solid var(--gold)}
+.tl li:last-child{padding-bottom:0}
+.tl b{display:block;font:600 18px var(--latin);color:var(--gold)}
+.tl h3{font-size:19px;margin:2px 0 4px}
+.tl p{font-size:15px;color:#5a5149}
+.duo{display:grid;gap:16px;margin-top:44px}
+.who{display:grid;grid-template-columns:118px 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px}
+.who img{width:118px;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.who .role{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:var(--gold)}
+.who.soul .role{color:var(--dusk)}
+.who h3{font-size:22px}
+.who p{font-size:14.5px;color:#5a5149;margin-top:4px}
+.who .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.who .tags span{font-size:12px;padding:1px 9px;border-radius:99px;background:var(--mist);color:#6b6157}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 66%;scroll-snap-align:start;border-radius:16px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(20,20,35,.5);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 服務價目 */
+#menu{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#FFFFFF;margin:26px -20px 0;border-bottom:1px solid var(--line)}   /* 不透明底：淡出時不透出下面內容 */
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 15px;border-radius:99px;background:var(--mist);color:#5a5149}
+.cats a.on{background:var(--night);color:#fff}
+.cat{padding-top:32px;scroll-margin-top:112px}
+.cat h3{font-size:24px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border-radius:16px;overflow:hidden;background:var(--ivory);display:flex;flex-direction:column;border:1px solid var(--line)}
+.card figure{flex:none}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.card .b{padding:11px 13px 15px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h4{font-size:16px;line-height:1.4}
+.price{display:flex;align-items:baseline;gap:4px;color:var(--gold)}
+.price .num{font-size:26px;line-height:1}
+.price small{font-size:12px;color:var(--mute)}
+.price.ask{font-size:14px;font-weight:700}
+.card p{font-size:13.5px;line-height:1.6;color:#62584f}
+.card.big{grid-column:span 2}
+.card.big img{aspect-ratio:16/11;object-position:50% 30%}
+.card.big h4{font-size:20px}
+.card.soul{background:#EEF0F5;border-color:#D9DDE7}
+.card:only-child{grid-column:span 2;flex-direction:row}
+.card:only-child figure{flex:0 0 44%}
+.card:only-child img{height:100%;aspect-ratio:auto;min-height:220px}
+.card:only-child .b{justify-content:center}
+.card.soul .price{color:var(--dusk)}
+.tag{font-size:11px;font-weight:700;color:#fff;background:var(--gold);border-radius:5px;padding:1px 6px;margin-left:5px;vertical-align:2px;white-space:nowrap;font-family:var(--sans);letter-spacing:0}
+.tag.blue{background:var(--dusk)}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13px}
+.rows .p{font:600 21px var(--latin);font-variant-numeric:lining-nums;color:var(--night)}
+.rows .p.ask{font:700 14px var(--sans);color:var(--mute)}
+.addon{font-size:13.5px;color:var(--mute);margin-top:8px}
+.free{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px 16px;border-radius:16px;background:var(--night);color:#efe8dc;font-size:14.5px}
+.free b{font:600 34px/1 var(--latin);color:var(--gold2)}
+.free strong{color:#fff;display:block;font-size:16px}
+.note{margin-top:14px;font-size:13px;color:#5a6378;background:#EEF0F5;border-radius:12px;padding:10px 14px}
+
+/* 預約單（示範） */
+.order{margin-top:40px;background:var(--ivory);border-radius:22px;padding:22px;border:1px solid var(--line)}
+.order h3{font-size:22px}
+.demoTag{display:inline-block;font-size:12px;font-weight:700;color:#8a5a00;background:#FFF1C9;border-radius:6px;padding:1px 8px;margin-left:6px;vertical-align:3px;font-family:var(--sans);letter-spacing:0}
+.order form{display:grid;gap:12px;margin-top:14px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.order input,.order textarea,.order select{font-size:16px;padding:11px 12px;border:1px solid #d9cdb9;border-radius:12px;background:#fff;width:100%}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .msg{display:none;background:#EEF0F5;border-radius:12px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+/* 作品 */
+#works{background:var(--night);color:#e9e2d5}
+#works h2{color:#fff}
+#works .ch{color:var(--gold2)}
+#works .lead{color:#cfc7b9}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:26px;border-radius:20px;overflow:hidden}
+.ba img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 25%}
+.ba p{position:absolute;left:10px;top:10px;font-size:13px;font-weight:700;background:rgba(255,255,255,.9);color:var(--night);padding:2px 10px;border-radius:99px}
+.ba figure:last-child p{background:var(--gold2)}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:14px -20px 0;padding:0 20px}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 44%;scroll-snap-align:start;border-radius:14px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.gal p{position:absolute;left:8px;bottom:8px;font-size:12.5px;color:#fff;background:rgba(20,20,35,.55);padding:1px 8px;border-radius:99px}
+#works .hint{color:#a9a194}
+
+/* 教學 */
+.acad{display:grid;gap:28px}
+.acad .ph{border-radius:20px;overflow:hidden}
+.acad .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:14.5px;font-weight:600;line-height:1.45}
+.steps{list-style:none;counter-reset:s;margin-top:22px;border-top:1px solid var(--line)}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:6px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:"0" counter(s);font:600 24px/1.2 var(--latin);color:var(--gold)}
+.steps h4{font-size:17px}
+.steps p{font-size:14.5px;color:#5a5149;margin-top:2px}
+.fee{margin-top:18px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:14.5px;color:#5a5149}
+.fee b{font:600 34px/1 var(--latin);color:var(--gold)}
+
+/* 消息 */
+#news{background:var(--mist)}
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.news time{font:600 14px/1.2 var(--latin);color:var(--gold2);background:var(--night);border-radius:12px;padding:8px 10px;text-align:center;min-width:66px}
+.news time b{display:block;font-size:24px;color:#fff}
+.news h3{font-size:18px}
+.news p{font-size:14.5px;color:#5a5149;margin-top:2px}
+.news .thumb{grid-column:1/-1;border-radius:12px;overflow:hidden}
+.news .thumb img{width:100%;aspect-ratio:2/1;object-fit:cover}
+
+/* 評價 */
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:2px solid var(--gold2);padding:2px 0 2px 16px}
+.say q{font:500 19px/1.65 var(--serif);quotes:"「" "」"}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.45}
+.score b{display:block;font:600 40px/1 var(--latin);color:var(--night);margin-bottom:6px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:16.5px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:500 28px var(--latin);color:var(--gold);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#5a5149;font-size:15.5px}
+
+/* 來店 */
+.visit{display:grid;gap:14px;margin-top:24px}
+.info{display:grid;gap:12px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.shop h3 .pill{font-family:var(--sans)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:12px;text-align:center}
+.days span{font-size:13px;font-weight:600;padding:6px 0;border-radius:10px;background:var(--mist);color:#6b6157}
+.days span.me{background:var(--night);color:#fff}
+.hrs{font:600 30px var(--latin);font-variant-numeric:lining-nums;color:var(--night);margin-top:10px}
+.hrs small{font:500 14px var(--sans);color:var(--mute);margin-left:6px}
+.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#ebe4d8;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:18px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.6em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--gold)}
+
+footer{background:var(--night);color:#b9b2a6;font-size:14px;padding:46px 0 40px}
+footer .brand img{height:46px;margin-bottom:16px}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#e3dccf}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #3a3c5a;font-size:12.5px;line-height:1.75}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(250,246,239,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:52px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--night);color:#fff;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(80svh,720px);max-height:none}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(34,35,58,.9) 0,rgba(34,35,58,.6) 38%,rgba(34,35,58,0) 66%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 72px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:440px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(80svh,720px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--night);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .duo{grid-template-columns:1fr 1fr;gap:20px}
+  .who{grid-template-columns:150px 1fr;padding:20px}
+  .who img{width:150px}
+  .album figure{flex-basis:28%}
+  .album,.gal{margin-left:0;margin-right:0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .card.big img{aspect-ratio:auto;height:100%;min-height:320px}
+  .card.big{flex-direction:row}
+  .card.big figure{flex:1.2}
+  .card.big .b{flex:1;justify-content:center;padding:24px}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .order{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start;padding:32px}
+  .order form{margin-top:0}
+  .worksgrid{display:grid;grid-template-columns:1fr 1.5fr;gap:40px;align-items:start;margin-top:26px}
+  .worksgrid .ba{margin-top:0}
+  .gal figure{flex-basis:30%}
+  .gal{margin-top:0}
+  .acad{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .acad .ph{position:sticky;top:120px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .news .thumb{grid-column:auto}
+  .say{grid-template-columns:repeat(3,1fr);gap:28px}
+  .score{max-width:520px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="demo"><b>提案設計稿</b>　店家地圖 SHOP MAP 為光之遇見·美製作的提案範例，尚未經店家授權，非光之遇見·美官方網站；圖文版權屬原作者。</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="光之遇見·美 Shiny Beauty" width="106" height="38"></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">品牌故事</a><a href="#menu">服務價目</a><a href="#works">作品</a><a href="#academy">教學</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+    <figure class="slide"><img src="img/store2.jpg" alt="店內白色紗簾透進日光，窗前是沙發和小茶几"><p>山西路的一樓店面</p><figcaption class="cr">店家官網</figcaption></figure>
+    <figure class="slide"><img src="img/xuanxuan.jpg" alt="萱萱老師在店內為客人畫眉" loading="lazy" style="object-position:50% 35%"><p>先畫出來、確認好，再施作</p><figcaption class="cr">店家官網</figcaption></figure>
+    <figure class="slide"><img src="img/after.jpg" alt="霧眉施作後的正面照" loading="lazy" style="object-position:50% 28%"><p>照妳的臉設計的眉</p><figcaption class="cr">店家官網</figcaption></figure>
+    <figure class="slide"><img src="img/deer.jpg" alt="店內掛的小鹿花卉畫" loading="lazy" style="object-position:50% 40%"><p>牆上的小鹿畫</p><figcaption class="cr">店家官網</figcaption></figure>
+    <figure class="slide"><img src="img/luoling.jpg" alt="心靈美學師洛靈" loading="lazy" style="object-position:50% 25%"><p>洛靈・聊聊</p><figcaption class="cr">店家官網</figcaption></figure>
+    <figure class="slide"><img src="img/store1.jpg" alt="黃色牆面掛著小鹿畫，沙發區後方是美容床和化妝鏡" loading="lazy"><p>小鹿畫下的美容床</p><figcaption class="cr">店家官網</figcaption></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button><button aria-label="第 6 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中北區・霧眉／美瞳線／美睫／心靈陪伴</p>
+    <h1>由內而外，<br>看見自己的<em>光</em>，<br>遇見自己的<em>美</em>。</h1>
+    <p class="sub">兩位老師，兩種陪伴：萱萱陪妳找到適合自己的眉眼，洛靈陪妳聊聊正在經歷的事。</p>
+    <div class="cta">
+      <a class="btn gold" href="https://line.me/R/ti/p/@776pvbxs" target="_blank" rel="noopener">LINE 預約</a>
+      <a class="btn ghost" href="#menu">看服務價目</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">每天 09:00–19:00</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="story" data-ch="品牌故事">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>品牌故事</p>
+      <h2>好看和適合，<br>是兩件事。</h2>
+      <p class="motto">「我不想替妳定義美，而是陪妳找到適合自己的樣子。」<small>— 萱萱，2026/09 寫在 Instagram 上</small></p>
+      <p class="lead">萱萱說，這間店是她和姐姐、也是合夥人洛靈一起創業開的。萱萱負責眉眼，洛靈負責心靈陪伴：一個照顧外在，一個照顧內在，就是她們的標語「由內而外」。</p>
+    </div>
+    <ol class="tl">
+      <li><b>2022</b><h3>從一對眉開始</h3><p>Instagram 上最早的霧眉作品是 2022 年 1 月貼的。</p></li>
+      <li><b>創業</b><h3>社工系畢業，走進美業</h3><p>萱萱說，她是社工系畢業的。原本可以找一份穩定的工作，但剛好有機會和姐姐、也是合夥人洛靈一起創業，就從零開始學技術、學服務、學經營。</p></li>
+      <li><b>2024.11</b><h3>辦好商業登記</h3><p>以「光之遇見美學」登記，地址就是台中北區山西路二段 8 巷這間一樓店面。</p></li>
+      <li><b>現在</b><h3>先問妳喜歡什麼</h3><p>客人說「都可以」，萱萱還是會多問幾句：「適合，交給我來分析；喜歡，留給妳自己決定。」</p></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="duo">
+      <article class="who">
+        <img src="img/xuan2.jpg" alt="美感導航師萱萱" loading="lazy">
+        <div><p class="role">美感導航師</p><h3>萱萱</h3><p>「美不一定是變成別人眼中的樣子，而是慢慢找到真正適合自己的模樣。」</p>
+        <p class="tags"><span>霧眉</span><span>眼線</span><span>美睫</span><span>舒適除毛</span><span>身體舒壓</span><span>教學</span></p></div>
+      </article>
+      <article class="who soul">
+        <img src="img/luoling.jpg" alt="心靈美學師洛靈" loading="lazy">
+        <div><p class="role">心靈美學師</p><h3>洛靈</h3><p>「我不是妳人生的答案。妳才是。我只是陪妳，一起把那些被忽略的聲音，重新聽見。」</p>
+        <p class="tags"><span>人生探索</span><span>關係探索</span><span>自我覺察</span><span>生命藍圖</span></p></div>
+      </article>
+    </div>
+    <div class="album" aria-label="店裡的照片，可以左右滑">
+      <figure><img src="img/store1.jpg" alt="店內沙發區與美容床" loading="lazy"><p>店裡</p><figcaption class="cr">店家官網</figcaption></figure>
+      <figure><img src="img/deer.jpg" alt="店內掛的小鹿花卉畫" loading="lazy"><p>牆上的小鹿畫</p><figcaption class="cr">店家官網</figcaption></figure>
+      <figure><img src="img/consult.jpg" alt="老師和客人討論眉型" loading="lazy"><p>先聊再畫</p><figcaption class="cr">店家 IG</figcaption></figure>
+      <figure><img src="img/xuanxuan.jpg" alt="萱萱為客人畫眉" loading="lazy"><p>畫出眉型、一起確認</p><figcaption class="cr">店家官網</figcaption></figure>
+      <figure><img src="img/store2.jpg" alt="白紗簾和沙發" loading="lazy"><p>窗邊</p><figcaption class="cr">店家官網</figcaption></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="menu" data-ch="服務價目">
+  <div class="wrap">
+    <p class="ch"><i>03</i>服務價目</p>
+    <h2>今天，想為自己<br>安排什麼？</h2>
+    <p class="lead">每一項都是先聊、先看、先畫出來，確認喜歡了才開始。價格依店家公開資料，實際以現場評估為準。</p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="服務分類"><a href="#c0">霧眉</a><a href="#c1">美瞳線</a><a href="#c2">美睫</a><a href="#c3">心靈陪伴</a><a href="#c4">舒壓・除毛</a><a href="#c5">教學</a></nav></div>
+    <div id="menuBody">
+      <div class="cat" id="c0"><h3>霧眉<small>女生眉・男士眉</small></h3>
+        <div class="cards">
+          <article class="card big"><figure><img src="img/w1.jpg" alt="霧眉作品" loading="lazy"><figcaption class="cr">店家官網</figcaption></figure>
+            <div class="b"><h4>半永久霧眉<span class="tag">招牌</span></h4><p class="price"><small>NT$</small><span class="num">4,500</span></p><p>高級專屬的私人訂製霧眉。先看臉型、五官比例、原生眉毛和左右差異，畫出來和妳確認好，再開始施作，約 2～3 小時。</p></div></article>
+          <article class="card"><figure><img src="img/w3men.jpg" alt="男士眉作品" loading="lazy"><figcaption class="cr">店家官網</figcaption></figure>
+            <div class="b"><h4>男士眉</h4><p class="price"><small>NT$</small><span class="num">4,500</span></p><p>不是把眉毛畫濃，是整理出乾淨、自然、有精神的眉型。</p></div></article>
+          <article class="card"><figure><img src="img/w4.jpg" alt="霧眉作品" loading="lazy"><figcaption class="cr">店家官網</figcaption></figure>
+            <div class="b"><h4>霧眉・四個月內補色</h4><p class="price"><small>NT$</small><span class="num">1,500</span></p><p>修復後看留色和眉型，再評估要不要補。</p></div></article>
+        </div>
+        <div class="free"><b>0</b><div><strong>免費眉型試畫，約 10 分鐘</strong>老師一對一幫妳畫出適合的比例，看了喜歡再決定。</div></div>
+        <ul class="rows"><li><span class="n">男士眉・四個月內補色</span><span class="p">1,500</span></li><li><span class="n">年前限定・雙人霧眉<small>兩人同行，原價 9,000（2026/11 公告）</small></span><span class="p">8,000</span></li></ul>
+      </div>
+      <div class="cat" id="c1"><h3>美瞳線<small>眼線</small></h3>
+        <div class="cards">
+          <article class="card"><figure><img src="img/w6liner.jpg" alt="妝感眼線作品" loading="lazy"><figcaption class="cr">店家官網</figcaption></figure>
+            <div class="b"><h4>魅惑有神妝感眼線</h4><p class="price"><small>NT$</small><span class="num">4,500</span></p><p>看得出妝感、眼神更有精神的款式。</p></div></article>
+        </div>
+        <ul class="rows"><li><span class="n">宛如天生隱形美瞳線<small>看不出畫過的自然款</small></span><span class="p">3,500</span></li><li><span class="n">美瞳線・四個月內補色</span><span class="p">1,500</span></li></ul>
+      </div>
+      <div class="cat" id="c2"><h3>美睫</h3>
+        <div class="cards">
+          <article class="card"><figure><img src="img/w5lash.jpg" alt="美睫自然款作品" loading="lazy"><figcaption class="cr">店家官網</figcaption></figure>
+            <div class="b"><h4>美睫・自然款</h4><p class="price"><small>NT$</small><span class="num">1,099</span></p><p>像原本就長這樣的自然感。</p></div></article>
+        </div>
+        <ul class="rows"><li><span class="n">美睫・濃密款<small>想要更濃、更明顯的選這款</small></span><span class="p">1,299</span></li></ul>
+      </div>
+      <div class="cat" id="c3"><h3>心靈陪伴<small>心靈美學師 洛靈</small></h3>
+        <div class="cards">
+          <article class="card soul"><figure><img src="img/luoling.jpg" alt="心靈美學師洛靈" loading="lazy" style="object-position:50% 20%"><figcaption class="cr">店家官網</figcaption></figure>
+            <div class="b"><h4>洛靈・聊聊<span class="tag blue">神性覺察陪伴</span></h4><p class="price ask">價格 LINE 詢問</p><p>給正在人生某個路口、想停下來看看自己的妳。不替妳選擇，也不替妳決定。</p></div></article>
+        </div>
+        <ul class="rows"><li><span class="n">高我對話：生命藍圖探索<small>連結內在神聖智慧，探索今生靈魂課題與天賦潛能</small></span><span class="p ask">LINE 詢問</span></li></ul>
+        <p class="note">這是陪伴與對話，不是醫療或心理治療，也不保證任何結果。答案在妳自己身上。</p>
+      </div>
+      <div class="cat" id="c4"><h3>舒壓・除毛<small>美感導航師 萱萱</small></h3>
+        <ul class="rows"><li><span class="n">身體放鬆舒壓</span><span class="p ask">LINE 詢問</span></li><li><span class="n">舒適除毛</span><span class="p ask">LINE 詢問</span></li></ul>
+      </div>
+      <div class="cat" id="c5"><h3>霧眉教學<small>一對一・五堂課</small></h3>
+        <ul class="rows"><li><span class="n">霧眉專業課程<small>五堂課含兩次真人實操、結業證書、一年內免費複訓</small></span><span class="p ask">見「教學」章</span></li></ul>
+        <p class="addon"><a href="#academy">看完整課程內容 →</a></p>
+      </div>
+    </div>
+    <p class="src">價格依店家在 Gearly 店家頁與官網公開的價目（2026/12 擷取）；未標價的項目店家寫「歡迎 LINE 詢問」。</p>
+
+    <div class="order" id="order">
+      <div>
+        <h3>預約詢問<span class="demoTag">示範功能</span></h3>
+        <p class="lead" style="font-size:15px">選好想做的項目和方便的時間，老師看到會用 LINE 或電話跟妳約。</p>
+      </div>
+      <form id="orderForm">
+        <label>想做的項目<select name="what" required><option value="">請選擇</option><option>免費眉型試畫</option><option>半永久霧眉</option><option>男士眉</option><option>雙人霧眉（年前限定）</option><option>美瞳線／眼線</option><option>美睫</option><option>補色</option><option>洛靈・聊聊</option><option>高我對話</option><option>放鬆舒壓／舒適除毛</option><option>霧眉教學課程</option></select></label>
+        <div class="two">
+          <label>想約哪天<input name="day" type="date" required></label>
+          <label>時段<select name="slot"><option>上午 9–12</option><option>下午 12–16</option><option>傍晚 16–19</option></select></label>
+        </div>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話或 LINE<input name="tel" required autocomplete="tel"></label>
+        </div>
+        <label>想先跟老師說的<textarea name="memo" rows="2" placeholder="例：第一次做霧眉，有點怕痛"></textarea></label>
+        <button class="btn night" type="submit">送出詢問</button>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="works" data-ch="作品">
+  <div class="wrap">
+    <p class="ch"><i>04</i>作品</p>
+    <h2>每一對眉，<br>都照那個人的臉設計。</h2>
+    <p class="lead">同一位客人，施作前和施作後。</p>
+    <div class="worksgrid">
+      <div class="ba">
+        <figure><img src="img/before.jpg" alt="霧眉施作前" loading="lazy"><p>施作前</p></figure>
+        <figure><img src="img/after.jpg" alt="霧眉施作後" loading="lazy"><p>施作後</p></figure>
+      </div>
+      <div>
+        <div class="gal" aria-label="作品，可以左右滑">
+          <figure><img src="img/w1.jpg" alt="霧眉作品" loading="lazy"><p>霧眉</p></figure>
+          <figure><img src="img/w2.jpg" alt="霧眉作品" loading="lazy"><p>霧眉</p></figure>
+          <figure><img src="img/w3men.jpg" alt="男士眉作品" loading="lazy"><p>男士眉</p></figure>
+          <figure><img src="img/w4.jpg" alt="霧眉作品" loading="lazy"><p>霧眉</p></figure>
+          <figure><img src="img/w5lash.jpg" alt="美睫自然款" loading="lazy"><p>美睫 自然款</p></figure>
+          <figure><img src="img/w6liner.jpg" alt="妝感眼線" loading="lazy"><p>妝感眼線</p></figure>
+        </div>
+        <p class="hint">← 左右滑看更多作品</p>
+      </div>
+    </div>
+    <p class="src" style="color:#a9a194">作品照片皆來自店家官網，每個人的膚質與修復狀況不同，留色與效果因人而異。</p>
+  </div>
+</section>
+
+<section id="academy" data-ch="教學">
+  <div class="wrap acad">
+    <figure class="ph"><img src="img/teach.jpg" alt="老師拿著仿皮練習板，向學員講解眉型位置" loading="lazy"><figcaption class="cr">店家官網</figcaption></figure>
+    <div>
+      <p class="ch"><i>05</i>霧眉教學</p>
+      <h2>從基礎，<br>到能獨立服務。</h2>
+      <p class="lead">學會技術只是開始，真正理解、能獨立完成，才是她們重視的學習成果。</p>
+      <div class="chips"><span>一對一<br>彈性預約</span><span>五堂課<br>兩次真人實操</span><span>頒發<br>結業證書</span><span>一年內免費複訓<br><small style="font-weight:400;color:var(--mute)">需繳交作業</small></span></div>
+      <ol class="steps">
+        <li><div><h4>上課方式</h4><p>考量上班族和媽咪，一對一為主、依妳的時間排課；報名時間相近也可能 1 對 2～3 人小班。</p></div></li>
+        <li><div><h4>上課時間</h4><p>原則上 13:00～18:00，可提前排早上，也會視進度延長。</p></div></li>
+        <li><div><h4>學什麼</h4><p>工具材料、膚質認識、五官比例、紙圖六點定位、改眉技巧、仿皮練習、針法與力道、作品拍攝與修圖。</p></div></li>
+        <li><div><h4>真人實操</h4><p>兩位真人模特兒。老師先確認妳的針法、力道、定位，再手把手帶妳走完整流程。</p></div></li>
+        <li><div><h4>結業</h4><p>符合結業要求，頒發「光之遇見・美」專業課程結業證書。</p></div></li>
+        <li><div><h4>結業後</h4><p>課後線上作業輔導、技術問題可以繼續問；還沒有工作室的學員，可預約租用美容床位。</p></div></li>
+      </ol>
+      <p class="fee"><span>學費可分期，月付</span><b>1,116</b><span>元起（3～24 期，2025/11 店家 IG 公告；總價請 LINE 詢問）</span></p>
+      <div class="cta"><a class="btn night" href="https://line.me/R/ti/p/@776pvbxs" target="_blank" rel="noopener">LINE 詢問課程</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="消息">
+  <div class="wrap">
+    <p class="ch"><i>06</i>最新消息</p>
+    <h2>店裡的公告</h2>
+    <div class="news">
+      <article><time datetime="2026-11-22">2026<b>11/22</b></time><div><h3>霧眉教學招生中</h3><p>一對一、彈性預約，五堂課含兩次真人實操，結業後一年內免費複訓。</p></div></article>
+      <article><time datetime="2026-11-19">2026<b>11/19</b></time><div><h3>年前限定・雙人霧眉 8,000</h3><p>兩人同行原價 9,000，優惠 8,000，平均一人 4,000。情侶、母女、閨蜜都可以，含免費眉型試畫。</p></div><figure class="thumb"><img src="img/promo.jpg" alt="年前限定雙人霧眉優惠海報" loading="lazy" style="object-position:50% 35%"></figure></article>
+      <article><time datetime="2025-10-25">2025<b>10/25</b></time><div><h3>免費眉型試畫</h3><p>約 10 分鐘，老師一對一幫妳畫出適合臉型的比例，親眼看過再決定。</p></div></article>
+    </div>
+    <p class="src">消息來自店家 <a href="https://www.instagram.com/shining.soul108/" target="_blank" rel="noopener">Instagram</a> 與 Google 商家動態；活動期限以店家公告為準。</p>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價" style="padding-top:56px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>評價</p>
+    <h2>來過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>環境乾淨優雅，老師熱心講解超有耐心</q><cite>宋○芳，Google 地圖評論，約 2026/11　<a href="https://www.google.com/maps/place/%E5%85%89%E4%B9%8B%E9%81%87%E8%A6%8B%E2%80%A2%E7%BE%8E/@24.1674841,120.676145,17z/data=!4m8!3m7!1s0x34693dbd5780801b:0x82baae37adb40968!8m2!3d24.1674841!4d120.676145!9m1!1b1" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>很認真畫眉毛形狀與溝通</q><cite>鍾○婷，Google 地圖評論，約 2026/12　<a href="https://www.google.com/maps/place/%E5%85%89%E4%B9%8B%E9%81%87%E8%A6%8B%E2%80%A2%E7%BE%8E/@24.1674841,120.676145,17z/data=!4m8!3m7!1s0x34693dbd5780801b:0x82baae37adb40968!8m2!3d24.1674841!4d120.676145!9m1!1b1" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>服務態度親切完美，講解清晰</q><cite>黃○貞，Google 地圖評論，約 2026/12　<a href="https://www.google.com/maps/place/%E5%85%89%E4%B9%8B%E9%81%87%E8%A6%8B%E2%80%A2%E7%BE%8E/@24.1674841,120.676145,17z/data=!4m8!3m7!1s0x34693dbd5780801b:0x82baae37adb40968!8m2!3d24.1674841!4d120.676145!9m1!1b1" target="_blank" rel="noopener">原文</a></cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>5.0</b>Google 地圖評分<br>（94 則，2026/12）</div>
+      <div><b>100%</b>Facebook 推薦<br>（71 則，2026/12）</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>08</i>常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>霧眉會痛嗎？</summary><p>每個人感受不同，大多數人都在可以接受的範圍。過程中老師會留意妳的狀況、隨時問妳；比較怕痛可以先說，不用太緊張。</p></details>
+      <details><summary>做一次要多久？</summary><p>一般約 2～3 小時。施作前會先聊喜好、看五官比例、畫出眉型和妳確認，所以時間會預留得比較寬。</p></details>
+      <details><summary>可以維持多久？要補色嗎？</summary><p>霧眉不是永久的，會隨肌膚代謝慢慢變淡，因人而異。修復後看留色和眉型再評估，四個月內補色 1,500 元。</p></details>
+      <details><summary>做完要注意什麼？</summary><p>別摳結痂、避免摩擦，照老師給的方式清潔保濕；暫時不要三溫暖、游泳、大量流汗。若紅腫疼痛持續加劇，請聯絡老師並就醫評估。</p></details>
+      <details><summary>在別家做得不滿意，可以修嗎？</summary><p>可以先讓老師看。是否能直接重新設計，要看原本的眉型、顏色和肌膚狀況，看過才會說，不會先承諾。</p></details>
+      <details><summary>可以先試畫看看嗎？</summary><p>可以。免費眉型試畫約 10 分鐘，看了喜歡再決定。施作前也請先告訴老師妳的身體狀況（例如懷孕），由老師評估是否適合。</p></details>
+      <details><summary>「洛靈・聊聊」是什麼？</summary><p>一段陪妳慢下來、說說最近的自己的對話。洛靈不替妳選擇、不替妳決定；這不是醫療或心理治療，也不保證任何結果。</p></details>
+      <details><summary>要預約嗎？</summary><p>建議先用 LINE（@776pvbxs）或電話 0909-138-866 預約，告訴老師想做的項目和方便的時間。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" data-ch="來店" style="background:var(--mist)">
+  <div class="wrap">
+    <p class="ch"><i>09</i>來店</p>
+    <h2>來店裡坐坐</h2>
+    <p class="lead">台中市北區山西路二段 8 巷 21 號，一樓店面。</p>
+    <div class="visit">
+      <div class="info">
+        <div class="shop">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span>營業時間</span></span></h3>
+          <div class="days" id="days"><span data-d="1">一</span><span data-d="2">二</span><span data-d="3">三</span><span data-d="4">四</span><span data-d="5">五</span><span data-d="6">六</span><span data-d="0">日</span></div>
+          <p class="hrs">09:00 – 19:00<small>每天・預約制</small></p>
+        </div>
+        <ul class="ways">
+          <li><b>LINE</b><span><a href="https://line.me/R/ti/p/@776pvbxs" target="_blank" rel="noopener">@776pvbxs</a>（預約最快）</span></li>
+          <li><b>電話</b><span><a href="tel:0909138866">0909-138-866</a></span></li>
+          <li><b>停車</b><span>待店家提供</span></li>
+        </ul>
+        <a class="btn night" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B1%B1%E8%A5%BF%E8%B7%AF%E4%BA%8C%E6%AE%B58%E5%B7%B721%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="光之遇見·美地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B1%B1%E8%A5%BF%E8%B7%AF%E4%BA%8C%E6%AE%B58%E5%B7%B721%E8%99%9F&z=17&hl=zh-TW&output=embed"></iframe></div>
+    </div>
+    <p class="src">營業時間依店家官網與 Google 地圖（2026/12），實際以店家公告為準。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="光之遇見·美 Shiny Beauty" width="128" height="46"></a>
+    <div class="cols">
+      <div><h4>地址</h4>台中市北區山西路二段 8 巷 21 號 1 樓<br>每天 09:00–19:00（預約制）</div>
+      <div><h4>預約</h4><a href="tel:0909138866">0909-138-866</a><br>LINE <a href="https://line.me/R/ti/p/@776pvbxs" target="_blank" rel="noopener">@776pvbxs</a></div>
+      <div><h4>社群</h4><a href="https://www.facebook.com/profile.php?id=100063970605583" target="_blank" rel="noopener">Facebook 粉絲專頁</a><br><a href="https://www.instagram.com/shining.soul108/" target="_blank" rel="noopener">Instagram @shining.soul108</a><br><a href="https://www.threads.com/@bornoflight108" target="_blank" rel="noopener">Threads @bornoflight108</a></div>
+    </div>
+    <p class="credit">本頁為店家地圖 SHOP MAP 為光之遇見·美製作的提案範例，尚未經店家授權，非官方網站。<br>
+    照片與文字出處：光之遇見·美官網（shinybeauty.pages.dev）、Instagram、Threads、Facebook；評論引自 Google 地圖。版權屬原作者，正式上線前會全部換成店家提供的照片。<br>
+    提案製作：店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn night" href="tel:0909138866">打電話</a>
+  <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%8D%80%E5%B1%B1%E8%A5%BF%E8%B7%AF%E4%BA%8C%E6%AE%B58%E5%B7%B721%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const $ = id => document.getElementById(id);
+
+// ── 預約單：示範，不會真的送出
+$('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = $('orderMsg');
+  m.innerHTML = '這是示範畫面，資料沒有送出。正式上線後，這張單會直接傳到店家的 LINE，老師看到會跟妳約時間。<br>現在要約請直接加 LINE <a href="https://line.me/R/ti/p/@776pvbxs" target="_blank" rel="noopener">@776pvbxs</a> 或打 <a href="tel:0909138866">0909-138-866</a>。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播：手指左右滑；桌機箭頭；每 5 秒換一張，碰過就停
+const sl = $('slides'), dots = $('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+$('prev').onclick = () => { auto = false; go(idx - 1); };
+$('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// ── 營業狀態：每天 09:00–19:00（台灣時間）；預約制，所以只說「營業時段」
+const OPEN = 540, CLOSE = 1140;
+function status() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  const day = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min = +p.hour * 60 + +p.minute;
+  const open = min >= OPEN && min < CLOSE;
+  const label = open ? '營業時段' : min < OPEN ? '休息中' : '已打烊';
+  const txt = open ? '今天 19:00 結束' : min < OPEN ? '今天 09:00 開始' : '明天 09:00 開始';
+  ['pill', 'pill2', 'pill3'].forEach(id => { const el = $(id); el.classList.toggle('on', open); el.lastElementChild.textContent = label; });
+  $('todayTxt').textContent = txt + '・實際以店家公告為準';
+  document.querySelectorAll('#days span').forEach(s => s.classList.toggle('me', +s.dataset.d === day));
+}
+status(); setInterval(status, 60000);
+
+// ── 章節：分頁列亮現在這章並滑到看得到＋進度條；服務分類跟著亮
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = $('tabs'), cats = $('cats');
+const bar = $('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+let lastCat = -2;
+addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  if (c === lastCat) return; lastCat = c;
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) cats.scrollTo({left: catLinks[c].offsetLeft - cats.clientWidth / 2 + catLinks[c].clientWidth / 2, behavior: 'smooth'});
+}, {passive: true});
+// ── 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+$('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>

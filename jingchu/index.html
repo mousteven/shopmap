@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>丼閦居酒屋｜提案設計稿（店家地圖 SHOP MAP）</title>
+<meta name="description" content="台中南屯龍德路的日式職人系深夜食堂。藁火稻草燒、刺身、炭火串燒，每天 17:00 開到凌晨 01:00。">
+<meta name="theme-color" content="#152238">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"丼閦居酒屋","alternateName":"DONCHU IZAKAYA","servesCuisine":"日式居酒屋","telephone":"+886-967-206-776","address":{"@type":"PostalAddress","streetAddress":"新生里龍德路一段152號","addressLocality":"南屯區","addressRegion":"臺中市","postalCode":"408022","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":24.1494901,"longitude":120.624315},"openingHours":"Mo-Su 17:00-01:00","priceRange":"$$"}</script>
+<style>
+:root{--night:#152238;--wave:#2F4C6E;--straw:#D9A441;--washi:#EEE6D3;--shu:#C23B22;--ink:#1F1C19;--line:#D6CAB0;--mute:#6E675B;
+  --kai:'LXGW WenKai TC','Kaiti TC','DFKai-SB',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.7 var(--sans);color:var(--ink);background:var(--washi);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--kai);font-weight:700;line-height:1.3}
+h2{font-size:clamp(30px,7.4vw,48px);color:var(--night)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--kai);font-weight:700;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--straw);outline-offset:3px}
+.src{font-size:12.5px;color:var(--mute);margin-top:12px}
+figure{position:relative}
+figcaption.cr{position:absolute;right:7px;bottom:7px;font-size:10.5px;line-height:1.3;color:#fff;background:rgba(0,0,0,.5);padding:2px 6px;border-radius:5px;font-family:var(--sans)}
+
+.demo{background:#0E1626;color:#d9d3c4;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.demo b{color:#fff}
+.demo span{display:block;color:var(--straw);margin-top:2px}
+
+/* 品牌列：跟著頁面滑走 */
+.nav{background:var(--night);color:var(--washi)}
+.nav .wrap{display:flex;align-items:center;gap:10px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:38px;height:38px;border-radius:50%}
+.brand b{font:700 21px var(--kai);letter-spacing:.06em}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font:600 12.5px var(--sans);padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);white-space:nowrap;color:inherit}
+.pill i{width:8px;height:8px;border-radius:50%;background:#8d8d8d}
+.pill.on i{background:var(--straw);box-shadow:0 0 0 3px rgba(217,164,65,.28)}
+.light .pill,.pill.light{background:#fff;border-color:var(--line);color:var(--ink)}
+
+/* 章節分頁列：夜色底、現在這一章底下一條稻草金 */
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(21,34,56,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.08)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:26px;font-size:15px;font-weight:600;color:rgba(238,230,211,.62);text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--straw);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:#fff}
+.tabs a.on::after{transform:none}
+.more{display:none}
+
+section{padding:72px 0}
+.ch{font:700 15px var(--kai);color:var(--shu);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.ch::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#4a453c}
+.dark{background:var(--night);color:#E4DCC8}
+.dark h2{color:#fff}
+.dark .ch{color:var(--straw)}
+.dark .lead{color:#c9c1ae}
+.warn{display:inline-block;margin-top:14px;font-size:12.5px;border:1px solid currentColor;padding:3px 10px;border-radius:6px;opacity:.8}
+
+/* 首屏 */
+.hero{padding:0;background:var(--night);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:46svh;min-height:290px;max-height:580px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(14,22,38,.62);padding:3px 10px;border-radius:99px}
+.slide figcaption.cr{bottom:auto;top:10px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--straw)}
+.arrow{display:none}
+.heroText{padding:24px 0 34px}
+.heroText .k{font-size:14px;color:#cfc6b2}
+.heroText h1{font-size:clamp(64px,19vw,132px);line-height:1;margin-top:8px;letter-spacing:.04em;display:flex;align-items:flex-end;gap:.12em}
+.heroText h1 rt{font:600 .16em var(--sans);color:var(--straw);letter-spacing:.1em}
+.heroText h1 small{font-size:.3em;line-height:1.15;writing-mode:vertical-rl;color:var(--straw);margin-bottom:.08em}
+.heroText .sub{margin-top:14px;font:400 19px/1.65 var(--kai);color:#efe8d8;max-width:22em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.straw{background:var(--straw);color:var(--night)}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.btn.night{background:var(--night);color:#fff}
+.btn.shu{background:var(--shu);color:#fff}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:#cfc6b2}
+
+/* 故事 */
+.story{display:grid;gap:34px}
+.motto{font:700 clamp(22px,5.2vw,30px)/1.6 var(--kai);margin-top:16px;color:var(--night)}
+.motto small{display:block;font:500 13.5px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:26px}
+.pillars div{background:var(--washi);padding:16px 16px 18px}
+.pillars b{display:block;font:700 34px/1.1 var(--kai);color:var(--night)}
+.pillars b em{font:600 12px var(--sans);font-style:normal;color:var(--shu);margin-left:6px;letter-spacing:.04em}
+.pillars p{font-size:14.5px;color:#4a453c;margin-top:6px;line-height:1.6}
+.tl{list-style:none;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 22px 32px}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--washi);border:3px solid var(--shu)}
+.tl li:last-child{padding-bottom:0}
+.tl b{display:block;font:700 17px var(--kai);color:var(--shu)}
+.tl h3{font-size:20px;margin:2px 0 4px}
+.tl p{font-size:15.5px;color:#4a453c}
+.tl q{quotes:"「" "」";font-family:var(--kai);font-size:17px;color:var(--night)}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:34px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 66%;scroll-snap-align:start;border-radius:14px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(14,22,38,.6);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 菜單：像一張和紙品書 */
+#menu{background:#F6F1E4}
+.catbar{position:sticky;top:45px;z-index:6;background:#F6F1E4;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:99px;background:#E7DDC6;color:#4a453c}
+.cats a.on{background:var(--night);color:#fff}
+.cat{padding-top:34px;scroll-margin-top:112px}
+.cat h3{font-size:26px;display:flex;align-items:baseline;gap:10px;color:var(--night)}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column;border:1px solid #E5DAC2}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h4{font-size:17px;line-height:1.35;display:flex;justify-content:space-between;gap:6px}
+.card h4 .num{font-size:22px;color:var(--shu);line-height:1}
+.card p{font-size:13.5px;line-height:1.55;color:#5a5448}
+.card.big{grid-column:span 2}
+.card.big img{aspect-ratio:16/10}
+.card.big h4{font-size:21px}
+.tag{font:700 11px var(--sans);color:#fff;background:var(--shu);border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:3px;white-space:nowrap}
+.tag.soft{background:var(--wave)}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed #D3C6A8;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{color:var(--mute);font-size:13px;margin-left:6px}
+.rows .p{font:700 20px var(--kai);color:var(--night)}
+.rows .p::before{content:"$";font-size:.7em;margin-right:1px;opacity:.6}
+
+/* 深夜生蠔放題 */
+#oyster{position:relative;overflow:hidden}
+.oy{display:grid;gap:26px}
+.oy figure{border-radius:18px;overflow:hidden}
+.oy figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.price{display:flex;align-items:baseline;gap:10px;margin-top:18px;font-family:var(--kai)}
+.price b{font-size:64px;line-height:1;color:var(--straw)}
+.price span{font-size:18px;color:#efe8d8}
+.facts{list-style:none;margin-top:18px;border-top:1px solid rgba(255,255,255,.14)}
+.facts li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:15.5px}
+.facts b{color:var(--straw);font-weight:600}
+.sauces{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.sauces span{font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid rgba(217,164,65,.45);color:#efe3c4}
+
+/* 聚餐訂位 */
+.party{display:grid;gap:22px}
+.perks{display:grid;gap:10px;margin-top:20px}
+.perks div{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.perks b{font:700 22px/1.2 var(--kai);color:var(--night);min-width:2.2em}
+.perks p{font-size:15px;color:#4a453c}
+.order{background:var(--night);color:#E4DCC8;border-radius:18px;padding:22px;color-scheme:dark}
+.order h3{font-size:24px;color:#fff}
+.order .demoTag{display:inline-block;font:700 12px var(--sans);color:#6b4a00;background:#F6DFA4;border-radius:6px;padding:1px 8px;margin-left:8px;vertical-align:4px}
+.order>p{font-size:15px;color:#c9c1ae;margin-top:6px}
+.order form{display:grid;gap:12px;margin-top:16px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.order input,.order select,.order textarea{font-size:16px;padding:11px 12px;border:1px solid #3d527a;border-radius:10px;background:#1E3150;color:#fff;width:100%}
+.order .check{display:flex;align-items:center;gap:8px;font-weight:500}
+.order .check input{width:20px;height:20px;accent-color:var(--straw)}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .msg{display:none;background:#F6F1E4;color:var(--ink);border-radius:12px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time{font:700 14px/1.2 var(--kai);color:#fff;background:var(--night);border-radius:10px;padding:8px 10px;text-align:center;min-width:64px}
+.news time b{display:block;font-size:23px;color:var(--straw)}
+.news h3{font-size:19px}
+.news p{font-size:15px;color:#4a453c;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:3px solid var(--shu);padding:2px 0 2px 16px}
+.say q{font:700 20px/1.55 var(--kai);quotes:"「" "」";color:var(--night)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.score b{display:block;font:700 30px/1.1 var(--kai);color:var(--night);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:400 28px var(--kai);color:var(--shu);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4a453c;font-size:16px}
+
+/* 來店 */
+.addr{font:700 clamp(24px,6vw,36px)/1.4 var(--kai);margin-top:10px;color:var(--night)}
+.visit{display:grid;gap:14px;margin-top:24px}
+.side{display:grid;gap:12px;align-content:start}
+.shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.shop h3{font-size:20px;display:flex;align-items:center;gap:8px}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:6px 14px 6px 0;width:1%;color:#4a453c}
+.shop td{font:700 18px var(--kai);padding:6px 0}
+.shop td small{font:400 13px var(--sans);color:var(--mute);margin-left:6px}
+.shop tr.me th,.shop tr.me td{color:var(--shu)}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#e4dccb;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--night)}
+
+footer{background:#0E1626;color:#a9a597;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font:700 14px var(--sans);margin-bottom:4px}
+footer a{color:#d6cfbd}
+footer .warn{color:var(--straw);opacity:1}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #243149;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(21,34,56,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--straw);color:var(--night);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.3);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(80svh,740px);max-height:none}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,34,56,.92) 0,rgba(21,34,56,.6) 36%,rgba(21,34,56,0) 64%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 70px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:440px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(80svh,740px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(238,230,211,.9);color:var(--night);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .pillars{grid-template-columns:repeat(4,1fr)}
+  .story .pillars{grid-column:1/-1;margin-top:0}
+  .album figure{flex-basis:30%}
+  .album{margin:34px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .card.big img{aspect-ratio:2/1}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .oy{grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+  .party{grid-template-columns:1fr 1.15fr;gap:48px;align-items:start}
+  .news{grid-template-columns:repeat(4,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:repeat(2,1fr);gap:28px 48px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="demo"><b>提案設計稿</b>　店家地圖 SHOP MAP 為丼閦居酒屋製作的提案範例，尚未經店家授權，非官方網站；圖文版權屬原作者。<span>禁止酒駕｜未滿18歲禁止飲酒｜飲酒過量，有害健康</span></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><b>丼閦居酒屋</b></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">故事</a><a href="#menu">菜單</a><a href="#oyster">生蠔放題</a><a href="#party">聚餐訂位</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+    <figure class="slide"><img src="img/hero_front.jpg" alt="夜裡亮著燈箱的丼閦居酒屋門面" style="object-position:50% 42%"><p>龍德路上那排亮著的燈箱</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+    <figure class="slide"><img src="img/straw_smoke.jpg" alt="筷子夾起稻草燻過的鮭魚" loading="lazy" style="object-position:50% 40%"><p>藁火稻草燒，現場燻</p><figcaption class="cr">陳芃芃的美食天地</figcaption></figure>
+    <figure class="slide"><img src="img/hero_sashimi.jpg" alt="冒著乾冰煙霧的生魚片盛合" loading="lazy"><p>刺身盛合</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+    <figure class="slide"><img src="img/straw_salmon.jpg" alt="放在稻草上的炙燒鮭魚" loading="lazy" style="object-position:50% 55%"><p>藁火炙燒鮭魚</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+    <figure class="slide"><img src="img/oysters.jpg" alt="一盤生蠔和蛤蜊湯" loading="lazy" style="object-position:50% 70%"><p>深夜生蠔放題</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+    <figure class="slide"><img src="img/bar.jpg" alt="店內的吧檯和座位" loading="lazy"><p>吧檯與座位</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button><button aria-label="第 6 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中南屯　日式職人系深夜食堂</p>
+    <h1>丼<ruby>閦<rt>ㄔㄨˋ</rt></ruby><small>居酒屋</small></h1>
+    <p class="sub">不只是吃飯，<br>而是一段值得回味的深夜時光。</p>
+    <div class="cta">
+      <a class="btn straw" href="tel:0967206776">打電話訂位</a>
+      <a class="btn ghost" href="#menu">看菜單</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">每天 17:00–01:00</span><a href="#visit">怎麼來</a></p>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap story">
+    <div>
+      <p class="ch">故事</p>
+      <h2 title="店家 Instagram 2026/09/15">火起的那一刻，<br>今晚的魔法正式開始。</h2>
+      <p class="motto">「火候、香氣、新鮮，一道料理好不好吃，細節騙不了人。」<small>— 店家 Instagram，2026/10/05</small></p>
+    </div>
+    <ol class="tl">
+      <li><b>2026.05</b><h3>龍德路一段開張</h3><p>5 月 31 日試營運。徵才貼文裡，廚房的工作就寫著「烤串製作、各式烤物」。</p></li>
+      <li><b>2026.09</b><h3>藁火稻草燒</h3><p>稻草點火，高溫烈焰瞬間炙燒，讓稻草的燻香附在食材上。同一桌還有倒下去會變色的「魔法藥水」。</p></li>
+      <li><b>2026.11</b><h3>第一次生蠔放題</h3><p>最後一天備貨不夠，有客人沒吃到。店家隔天寫：<q>每一顆端上桌的生蠔，都要是我們自己看了也會想吃的樣子。</q></p></li>
+      <li><b>2026.12</b><h3>放題 2.0</h3><p>深夜場提前到 21:30，醬料桌升級成 18 種，生蠔可以生吃、蒸、下火鍋。<q>我們負責準備生蠔，你負責發明吃法。</q></p></li>
+    </ol>
+    <div class="pillars" aria-label="丼閦的四件事">
+      <div><b>藁燒<em>Straw Fire</em></b><p>店裡最有特色的一道火。</p></div>
+      <div><b>刺身<em>Sashimi</em></b><p>新鮮刺身，現點現切。</p></div>
+      <div><b>串燒<em>Yakitori</em></b><p>炭火一串一串現烤。</p></div>
+      <div><b>清酒<em>Sake</em></b><p>生啤、調酒、清酒、威士忌。</p></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="相簿，可以左右滑">
+      <figure><img src="img/bar.jpg" alt="店內吧檯" loading="lazy"><p>吧檯</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+      <figure><img src="img/boat.jpg" alt="船形盤裝的生魚片" loading="lazy"><p>船盛刺身</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+      <figure><img src="img/udon.jpg" alt="鋪著海苔與蛋黃的烏龍麵" loading="lazy"><p>烏龍麵</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+      <figure><img src="img/fried.jpg" alt="一盤揚物佐椒鹽" loading="lazy"><p>揚物</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+      <figure><img src="img/stonepot.jpg" alt="石鍋裡的湯品和生蠔" loading="lazy"><p>石鍋湯品</p><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+      <figure><img src="img/soup.jpg" alt="黑碗裡的香菇湯" loading="lazy"><p>湯品</p><figcaption class="cr">Gearly／Google 地圖使用者</figcaption></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <p class="ch">菜單</p>
+    <h2>今晚點什麼</h2>
+    <p class="lead">刺身、燒烤、串燒、熱炒到一鍋湯，一桌慢慢點、慢慢聊。有照片的是客人在 Google 地圖上拍過的。</p>
+<div class="catbar"><nav class="cats" id="cats" aria-label="菜單分類"><a href="#m-sashimi">刺身</a><a href="#m-grill">燒烤</a><a href="#m-kushi">串燒</a><a href="#m-rice">飯・麵</a><a href="#m-wok">炒物</a><a href="#m-age">揚物</a><a href="#m-veg">烤物・蔬菜</a><a href="#m-small">小菜</a><a href="#m-soup">湯・蒸物</a><a href="#m-drink">飲料・甜點</a><a href="#m-sake">酒</a></nav></div>
+<div id="menuBody">
+<div class="cat" id="m-sashimi"><h3>刺身<small>現點現切</small></h3>
+<div class="cards">
+<article class="card big"><figure><img src="img/platter.jpg" alt="極上海鮮盛合" loading="lazy"><figcaption class="cr">Google 地圖使用者</figcaption></figure><div class="b"><h4><span>極上海鮮盛合<span class="tag">人氣</span></span><span class="num">688</span></h4><p>食記：兩隻手掌長的天使紅蝦、大干貝、厚切生魚片。</p></div></article>
+<article class="card"><figure><img src="img/straw_salmon.jpg" alt="藁火炙燒鮭魚" loading="lazy"><figcaption class="cr">Google 地圖使用者</figcaption></figure><div class="b"><h4><span>藁火炙燒鮭魚<span class="tag">招牌</span></span><span class="num">320</span></h4><p>稻草烈火瞬間炙燒，多一層煙燻尾韻。</p></div></article>
+<article class="card"><figure><img src="img/oyster_ikura.jpg" alt="日本生蠔" loading="lazy"><figcaption class="cr">Google 地圖使用者</figcaption></figure><div class="b"><h4><span>日本生蠔</span><span class="num">380</span></h4><p>生食級生蠔，佐鮭魚卵與金桔。</p></div></article>
+</div>
+<ul class="rows"><li><span class="n">本日綜合刺身</span><span class="p">320</span></li><li><span class="n">鮭魚刺身</span><span class="p">280</span></li><li><span class="n">鮪魚刺身</span><span class="p">320</span></li><li><span class="n">生食級干貝</span><span class="p">180</span></li><li><span class="n">天使紅蝦</span><span class="p">220</span></li><li><span class="n">鮭享脆時光</span><span class="p">380</span></li><li><span class="n">海老琥珀漬</span><span class="p">280</span></li></ul>
+</div>
+<div class="cat" id="m-grill"><h3>燒烤<small>炭火燒魚、燒海鮮</small></h3>
+<ul class="rows"><li><span class="n">船釣中卷</span><span class="p">380</span></li><li><span class="n">烤海大蝦</span><span class="p">360</span></li><li><span class="n">青干魚下巴</span><span class="p">480</span></li><li><span class="n">鹽烤午仔魚</span><span class="p">350</span></li><li><span class="n">鹽烤秋刀魚</span><span class="p">160</span></li><li><span class="n">鹽烤鯖魚</span><span class="p">220</span></li><li><span class="n">炭烤母香魚</span><span class="p">320</span></li><li><span class="n">烤松阪豬</span><span class="p">280</span></li><li><span class="n">烤鮭魚肚</span><span class="p">220</span></li><li><span class="n">黑鮪魚頭兜茭</span><span class="p">380</span></li></ul>
+</div>
+<div class="cat" id="m-kushi"><h3>串燒<small>一串一串現烤</small></h3>
+<ul class="rows"><li><span class="n">鹽烤牛肉串</span><span class="p">120</span></li><li><span class="n">醬燒牛肉串</span><span class="p">120</span></li><li><span class="n">蔥鹽牛肉串</span><span class="p">120</span></li><li><span class="n">土雞心串</span><span class="p">70</span></li><li><span class="n">雞腿串</span><span class="p">120</span></li><li><span class="n">蔥鹽雞腿</span><span class="p">120</span></li><li><span class="n">黑松露雞腿</span><span class="p">120</span></li><li><span class="n">明太子雞腿</span><span class="p">120</span></li><li><span class="n">醬燒雞皮</span><span class="p">100</span></li><li><span class="n">醬燒七里香</span><span class="p">100</span></li><li><span class="n">醬燒雞刴</span><span class="p">70</span></li><li><span class="n">香蔥豚</span><span class="p">65</span></li><li><span class="n">水蓮豚</span><span class="p">65</span></li><li><span class="n">雞皮花支燒</span><span class="p">150</span></li><li><span class="n">柴燒牛小排</span><span class="p">680</span></li></ul>
+</div>
+<div class="cat" id="m-rice"><h3>飯・麵<small>丼飯、釜飯、烏龍</small></h3>
+<div class="cards">
+<article class="card"><figure><img src="img/eel_kama.jpg" alt="炭火鰻魚釜飯" loading="lazy"><figcaption class="cr">Google 地圖使用者</figcaption></figure><div class="b"><h4><span>炭火鰻魚釜飯</span><span class="num">320</span></h4><p>炭火烤過的鰻魚，鋪滿一鍋釜飯。</p></div></article>
+<article class="card"><figure><img src="img/sakura_rice.jpg" alt="櫻花蝦炒飯" loading="lazy"><figcaption class="cr">Gearly／Google 地圖使用者</figcaption></figure><div class="b"><h4><span>櫻花蝦炒飯</span><span class="num">260</span></h4><p>長盤上桌，櫻花蝦鋪滿整盤。</p></div></article>
+</div>
+<ul class="rows"><li><span class="n">明太子烏龍<span class="tag soft">評論常推</span></span><span class="p">220</span></li><li><span class="n">和風炒烏龍</span><span class="p">220</span></li><li><span class="n">醬燒松阪豚丼</span><span class="p">220</span></li><li><span class="n">蔥燒牛腩飯</span><span class="p">180</span></li><li><span class="n">白飯</span><span class="p">20</span></li></ul>
+</div>
+<div class="cat" id="m-wok"><h3>炒物<small>下酒熱炒</small></h3>
+<ul class="rows"><li><span class="n">火焰菲力牛</span><span class="p">350</span></li><li><span class="n">麻油燒魚鰾雞白子</span><span class="p">480</span></li><li><span class="n">芹菜中卷</span><span class="p">280</span></li><li><span class="n">蔥爆牛肉</span><span class="p">220</span></li><li><span class="n">好吃的牛肚</span><span class="p">200</span></li><li><span class="n">好吃的大腸</span><span class="p">200</span></li><li><span class="n">爆炒雞心</span><span class="p">180</span></li><li><span class="n">本日時蔬</span><span class="p">120</span></li></ul>
+</div>
+<div class="cat" id="m-age"><h3>揚物<small>炸物</small></h3>
+<ul class="rows"><li><span class="n">炸物拼盤</span><span class="p">280</span></li><li><span class="n">黑金唐揚</span><span class="p">280</span></li><li><span class="n">酥炸牡蠣</span><span class="p">350</span></li><li><span class="n">蝦湯雞刴</span><span class="p">280</span></li><li><span class="n">海老果香蘿蔓捲</span><span class="p">240</span></li><li><span class="n">台灣鹹酥雞</span><span class="p">180</span></li><li><span class="n">松露薯條</span><span class="p">160</span></li><li><span class="n">椒鹽酥炸玉米</span><span class="p">160</span></li><li><span class="n">炸蝦麵</span><span class="p">150</span></li></ul>
+</div>
+<div class="cat" id="m-veg"><h3>烤物・蔬菜<small>炭烤蔬菜</small></h3>
+<ul class="rows"><li><span class="n">日本山藥</span><span class="p">220</span></li><li><span class="n">櫻香起司</span><span class="p">140</span></li><li><span class="n">黑松露玉米筍</span><span class="p">110</span></li><li><span class="n">明太子玉米筍</span><span class="p">110</span></li><li><span class="n">玉米筍</span><span class="p">90</span></li><li><span class="n">杏鮑菇</span><span class="p">49</span></li><li><span class="n">茄子</span><span class="p">49</span></li><li><span class="n">青椒</span><span class="p">39</span></li></ul>
+</div>
+<div class="cat" id="m-small"><h3>小菜<small>先上桌的</small></h3>
+<ul class="rows"><li><span class="n">海鮮和風沙拉</span><span class="p">240</span></li><li><span class="n">海鮮胡麻沙拉</span><span class="p">240</span></li><li><span class="n">不一樣的皮蛋豆腐</span><span class="p">150</span></li><li><span class="n">胡麻洋蔥</span><span class="p">120</span></li><li><span class="n">和風洋蔥</span><span class="p">100</span></li><li><span class="n">毛豆</span><span class="p">30</span></li></ul>
+</div>
+<div class="cat" id="m-soup"><h3>湯・蒸物<small>一鍋大家分</small></h3>
+<ul class="rows"><li><span class="n">蒜頭雞蛤蜊湯<small>鍋</small></span><span class="p">680</span></li><li><span class="n">森香四茸雞湯</span><span class="p">580</span></li><li><span class="n">鮮魚湯<small>鍋</small></span><span class="p">480</span></li><li><span class="n">蒜蓉蒸蝦</span><span class="p">360</span></li><li><span class="n">蛤蜊湯<small>碗</small></span><span class="p">180</span></li><li><span class="n">土瓶蒸</span><span class="p">180</span></li><li><span class="n">藥膳白鱔</span><span class="p">180</span></li><li><span class="n">海鮮茶碗蒸</span><span class="p">70</span></li></ul>
+</div>
+<div class="cat" id="m-drink"><h3>飲料・甜點<small>不喝酒的</small></h3>
+<ul class="rows"><li><span class="n">魔法藥水<small>倒下去會變色</small></span><span class="p">150</span></li><li><span class="n">奶蓋茶</span><span class="p">130</span></li><li><span class="n">柚香綠茶</span><span class="p">120</span></li><li><span class="n">蜜桃烏龍</span><span class="p">100</span></li><li><span class="n">可樂、雪碧、無糖綠茶、可爾必思、開喜烏龍茶<small>一杯 80｜一壺</small></span><span class="p">260</span></li><li><span class="n">氣泡水</span><span class="p">50</span></li><li><span class="n">烤布蕾</span><span class="p">89</span></li><li><span class="n">花好月圓</span><span class="p">89</span></li></ul>
+</div>
+<div class="cat" id="m-sake"><h3>酒<small>生啤、調酒、清酒、威士忌</small></h3>
+<ul class="rows"><li><span class="n">1664 生啤酒</span><span class="p">150</span></li><li><span class="n">1664 生啤<small>一柱</small></span><span class="p">1,300</span></li><li><span class="n">康納斯黑啤酒</span><span class="p">150</span></li><li><span class="n">百威啤酒</span><span class="p">130</span></li><li><span class="n">百威金樽</span><span class="p">150</span></li><li><span class="n">百威黑金</span><span class="p">200</span></li><li><span class="n">雪山啤酒</span><span class="p">120</span></li><li><span class="n">海尼根銀星</span><span class="p">130</span></li><li><span class="n">18天</span><span class="p">130</span></li><li><span class="n">清酒<small>一壺</small></span><span class="p">180</span></li><li><span class="n">梅酒<small>一杯</small></span><span class="p">160</span></li><li><span class="n">夏日密蘋果酒</span><span class="p">250</span></li><li><span class="n">夏日海風</span><span class="p">250</span></li><li><span class="n">白日夢</span><span class="p">250</span></li><li><span class="n">野好</span><span class="p">250</span></li><li><span class="n">白桃初雪</span><span class="p">250</span></li><li><span class="n">頑皮豹</span><span class="p">250</span></li><li><span class="n">白雪拾光</span><span class="p">250</span></li><li><span class="n">吉拉 12 年</span><span class="p">2,200</span></li><li><span class="n">大摩 12 年</span><span class="p">3,500</span></li></ul>
+<p class="warn">禁止酒駕｜未滿18歲禁止飲酒｜飲酒過量，有害健康</p>
+</div>
+</div>
+    <p class="src">價格依 2026/08 店內菜單照片（Google 地圖），可能異動，實際以現場為準。</p>
+  </div>
+</section>
+
+<section id="oyster" class="dark">
+  <div class="wrap oy">
+    <div>
+      <p class="ch">生蠔放題</p>
+      <h2>深夜 21:30，<br>生蠔派對開始。</h2>
+      <p class="price"><b>599</b><span>元／人　90 分鐘吃到飽</span></p>
+      <ul class="facts">
+        <li><b>時間</b><span>週日～週四深夜，21:30 開吃</span></li>
+        <li><b>吃法</b><span>生吃、蒸爐、下火鍋，自己來</span></li>
+        <li><b>生啤</b><span>＋299 元 90 分鐘暢飲；＋399 元暢飲到打烊</span></li>
+        <li><b>訂位</b><span>限 21:30 後訂位的客人，先私訊或打電話</span></li>
+      </ul>
+      <div class="sauces" aria-label="18 種配料">
+        <span>味噌</span><span>蔥花</span><span>蒜碎</span><span>香菜</span><span>薑絲</span><span>米酒</span><span>和風醬</span><span>五味醬</span><span>蠔油</span><span>莎莎醬</span><span>洋蔥絲</span><span>檸檬角</span><span>糖</span><span>魚露</span><span>芥末</span><span>Tabasco</span><span>巴薩米克醋</span><span>蒜味奶油</span>
+      </div>
+      <p class="warn">禁止酒駕｜未滿18歲禁止飲酒｜飲酒過量，有害健康</p>
+      <p class="src" style="color:#a9a18f">活動內容依店家 Instagram 2026/12/15、12/18 貼文，連假與特殊假日以店家公告為準。</p>
+    </div>
+    <figure><img src="img/oysters.jpg" alt="一整盤生蠔" loading="lazy"><figcaption class="cr">Google 地圖使用者</figcaption></figure>
+  </div>
+</section>
+
+<section id="party">
+  <div class="wrap party">
+    <div>
+      <p class="ch">聚餐訂位</p>
+      <h2>人揪好，<br>剩下交給丼閦。</h2>
+      <p class="lead">尾牙、慶生、交換禮物，或只是一群難得湊齊的朋友。</p>
+      <div class="perks">
+        <div><b>包廂</b><p>獨立大包廂，有自己的廁所和 65 吋電視，可以轉播球賽。</p></div>
+        <div><b>整桌</b><p>有預算、有人數，可以請店家直接幫你們配好整桌菜。</p></div>
+        <div><b>飛鏢</b><p>店裡有 DARTSLIVE 飛鏢機，等菜的時候可以玩。</p></div>
+      </div>
+    </div>
+    <div class="order" id="order">
+      <h3>訂位詢問<span class="demoTag">示範功能</span></h3>
+      <p>填好日期、人數和時段，店家確認包廂或放題的空位後回電。</p>
+      <form id="orderForm">
+        <div class="two">
+          <label>日期<input name="date" type="date" required></label>
+          <label>人數<input name="qty" inputmode="numeric" required placeholder="例：8"></label>
+        </div>
+        <label>時段<select name="slot"><option>17:00～19:00</option><option>19:00～21:30</option><option>21:30 之後（生蠔放題）</option></select></label>
+        <label class="check"><input type="checkbox" name="room">想訂包廂</label>
+        <label>想先說的事<textarea name="note" rows="2" placeholder="例：公司尾牙，預算一人 800，有一位不吃生食"></textarea></label>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <button class="btn straw" type="submit">送出訂位詢問</button>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="news" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch">最新消息</p>
+    <h2>店裡的公告</h2>
+    <div class="news">
+      <article><time datetime="2026-12-18">2026<b>12/18</b></time><div><h3>生蠔放題 2.0</h3><p>599 元 90 分鐘，蒸爐、火鍋交給你自己 DIY，18 種醬料隨你配。</p></div></article>
+      <article><time datetime="2026-12-13">2026<b>12/13</b></time><div><h3>尾牙、聖誕訂包廂</h3><p>私訊聚餐日期＋人數＋時段，店家幫你確認包廂空位與方案。</p></div></article>
+      <article><time datetime="2026-12-09">2026<b>12/09</b></time><div><h3>聖誕禮物一把抓</h3><p>聖誕期間單桌消費滿 3,000 元，可以挑戰一次：矇眼抓啤酒，抓多少送多少。</p></div></article>
+      <article><time datetime="2026-11-19">2026<b>11/19</b></time><div><h3>謝謝等生蠔的你</h3><p>第一次放題備貨不夠，店家說會把備貨和開蠔流程做好，讓平常也點得到。</p></div></article>
+    </div>
+    <p class="src">消息取自店家 <a href="https://www.instagram.com/jingchujujiuwu/" target="_blank" rel="noopener">Instagram</a>。</p>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch">評價</p>
+    <h2>吃過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>最讓我跟弟弟驚豔，也是我們最喜歡的，就是藁火炙燒鮭魚</q><cite>Lnez（Instagram 食記），2026/10　<a href="https://www.instagram.com/reel/DeG5uaRsE0-/" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>我不吃生魚片的人都忍不住吃不停。價格合理，服務貼心。</q><cite>克拉拉（Google 評論），2026/12　<a href="https://www.google.com/maps/place/%E4%B8%BC%E9%96%A6%E5%B1%85%E9%85%92%E5%B1%8B/@24.1494901,120.624315,17z/data=!3m1!4b1!4m6!3m5!1s0x34693d0002994ed3:0x119e7b7ff657ec46!8m2!3d24.1494901!4d120.624315!16s%2Fg%2F11z4srfn9m" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>每一道上桌都畫面感十足</q><cite>陳芃芃的美食天地（Facebook），2026/08　<a href="https://www.facebook.com/100083319068209/videos/1049389181033245/" target="_blank" rel="noopener">原文</a></cite></blockquote>
+      <blockquote><q>用稻草燒出來的比較香！價格是走得進去的店！</q><cite>這碗我煮的 EP81（Instagram／YouTube），2026/10　<a href="https://www.youtube.com/watch?v=N1C5d3PV6UQ" target="_blank" rel="noopener">原文</a></cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>4.9</b>Google 評分<br>（222 則，2026/12/24）</div>
+      <div><b>400–600</b>平均每人（元）<br>（Google，84 人回報）</div>
+      <div><b>17</b>則 Google 評論<br>提到「生蠔」</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch">常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>「閦」怎麼念？</summary><p>念「ㄔㄨˋ」。店家徵才時就是這樣標的。</p></details>
+      <details><summary>營業到幾點？哪天休息？</summary><p>每天 17:00 開到凌晨 01:00，各平台都沒有列公休日。連假與特殊假日以店家公告為準。</p></details>
+      <details><summary>怎麼訂位？</summary><p>打 0967-206-776，或在 Instagram、Facebook 私訊店家。</p></details>
+      <details><summary>生蠔吃到飽怎麼算？</summary><p>一位 599 元、90 分鐘，週日到週四深夜 21:30 開始，只限 21:30 之後有訂位的客人。生啤暢飲另加 299 元（90 分鐘）或 399 元（到打烊）。</p></details>
+      <details><summary>有包廂嗎？可以辦尾牙嗎？</summary><p>有獨立包廂，有廁所和 65 吋電視。私訊聚餐日期、人數和時段，店家會確認空位與方案。</p></details>
+      <details><summary>一個人大概吃多少？</summary><p>Google 上 84 位客人回報，平均每人 400～600 元。</p></details>
+      <details><summary>不喝酒、帶小孩可以嗎？</summary><p>可以。有無酒精飲料，像會變色的魔法藥水、奶蓋茶；Google 評論也有人說對嬰兒小孩很友善。</p></details>
+      <details><summary>有外送嗎？好停車嗎？</summary><p>Uber Eats 有上架。停車有客人評論說「停車滿方便」，實際停車位置請先問店家。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch">來店</p>
+    <h2>怎麼來</h2>
+    <p class="addr">南屯區龍德路一段 152 號</p>
+    <p class="lead">台中市南屯區新生里龍德路一段 152 號。晚上看那排亮著的黃色燈箱就是。</p>
+    <div class="visit">
+      <div class="side">
+        <div class="shop">
+          <h3>丼閦居酒屋 <span class="pill light" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="0,1,2,3,4,5,6"><th>每天</th><td>17:00–01:00</td></tr>
+            <tr data-d="0,1,2,3,4"><th>週日～四</th><td>21:30 起<small>深夜生蠔放題</small></td></tr>
+          </table>
+        </div>
+        <ul class="ways">
+          <li><b>電話</b><span><a href="tel:0967206776">0967-206-776</a></span></li>
+          <li><b>訂位</b><span>電話，或 Instagram／Facebook 私訊</span></li>
+          <li><b>停車</b><span>評論說停車方便，實際位置待店家提供</span></li>
+        </ul>
+        <a class="btn night" href="https://www.google.com/maps/dir/?api=1&destination=24.1494901,120.624315" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="丼閦居酒屋地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=24.1494901,120.624315&z=17&hl=zh-TW&output=embed"></iframe></div>
+    </div>
+    <p class="src">營業時間依 Google 地圖（2026/12/24）與店家 Instagram，實際以店家公告為準。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><b>丼閦居酒屋</b></a>
+    <div class="cols">
+      <div><h4>地址</h4>台中市南屯區新生里龍德路一段 152 號<br><span class="warn">禁止酒駕｜未滿18歲禁止飲酒｜飲酒過量，有害健康</span></div>
+      <div><h4>訂位電話</h4><a href="tel:0967206776">0967-206-776</a><br>每天 17:00–01:00</div>
+      <div><h4>社群</h4><a href="https://www.instagram.com/jingchujujiuwu/" target="_blank" rel="noopener">Instagram @jingchujujiuwu</a><br><a href="https://www.facebook.com/p/%E4%B8%BC%E9%96%A6%E5%B1%85%E9%85%92%E5%B1%8B-61590149799813/" target="_blank" rel="noopener">Facebook 粉絲專頁</a><br><span style="font-size:12.5px">LINE：待店家提供帳號</span></div>
+    </div>
+    <p class="credit">本頁為店家地圖 SHOP MAP 為丼閦居酒屋製作的提案範例，尚未經店家授權，非官方網站。<br>
+    照片與引文出處：Google 地圖使用者公開相片與評論；陳芃芃的美食天地；Lnez（@lnez.sharing）；這碗我煮的（BowlCast）；店家 Instagram 與臺中購物節店家頁。版權屬原作者，正式上線前會全部換成店家提供的照片。<br>
+    提案製作：店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn straw" href="tel:0967206776">打電話</a>
+  <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=24.1494901,120.624315" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// ── 訂位詢問：示範，不會真的送出
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '這是示範畫面，資料沒有送出。正式上線後，這張單會直接傳給店家，店家確認空位後回電。<br>現在要訂位請直接打 <a href="tel:0967206776">0967-206-776</a>。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播：手指左右滑；桌機有左右箭頭；每 5 秒換一張，碰過就不自動換
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// ── 營業狀態（台灣時間）：每天 17:00 開到隔天 01:00，跨午夜
+const OPEN = 17 * 60, CLOSE = 25 * 60;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), open = t.min >= OPEN || t.min < CLOSE - 1440;
+  const label = open ? '營業時段' : '休息中', txt = open ? '凌晨 01:00 收' : '今天 17:00 開';
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt + '（實際以店家公告為準）';
+  const d = t.min < CLOSE - 1440 ? (t.day + 6) % 7 : t.day;  // 凌晨算前一晚
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d.split(',').includes(String(d))));
+}
+status(); setInterval(status, 60000);
+
+// ── 章節：分頁列標出現在這一章並自己滑到看得到；菜單分類跟著亮
+const secs = [...document.querySelectorAll('main > section')], tabs = document.getElementById('tabs'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+let lastCat = -2;
+addEventListener('scroll', () => {
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  if (c === lastCat) return; lastCat = c;
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) cats.scrollTo({left: catLinks[c].offsetLeft - cats.clientWidth / 2 + catLinks[c].clientWidth / 2, behavior: 'smooth'});
+}, {passive: true});
+// ── 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>
