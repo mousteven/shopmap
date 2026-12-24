@@ -1,27 +1,192 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>台灣店家地圖｜shopmap.tw</title>
-<link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:title" content="台灣店家地圖｜shopmap.tw"><meta property="og:image" content="https://shopmap.tw/assets/logo/shopmap-logo-fb-avatar.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>台灣店家地圖｜在地好店一次看</title>
+<link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="台灣店家地圖｜在地好店一次看"><meta property="og:image" content="https://shopmap.tw/assets/logo/shopmap-logo-fb-avatar.png">
+<meta name="description" content="餐飲美食、美容美體、身心舒壓、服飾，在地好店的菜單、價格、優惠一次看。">
 <style>
-*{box-sizing:border-box;margin:0}
-body{min-height:100svh;display:grid;place-items:center;padding:32px 22px;font-family:Inter,"Noto Sans TC",system-ui,sans-serif;color:#151A23;background:#F7F8FA;-webkit-font-smoothing:antialiased}
-main{max-width:520px;text-align:center}
-.logo{display:block;width:min(260px,70vw);height:auto;margin:0 auto 8px}
-.pin{width:56px;height:56px;margin:0 auto 22px;border-radius:18px;background:#142B4A;display:grid;place-items:center;box-shadow:0 18px 36px -18px rgba(20,43,74,.6)}
-h1{font-size:clamp(34px,9vw,52px);font-weight:900;letter-spacing:-.03em;line-height:1.15}
-p{color:#697386;font-size:17px;line-height:1.75;margin-top:14px}
-small{display:block;margin-top:28px;font:600 13px Inter;color:#356AE6;letter-spacing:.02em}
-</style>
-</head>
-<body><main>
-<h1><img class="logo" src="assets/logo/logo.png" alt="台灣店家地圖 SHOP MAP" width="539" height="640"></h1>
-<p>幫在地店家做一頁就看懂的網站。<br>網站建置中，敬請期待。</p>
-<small>shopmap.tw</small>
-</main></body>
-</html>
+:root{--navy:#142B4A;--blue:#356AE6;--hot:#F0442E;--sun:#FFC83D;--ink:#151A23;--mute:#697386;--bg:#F4F6F9;--line:#E3E7EE}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+/* 跑馬燈 */
+.tick{background:var(--navy);color:#fff;font-size:13.5px;overflow:hidden;white-space:nowrap}
+.tick div{display:inline-flex;gap:34px;padding:7px 0;animation:tk 48s linear infinite}
+.tick a b{color:var(--sun);margin-right:6px}.tick:hover div{animation-play-state:paused}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* 頂欄 */
+.bar{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:10px;height:56px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;color:var(--navy);flex:none}.brand img{height:30px}
+.q{flex:1;min-width:0;display:flex;align-items:center;background:var(--bg);border-radius:999px;padding:0 14px;height:38px}
+.q input{border:0;background:none;font:inherit;font-size:15px;width:100%;outline:0}.q:focus-within{box-shadow:0 0 0 2px var(--blue)}
+/* 輪播 */
+.hero{padding:14px 0 6px}
+.slides{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 88%;scroll-snap-align:center;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:#222}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,rgba(10,14,22,.88))}
+.st{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;color:#fff;display:flex;flex-direction:column;gap:2px}
+.st em{font-style:normal;font-size:13px;font-weight:700;color:#fff;background:var(--c);align-self:flex-start;border-radius:6px;padding:1px 8px}
+.st strong{font-size:26px;line-height:1.25;font-weight:900;margin-top:4px}.st span{font-size:15px;opacity:.92}
+.go{align-self:flex-start;margin-top:8px;background:#fff;color:var(--ink);border-radius:999px;padding:4px 14px;font-size:14px}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:10px}.dots i{width:6px;height:6px;border-radius:9px;background:#C5CCD8;transition:width .2s}.dots i.on{width:20px;background:var(--hot)}
+/* 熱度列 */
+.pulse{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 4px}
+.pulse div{background:#fff;border-radius:14px;padding:10px 8px;text-align:center;border:1px solid var(--line)}
+.pulse b{display:block;font-size:22px;line-height:1.2;font-weight:900;color:var(--navy)}.pulse span{font-size:12.5px;color:var(--mute)}
+/* 分類 */
+.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:18px 0 8px}
+.cats a,.cats .more{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:13.5px;font-weight:700;text-align:center}
+.cats a>span,.cats .more>span{width:54px;height:54px;border-radius:18px;background:var(--c);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:900}
+.cats small{font-weight:400;color:var(--mute);font-size:12px;margin-top:-4px}
+.cats .more{color:var(--mute)}.cats .more>span{background:#fff;color:var(--mute);border:1.5px dashed #B8C0CC}
+/* 區塊標題 */
+h2.t{display:flex;align-items:baseline;gap:10px;font-size:21px;font-weight:900;margin:30px 0 12px}h2.t small{font-size:13px;color:var(--mute);font-weight:400}
+h2.t .fire{color:var(--hot)}
+/* 限時好康 */
+.deals{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px 6px;scroll-snap-type:x proximity}
+.deal{flex:0 0 74%;max-width:300px;scroll-snap-align:start;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.deal img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.dt{display:flex;flex-direction:column;padding:10px 14px 14px;gap:2px}.dt em{font-style:normal;font-size:13px;color:var(--c);font-weight:700}
+.dt strong{font-size:16.5px;line-height:1.4}.pr{color:var(--mute);font-size:13px}.pr b{color:var(--hot);font-size:26px;font-weight:900;margin-right:3px;font-family:Inter,system-ui,sans-serif}
+.dl{align-self:flex-start;margin-top:4px;background:#FFF1EE;color:var(--hot);font-weight:700;font-size:13px;border-radius:8px;padding:2px 9px}.dl b{font-size:15px}
+/* 排行 */
+.ranks{background:#fff;border-radius:18px;border:1px solid var(--line);padding:4px 14px}
+.rk{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.rk:last-child{border:0}
+.rn{width:26px;font:900 20px Inter,system-ui,sans-serif;color:var(--mute);text-align:center}.rk:nth-child(-n+3) .rn{color:var(--hot)}
+.rk img{width:54px;height:54px;border-radius:12px;object-fit:cover}.rk strong{display:block;font-size:16px}.rk em{font-style:normal;font-size:13px;color:var(--mute)}
+/* 地圖 */
+.map{background:var(--navy);border-radius:22px;padding:6px}.map svg{display:block;width:100%;height:auto}
+.land{fill:#2B4C7A;stroke:#5C80B4;stroke-width:.8}.ring{fill:none;stroke:#fff;stroke-width:1.2}
+.lead{stroke:#9FB6D9;stroke-width:1;stroke-dasharray:3 3}.lens{fill:#1C3A63;stroke:#9FB6D9;stroke-width:1.2}
+.grid{fill:none;stroke:#2E5285;stroke-width:.8}.lt{fill:#C9D7EC;font-size:11px;text-anchor:middle;font-weight:700}
+.dist{fill:#5F82B6;font-size:9px;text-anchor:middle}
+.pn{fill:#fff;font-size:10px;font-weight:900;text-anchor:middle}.pl{fill:#fff;font-size:10px;font-weight:700}
+svg a:focus-visible path{stroke:#FFD34D;stroke-width:3}
+/* 店家卡 */
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 12px;padding:0 16px}
+.chips button{flex:none;font:inherit;font-size:14px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 14px;color:var(--ink);cursor:pointer}
+.chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.shop{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);scroll-margin-top:70px;display:flex;flex-direction:column}
+.shop:target{outline:3px solid var(--c);outline-offset:2px}a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ph{position:relative;display:block}.ph img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.new{position:absolute;left:8px;top:8px;background:var(--hot);color:#fff;font-size:12px;border-radius:6px;padding:1px 7px}
+.tx{display:flex;flex-direction:column;padding:9px 11px 12px;gap:1px}.tx strong{font-size:15.5px;line-height:1.35}
+.tx em{font-style:normal;color:var(--c);font-size:12.5px;font-weight:700}.tx>span{color:var(--mute);font-size:13px;line-height:1.45}
+.rt{color:#E89B00!important;font-weight:700;margin-top:3px}.rt small{color:var(--mute);font-weight:400}
+.join{margin:34px 0 0;background:var(--navy);color:#fff;border-radius:20px;padding:20px;display:grid;gap:4px}
+.join strong{font-size:19px}.join span{opacity:.85;font-size:14.5px}
+footer{color:var(--mute);font-size:12.5px;padding:24px 0 40px}
+@media (min-width:760px){
+ .slide{flex-basis:62%;aspect-ratio:16/8}.grid{grid-template-columns:repeat(4,1fr)}
+ .two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.deal{flex-basis:280px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tick div{animation:none}}
+</style></head><body>
+<div class="tick" aria-label="最新消息"><div><a href="jingchu/"><b>丼閦居酒屋</b>生蠔放題 2.0 開跑，599 元吃 90 分鐘</a><a href="bashu/"><b>巴蜀牛滷</b>2027 年菜開放預購</a><a href="shinybeauty/"><b>光之遇見·美</b>年前限定雙人霧眉 8,000 元</a><a href="bandeng/"><b>板凳麵</b>1/11～1/13 店休三天，想吃要趁早</a><a href="heshe/"><b>He&She 百元美容</b>momo 買得到 3 堂 299 元</a><a href="yufeng/"><b>宇豐逍遙遊</b>Google、LINE 線上預約開放</a><a href="gongwan/"><b>噴水貢丸</b>每週一公休，連假照常營業</a><a href="yijing/"><b>宜靜童裝</b>秋冬新品實拍上架</a><a href="jingchu/"><b>丼閦居酒屋</b>生蠔放題 2.0 開跑，599 元吃 90 分鐘</a><a href="bashu/"><b>巴蜀牛滷</b>2027 年菜開放預購</a><a href="shinybeauty/"><b>光之遇見·美</b>年前限定雙人霧眉 8,000 元</a><a href="bandeng/"><b>板凳麵</b>1/11～1/13 店休三天，想吃要趁早</a><a href="heshe/"><b>He&She 百元美容</b>momo 買得到 3 堂 299 元</a><a href="yufeng/"><b>宇豐逍遙遊</b>Google、LINE 線上預約開放</a><a href="gongwan/"><b>噴水貢丸</b>每週一公休，連假照常營業</a><a href="yijing/"><b>宜靜童裝</b>秋冬新品實拍上架</a></div></div>
+<header class="bar"><div class="wrap"><a class="brand" href=""><img src="assets/logo/mark.png" alt="">台灣店家地圖</a>
+<label class="q"><input id="q" type="search" placeholder="找店家、美食、霧眉…" aria-label="搜尋店家"></label></div></header>
+<main class="wrap">
+<section class="hero" aria-label="精選店家"><div class="slides" id="slides"><a class="slide" href="bandeng/" style="--c:#E8831C">
+<img src="bandeng/img/hero.jpg" alt="" ><span class="sh"></span>
+<span class="st"><em>餐飲美食｜新北 板橋</em><strong>板凳麵</strong><span>退伍傘兵老闆，每天現擀的眷村麵</span>
+<b class="go">看店家</b></span></a><a class="slide" href="gongwan/" style="--c:#E8831C">
+<img src="gongwan/img/stall.jpg" alt="" loading="lazy"><span class="sh"></span>
+<span class="st"><em>餐飲美食｜台中 西屯 水湳市場</em><strong>手工噴水貢丸赤肉羹</strong><span>溫體豬後腿肉，現打噴水貢丸</span>
+<b class="go">看店家</b></span></a><a class="slide" href="jingchu/" style="--c:#E8831C">
+<img src="jingchu/img/hero_front.jpg" alt="" loading="lazy"><span class="sh"></span>
+<span class="st"><em>餐飲美食｜台中 南屯</em><strong>丼閦居酒屋</strong><span>稻草燒＋刺身＋炭火串燒，開到凌晨一點</span>
+<b class="go">看店家</b></span></a><a class="slide" href="bashu/" style="--c:#E8831C">
+<img src="bashu/img/sanbao.jpg" alt="" loading="lazy"><span class="sh"></span>
+<span class="st"><em>餐飲美食｜台中 向上市場</em><strong>巴蜀牛滷</strong><span>清晨滷足六小時的川味牛滷</span>
+<b class="go">看店家</b></span></a><a class="slide" href="shinybeauty/" style="--c:#D64F86">
+<img src="shinybeauty/img/store2.jpg" alt="" loading="lazy"><span class="sh"></span>
+<span class="st"><em>美容美體｜台中 北區</em><strong>光之遇見·美</strong><span>霧眉、男士眉、美瞳線，一對一預約</span>
+<b class="go">看店家</b></span></a><a class="slide" href="heshe/" style="--c:#D64F86">
+<img src="heshe/img/hero1.jpg" alt="" loading="lazy"><span class="sh"></span>
+<span class="st"><em>美容美體｜高雄 鳳山（7 間）</em><strong>He&She 百元美容</strong><span>100 元 20 分鐘，快速變好氣色</span>
+<b class="go">看店家</b></span></a><a class="slide" href="yufeng/" style="--c:#16A05D">
+<img src="yufeng/img/night.jpg" alt="" loading="lazy"><span class="sh"></span>
+<span class="st"><em>身心舒壓｜台中 太平</em><strong>宇豐逍遙遊</strong><span>退伍特戰弟兄的運動按摩</span>
+<b class="go">看店家</b></span></a><a class="slide" href="yijing/" style="--c:#356AE6">
+<img src="yijing/img/hero4.jpg" alt="" loading="lazy"><span class="sh"></span>
+<span class="st"><em>服飾｜台中 西屯</em><strong>宜靜精品童裝店</strong><span>報身高體重，老闆娘幫你挑尺寸</span>
+<b class="go">看店家</b></span></a></div><div class="dots" id="dots"><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></section>
+<div class="pulse"><div><b>8</b><span>家在地好店</span></div><div><b>2,948</b><span>則 Google 評論</span></div>
+<div><b>4</b><span>檔限時好康</span></div></div>
+<nav class="cats" aria-label="類別"><a href="#all" data-f="food" style="--c:#E8831C"><span>食</span>餐飲美食<small>4 家</small></a><a href="#all" data-f="beauty" style="--c:#D64F86"><span>美</span>美容美體<small>2 家</small></a><a href="#all" data-f="relax" style="--c:#16A05D"><span>舒</span>身心舒壓<small>1 家</small></a><a href="#all" data-f="wear" style="--c:#356AE6"><span>衣</span>服飾<small>1 家</small></a><span class="more"><span>＋</span>更多類別<small>陸續加入</small></span></nav>
+<h2 class="t"><span class="fire">限時好康</span><small>店家自己公告的活動，期限以店家為準</small></h2>
+<div class="deals"><a class="deal" href="bashu/" style="--c:#E8831C">
+<img src="bashu/img/sanbao.jpg" alt="" loading="lazy"><span class="dt">
+<em>巴蜀牛滷</em><strong>2027 年菜｜牛三寶套組</strong><span class="pr"><b>600</b>元起，今年新增代切</span>
+<span class="dl" data-until="2027-02-05">距除夕還有 <b>42</b> 天</span></span></a><a class="deal" href="shinybeauty/" style="--c:#D64F86">
+<img src="shinybeauty/img/store2.jpg" alt="" loading="lazy"><span class="dt">
+<em>光之遇見·美</em><strong>年前限定｜雙人霧眉</strong><span class="pr"><b>8,000</b>元兩人（原價 9,000）</span>
+<span class="dl" data-until="2027-02-05">距除夕還有 <b>42</b> 天</span></span></a><a class="deal" href="jingchu/" style="--c:#E8831C">
+<img src="jingchu/img/hero_front.jpg" alt="" loading="lazy"><span class="dt">
+<em>丼閦居酒屋</em><strong>生蠔放題 2.0</strong><span class="pr"><b>599</b>元吃 90 分鐘，18 種醬料</span>
+<span class="dl">12/18 開跑</span></span></a><a class="deal" href="heshe/" style="--c:#D64F86">
+<img src="heshe/img/hero1.jpg" alt="" loading="lazy"><span class="dt">
+<em>He&She 百元美容</em><strong>20 分鐘快速美容 3 堂券</strong><span class="pr"><b>299</b>元（momo 電子票券）</span>
+<span class="dl">用到 2027/8/31</span></span></a></div>
+<div class="two">
+<div><h2 class="t">人氣排行<small>依 Google 評論數</small></h2><div class="ranks"><a class="rk" href="bandeng/"><b class="rn">1</b><img src="bandeng/img/hero.jpg" alt="" loading="lazy">
+<span><strong>板凳麵</strong><em>★ 4.3　886 則評論</em></span></a><a class="rk" href="heshe/"><b class="rn">2</b><img src="heshe/img/hero1.jpg" alt="" loading="lazy">
+<span><strong>He&She 百元美容</strong><em>★ 5.0　769 則評論</em></span></a><a class="rk" href="yufeng/"><b class="rn">3</b><img src="yufeng/img/night.jpg" alt="" loading="lazy">
+<span><strong>宇豐逍遙遊</strong><em>★ 5.0　372 則評論</em></span></a><a class="rk" href="jingchu/"><b class="rn">4</b><img src="jingchu/img/hero_front.jpg" alt="" loading="lazy">
+<span><strong>丼閦居酒屋</strong><em>★ 4.9　222 則評論</em></span></a><a class="rk" href="shinybeauty/"><b class="rn">5</b><img src="shinybeauty/img/store2.jpg" alt="" loading="lazy">
+<span><strong>光之遇見·美</strong><em>★ 5.0　94 則評論</em></span></a></div></div>
+<div><h2 class="t">用地圖找<small>點圖釘跳到那一家</small></h2><div class="map"><svg viewBox="0 0 372 372" role="img" aria-label="台灣地圖與店家位置"><path d="M109.0,281.0 L103.3,292.7 L98.7,305.1 L96.9,316.8 L97.0,328.8 L95.7,339.7 L93.5,350.5 L84.6,347.4 L79.8,339.7 L78.7,327.0 L72.3,311.7 L69.8,307.4 L60.5,298.8 L52.1,294.5 L45.5,288.2 L46.4,288.8 L41.6,280.3 L37.9,271.2 L30.3,245.5 L27.8,239.3 L24.2,233.6 L23.2,228.0 L24.5,221.8 L27.7,212.5 L29.7,203.1 L28.0,190.3 L28.7,177.7 L31.1,172.1 L74.3,95.1 L85.9,78.8 L93.2,70.7 L99.2,61.7 L104.9,50.2 L111.9,39.7 L116.9,36.5 L141.6,27.1 L149.4,18.1 L155.5,15.3 L162.6,15.5 L167.1,19.8 L171.1,24.8 L175.3,27.6 L186.3,32.6 L191.1,37.4 L193.3,45.6 L186.6,53.5 L183.3,60.5 L182.7,68.4 L183.8,78.9 L184.0,89.6 L175.7,114.5 L166.7,130.0 L164.3,137.7 L161.6,156.9 L156.4,176.2 L151.9,200.6 L144.5,225.7 L140.4,236.3 L135.3,246.3 L122.9,265.4 L109.0,281.0Z" class="land"/><circle cx="78.0" cy="127.7" r="5" class="ring"/><line x1="83.0" y1="127.7" x2="156" y2="236" class="lead"/><circle cx="262" cy="236" r="106" class="lens"/><circle cx="262" cy="236" r="70" class="grid"/><circle cx="262" cy="236" r="35" class="grid"/><text x="262" y="124" class="lt">台中市區放大</text><text x="307.0" y="185.0" class="dist">北屯</text><text x="210.8" y="203.7" class="dist">西屯</text><text x="280.6" y="227.5" class="dist">北區</text><text x="237.2" y="258.1" class="dist">西區</text><text x="319.4" y="288.7" class="dist">太平</text><text x="257.3" y="278.5" class="dist">南區</text><a href="#bandeng" aria-label="1"><path d="M151.4,40.9 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#E8831C" stroke="#fff" stroke-width="1.6"/><text x="151.4" y="27.4" class="pn">1</text><text x="162.4" y="30.9" class="pl">板凳麵</text></a><a href="#gongwan" aria-label="2"><path d="M255.6,196.0 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#E8831C" stroke="#fff" stroke-width="1.6"/><text x="255.6" y="182.5" class="pn">2</text></a><a href="#yijing" aria-label="8"><path d="M298.4,207.1 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#356AE6" stroke="#fff" stroke-width="1.6"/><text x="298.4" y="193.6" class="pn">8</text></a><a href="#shinybeauty" aria-label="5"><path d="M276.0,219.0 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#D64F86" stroke="#fff" stroke-width="1.6"/><text x="276.0" y="205.5" class="pn">5</text></a><a href="#jingchu" aria-label="3"><path d="M189.5,241.9 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#E8831C" stroke="#fff" stroke-width="1.6"/><text x="189.5" y="228.4" class="pn">3</text></a><a href="#bashu" aria-label="4"><path d="M243.4,245.9 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#E8831C" stroke="#fff" stroke-width="1.6"/><text x="243.4" y="232.4" class="pn">4</text></a><a href="#yufeng" aria-label="7"><path d="M334.9,278.5 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#16A05D" stroke="#fff" stroke-width="1.6"/><text x="334.9" y="265.0" class="pn">7</text></a><a href="#heshe" aria-label="6"><path d="M49.3,280.3 c-2.5,-6 -9,-9.5 -9,-15 a9,9 0 1 1 18,0 c0,5.5 -6.5,9 -9,15z" fill="#D64F86" stroke="#fff" stroke-width="1.6"/><text x="49.3" y="266.8" class="pn">6</text><text x="60.3" y="270.3" class="pl">He&She 百元美容</text></a></svg></div></div>
+</div>
+<section id="all"><h2 class="t">全部店家<small>8 家，陸續增加中</small></h2>
+<div class="chips" id="chips"><button class="on" data-f="">全部 8</button><button data-f="food">餐飲美食</button><button data-f="beauty">美容美體</button><button data-f="relax">身心舒壓</button><button data-f="wear">服飾</button></div><div class="grid"><a class="shop" id="bandeng" data-cat="food" href="bandeng/" style="--c:#E8831C">
+<span class="ph"><img src="bandeng/img/hero.jpg" alt="" loading="lazy"><b class="new">新加入</b></span>
+<span class="tx"><em>餐飲美食｜新北 板橋</em><strong>板凳麵</strong><span>退伍傘兵老闆，每天現擀的眷村麵</span>
+<span class="rt">★ 4.3 <small>（886）</small></span><span hidden>板橋僑中一街的眷村手擀麵。退伍傘兵老闆每天現擀，招牌炙燒牛五花牛肉麵、牛肉捲餅、韭菜盒。</span></span></a><a class="shop" id="gongwan" data-cat="food" href="gongwan/" style="--c:#E8831C">
+<span class="ph"><img src="gongwan/img/stall.jpg" alt="" loading="lazy"><b class="new">新加入</b></span>
+<span class="tx"><em>餐飲美食｜台中 西屯 水湳市場</em><strong>手工噴水貢丸赤肉羹</strong><span>溫體豬後腿肉，現打噴水貢丸</span>
+<span class="rt">★ 4.5 <small>（4）</small></span><span hidden>台中西屯水湳市場的手工噴水貢丸與赤肉羹。溫體豬後腿肉每天現場修整，包肉貢丸、不加粉赤肉羹。</span></span></a><a class="shop" id="jingchu" data-cat="food" href="jingchu/" style="--c:#E8831C">
+<span class="ph"><img src="jingchu/img/hero_front.jpg" alt="" loading="lazy"><b class="new">新加入</b></span>
+<span class="tx"><em>餐飲美食｜台中 南屯</em><strong>丼閦居酒屋</strong><span>稻草燒＋刺身＋炭火串燒，開到凌晨一點</span>
+<span class="rt">★ 4.9 <small>（222）</small></span><span hidden>台中南屯龍德路的日式職人系深夜食堂。藁火稻草燒、刺身、炭火串燒，每天 17:00 開到凌晨 01:00。</span></span></a><a class="shop" id="bashu" data-cat="food" href="bashu/" style="--c:#E8831C">
+<span class="ph"><img src="bashu/img/sanbao.jpg" alt="" loading="lazy"><b class="new">新加入</b></span>
+<span class="tx"><em>餐飲美食｜台中 向上市場</em><strong>巴蜀牛滷</strong><span>清晨滷足六小時的川味牛滷</span>
+<span class="rt">★ 4.7 <small>（47）</small></span><span hidden>台中西區向上市場的川味牛滷。每日清晨滷製六小時，安格斯黑牛腱、牛筋、牛肚，和十四種香料滷的麻辣鴨貨。</span></span></a><a class="shop" id="shinybeauty" data-cat="beauty" href="shinybeauty/" style="--c:#D64F86">
+<span class="ph"><img src="shinybeauty/img/store2.jpg" alt="" loading="lazy"><b class="new">新加入</b></span>
+<span class="tx"><em>美容美體｜台中 北區</em><strong>光之遇見·美</strong><span>霧眉、男士眉、美瞳線，一對一預約</span>
+<span class="rt">★ 5.0 <small>（94）</small></span><span hidden>台中北區山西路的一樓店面：霧眉、男士眉、美瞳線、美睫、洛靈神性覺察陪伴與霧眉教學。每天 09:00–19:00，預約制。</span></span></a><a class="shop" id="heshe" data-cat="beauty" href="heshe/" style="--c:#D64F86">
+<span class="ph"><img src="heshe/img/hero1.jpg" alt="" loading="lazy"><b class="new">新加入</b></span>
+<span class="tx"><em>美容美體｜高雄 鳳山（7 間）</em><strong>He&She 百元美容</strong><span>100 元 20 分鐘，快速變好氣色</span>
+<span class="rt">★ 5.0 <small>（769）</small></span><span hidden>全國首創百元美容。100 元 20 分鐘：洗臉、去角質、開運修眉、刷低溫、敷臉。高雄、台南、南投草屯共 7 間門市，男女皆宜，不強迫推銷。</span></span></a><a class="shop" id="yufeng" data-cat="relax" href="yufeng/" style="--c:#16A05D">
+<span class="ph"><img src="yufeng/img/night.jpg" alt="" loading="lazy"><b class="new">新加入</b></span>
+<span class="tx"><em>身心舒壓｜台中 太平</em><strong>宇豐逍遙遊</strong><span>退伍特戰弟兄的運動按摩</span>
+<span class="rt">★ 5.0 <small>（372）</small></span><span hidden>台中太平的預約制身心調和工作室。退伍特戰弟兄的運動按摩、日式指壓、古法經絡撥筋，另有紫微命理。</span></span></a><a class="shop" id="yijing" data-cat="wear" href="yijing/" style="--c:#356AE6">
+<span class="ph"><img src="yijing/img/hero4.jpg" alt="" loading="lazy"><b class="new">新加入</b></span>
+<span class="tx"><em>服飾｜台中 西屯</em><strong>宜靜精品童裝店</strong><span>報身高體重，老闆娘幫你挑尺寸</span>
+<span class="rt">★ 4.3 <small>（47）</small></span><span hidden>台中西屯水湳市場旁的童裝店，幾個月大到 12 歲的衣服都有。老闆娘親自挑選、每週實拍新品，報身高體重幫你找尺寸。</span></span></a></div></section>
+<p id="none" hidden>找不到符合的店家，換個字試試。</p>
+<div class="join"><strong>各行各業陸續加入中</strong><span>寵物、汽車、親子、教室、居家服務……想讓你的店也上地圖，跟我們說一聲。</span></div>
+<footer>台灣店家地圖 SHOP MAP　shopmap.tw<br>營業時間、價格與活動以店家現場公告為準。</footer>
+</main>
+<script>
+// 輪播：每 4.5 秒換一張，手碰過就停
+const sl=document.getElementById('slides'),dots=[...document.querySelectorAll('#dots i')];let k=0,stop=false;
+const cur=()=>Math.round(sl.scrollLeft/sl.children[0].offsetWidth);
+sl.addEventListener('scroll',()=>dots.forEach((d,i)=>d.classList.toggle('on',i===cur())),{passive:true});
+['touchstart','pointerdown','wheel'].forEach(e=>sl.addEventListener(e,()=>stop=true,{passive:true}));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(stop||document.hidden)return;k=(cur()+1)%sl.children.length;sl.scrollTo({left:sl.children[k].offsetLeft-sl.children[0].offsetLeft,behavior:'smooth'})},4500);
+// 截止天數用今天重算
+document.querySelectorAll('[data-until]').forEach(el=>{const d=Math.ceil((new Date(el.dataset.until+'T00:00:00+08:00')-Date.now())/864e5);el.innerHTML=d>0?'距除夕還有 <b>'+d+'</b> 天':'已截止'});
+// 搜尋＋類別
+const q=document.getElementById('q'),cards=[...document.querySelectorAll('.shop')],chips=[...document.querySelectorAll('#chips button')];let f='';
+function apply(){const v=q.value.trim();let n=0;cards.forEach(c=>{const ok=(!f||c.dataset.cat===f)&&(!v||c.textContent.includes(v));c.hidden=!ok;n+=ok});
+document.getElementById('none').hidden=n>0;chips.forEach(b=>b.classList.toggle('on',b.dataset.f===f))}
+const pick=x=>{f=x;apply()};
+chips.forEach(b=>b.addEventListener('click',()=>pick(b.dataset.f)));
+document.querySelectorAll('.cats a').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.f)));
+q.addEventListener('input',()=>{apply();if(q.value.trim())document.getElementById('all').scrollIntoView({block:'start'})});
+</script>
+</body></html>

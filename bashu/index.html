@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<title>巴蜀牛滷｜提案設計稿（店家地圖 SHOP MAP）</title>
+<title>巴蜀牛滷｜台灣店家地圖 SHOP MAP</title>
 <meta name="description" content="台中西區向上市場的川味牛滷。每日清晨滷製六小時，安格斯黑牛腱、牛筋、牛肚，和十四種香料滷的麻辣鴨貨。">
 <meta name="theme-color" content="#0F2244">
 <link rel="icon" href="img/logo.jpg">
@@ -31,6 +31,7 @@ figcaption.cr{position:absolute;right:7px;bottom:7px;font-size:10.5px;line-heigh
 
 .demo{background:#000;color:#ddd6c8;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
 .demo b{color:#fff}
+.demo a{color:#fff;font-weight:700;text-decoration:none}
 
 /* 品牌列：跟著頁面滑走 */
 .nav{background:var(--night);color:#fff}
@@ -281,7 +282,7 @@ footer a{color:#dfe4ee}
 </head>
 <body>
 <div class="bar" id="bar"></div>
-<div class="demo"><b>提案設計稿</b>　店家地圖 SHOP MAP 為巴蜀牛滷製作的提案範例，尚未經店家授權，非巴蜀牛滷官方網站；圖文版權屬原作者。</div>
+<div class="demo"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
 
 <header class="nav">
   <div class="wrap">
@@ -447,7 +448,7 @@ footer a{color:#dfe4ee}
     <figure class="nyimg"><img src="img/ny2027.jpg" alt="巴蜀牛滷 2027 新春年味限定預購海報" loading="lazy"><figcaption class="cr">店家 IG</figcaption></figure>
     <div class="order" id="order">
       <div>
-        <h3>年菜、預留預訂<span class="demoTag">示範功能</span></h3>
+        <h3>年菜、預留預訂</h3>
         <p class="lead" style="font-size:15.5px;color:#e3cdb8">常常不到中午就賣完。先填好要什麼、哪天來拿，店家看到會回電確認。</p>
       </div>
       <form id="orderForm">
@@ -554,9 +555,9 @@ footer a{color:#dfe4ee}
       <div><h4>訂購專線</h4><a href="tel:0905698929">0905-698-929</a></div>
       <div><h4>社群</h4><a href="https://www.instagram.com/bashu__2023/" target="_blank" rel="noopener">Instagram @bashu__2023</a><br><a href="https://www.facebook.com/100093853620494" target="_blank" rel="noopener">Facebook 巴蜀牛滷</a></div>
     </div>
-    <p class="credit">本頁為店家地圖 SHOP MAP 為巴蜀牛滷製作的提案範例，尚未經店家授權，非官方網站。<br>
-    照片與引文出處：巴蜀牛滷 Instagram 與 Facebook 粉絲專頁；Google 地圖商家相片與評論（經 Gearly 介紹頁整理）。版權屬原作者，正式上線前會全部換成店家提供的照片。<br>
-    提案製作：店家地圖 SHOP MAP</p>
+    <p class="credit">
+    照片與引文出處：巴蜀牛滷 Instagram 與 Facebook 粉絲專頁；Google 地圖商家相片與評論（經 Gearly 介紹頁整理）。版權屬原作者。<br>
+    網頁製作：台灣店家地圖 SHOP MAP</p>
   </div>
 </footer>
 
@@ -572,7 +573,7 @@ const cats = document.getElementById('cats');
 document.getElementById('orderForm').addEventListener('submit', e => {
   e.preventDefault();
   const m = document.getElementById('orderMsg');
-  m.innerHTML = '這是示範畫面，資料沒有送出。正式上線後，這張單會直接傳給店家，店家看到會回電確認。<br>現在要訂請直接打 <a href="tel:0905698929">0905-698-929</a>。';
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>現在要訂請直接打 <a href="tel:0905698929">0905-698-929</a>。';
   m.classList.add('on');
 });
 

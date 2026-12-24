@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<title>He&amp;She 百元美容｜提案設計稿（店家地圖 SHOP MAP）</title>
+<title>He&amp;She 百元美容｜台灣店家地圖 SHOP MAP</title>
 <meta name="description" content="全國首創百元美容。100 元 20 分鐘：洗臉、去角質、開運修眉、刷低溫、敷臉。高雄、台南、南投草屯共 7 間門市，男女皆宜，不強迫推銷。">
 <meta name="theme-color" content="#C94F76">
 <link rel="icon" href="img/logo.png">
@@ -32,6 +32,7 @@ figcaption.cr{position:absolute;right:7px;bottom:7px;font-size:10.5px;line-heigh
 
 .demo{background:var(--ink);color:#eee3e5;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
 .demo b{color:#fff}
+.demo a{color:#fff;font-weight:700;text-decoration:none}
 
 .nav{background:var(--skin)}
 .nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
@@ -299,7 +300,7 @@ footer a{color:#e7dcde}
 </head>
 <body>
 <div class="bar" id="bar"></div>
-<div class="demo"><b>提案設計稿</b>　店家地圖 SHOP MAP 為 He&amp;She 百元美容製作的提案範例，尚未經店家授權，非 He&amp;She 官方網站；圖文版權屬原作者。</div>
+<div class="demo"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
 
 <header class="nav">
   <div class="wrap">
@@ -445,7 +446,7 @@ footer a{color:#e7dcde}
 
     <div class="order" id="order">
       <div>
-        <h3>線上預約<span class="demoTag">示範功能</span></h3>
+        <h3>線上預約</h3>
         <p class="lead" style="font-size:15.5px">選門市、選項目、選時間。送出後由那間門市的美容師回覆確認。</p>
       </div>
       <form id="orderForm">
@@ -472,7 +473,7 @@ footer a{color:#e7dcde}
   <div class="wrap">
     <p class="ch">流程</p>
     <h2>100 元的 20 分鐘，<br>做了這五件事</h2>
-    <p class="lead">照片是店家官網上的示範。第四步刷低溫，就是那支會冒冷霧的棉棒。</p>
+    <p class="lead">照片取自店家官網。第四步刷低溫，就是那支會冒冷霧的棉棒。</p>
     <ol class="steps" aria-label="快速美麗五個步驟，可以左右滑">
       <li><figure><img src="img/st1.jpg" alt="美容師用化妝棉為男性顧客洗臉" loading="lazy"><figcaption class="cr">He&amp;She 官網</figcaption></figure><b><span class="num">1</span>洗臉</b><p>先把臉上的髒汙清掉。</p></li>
       <li><figure><img src="img/st2.jpg" alt="美容師用化妝棉為顧客去角質" loading="lazy"><figcaption class="cr">He&amp;She 官網</figcaption></figure><b><span class="num">2</span>去角質</b><p>用化妝棉輕輕帶過。</p></li>
@@ -634,9 +635,9 @@ footer a{color:#e7dcde}
       <div><h4>預約／課程專線</h4><a href="tel:0928686861">0928-686-861</a></div>
       <div><h4>粉絲專頁</h4><a href="https://www.facebook.com/heshe1314/" target="_blank" rel="noopener">鳳山南華店</a>　<a href="https://www.facebook.com/heshetainan/" target="_blank" rel="noopener">台南金華店</a>　<a href="https://www.facebook.com/mmbeauty.tw/" target="_blank" rel="noopener">MM Beauty</a><br><a href="https://www.instagram.com/heshe1314/" target="_blank" rel="noopener">Instagram @heshe1314</a></div>
     </div>
-    <p class="credit">本頁為店家地圖 SHOP MAP 為 He&amp;She 百元美容製作的提案範例，尚未經店家授權，非官方網站。<br>
-    照片與引文出處：He&amp;She 官網（heshe.tw）；阿捷的打飯班（ajay.com.tw）；泰瑞莎異想世界（taitai.com.tw）；姐妹淘（bosomgirl.com）。版權屬原作者，正式上線前會全部換成店家提供的照片。<br>
-    提案製作：店家地圖 SHOP MAP</p>
+    <p class="credit">
+    照片與引文出處：He&amp;She 官網（heshe.tw）；阿捷的打飯班（ajay.com.tw）；泰瑞莎異想世界（taitai.com.tw）；姐妹淘（bosomgirl.com）。版權屬原作者。<br>
+    網頁製作：台灣店家地圖 SHOP MAP</p>
   </div>
 </footer>
 
@@ -650,7 +651,7 @@ footer a{color:#e7dcde}
 document.getElementById('orderForm').addEventListener('submit', e => {
   e.preventDefault();
   const m = document.getElementById('orderMsg');
-  m.innerHTML = '這是示範畫面，資料沒有送出。正式上線後，這張單會直接傳到你選的那間門市的 LINE，美容師會回覆確認時間。<br>現在要約請直接打 <a href="tel:0928686861">0928-686-861</a>，或到下面「門市」加那間的 LINE。';
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>現在要約請直接打 <a href="tel:0928686861">0928-686-861</a>，或到下面「門市」加那間的 LINE。';
   m.classList.add('on');
 });
 
