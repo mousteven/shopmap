@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>E-Scooter Showroom｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="Electric scooters in five styles and many colors. 電動機車 電動車 五款多色">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Noto+Sans+Thai:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ECEEF1;--ink:#1C2230;--mute:#5D6573;--card:#fff;--volt:#0A9E86;--line:#D5D9DF}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:58px}
+body{font-family:"Be Vietnam Pro","Noto Sans Thai",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+:lang(th) body,body:lang(th){line-height:1.75}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.demo{background:var(--ink);text-align:center;font-size:13px;padding:6px}
+.demo a{color:#fff;font-weight:700;text-decoration:none}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;background:var(--card)}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:17px;line-height:1.2}
+.logo svg{flex:none}
+.langs{display:flex;gap:2px;background:var(--bg);padding:3px;border-radius:99px}
+.langs button{border:0;background:none;font:inherit;font-size:12.5px;font-weight:700;color:var(--mute);padding:5px 8px;border-radius:99px;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.tabbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 12px;max-width:1080px;margin:0 auto}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;font-weight:600;font-size:14.5px;color:var(--mute);padding:13px 10px;border-bottom:3px solid transparent}
+.tabs a.on{color:var(--ink);border-color:var(--volt)}
+main{max-width:1080px;margin:0 auto}
+section{padding:44px 20px}
+h2{font-size:26px;line-height:1.25;font-weight:800;margin-bottom:18px}
+.hero{padding:0 0 28px}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:4/3;object-fit:cover}
+.hero .in{padding:22px 20px 0}
+h1{font-size:34px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.hero .sub{color:var(--mute);margin-top:10px;font-size:17px}
+.pal{display:flex;gap:6px;margin-top:16px}
+.pal i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:99px;background:var(--ink);color:#fff}
+.btn.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.note{margin-top:18px;font-size:14.5px;color:var(--mute);border-left:3px solid var(--volt);padding-left:12px}
+.gift{margin-top:20px;background:var(--ink);color:#fff;border-radius:18px;padding:18px 20px}
+.gift b{display:block;font-size:19px;color:#5FE3C9}
+.gift ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.gift li{background:rgba(255,255,255,.12);border-radius:99px;padding:6px 13px;font-size:14.5px;font-weight:600}
+.gift p{margin-top:10px;font-size:13px;opacity:.75}
+.grid{display:grid;gap:18px}
+.model{background:var(--card);border-radius:18px;overflow:hidden}
+.pics{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.pics::-webkit-scrollbar{display:none}
+.pics img{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:4/3;object-fit:cover}
+.model .hint{font-size:12.5px;color:var(--mute);padding:8px 18px 0}
+.mb{padding:16px 18px 20px}
+.mb h3{font-size:21px;font-weight:800}
+.mb>p{color:var(--mute);margin-top:4px}
+.sw{display:flex;gap:6px;margin-top:12px}
+.sw i{width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.14)}
+.cl{font-size:14px;margin-top:8px}
+.cl b{margin-right:4px}
+.pr{display:inline-block;margin-top:14px;font-weight:700;text-decoration:none;color:var(--volt);border:2px solid var(--volt);border-radius:99px;padding:7px 16px;font-size:14.5px}
+.why{display:grid;gap:12px}
+.why div{background:var(--card);border-radius:16px;padding:18px}
+.why b{display:block;font-size:18px}
+.why p{color:var(--mute);margin-top:2px}
+details{background:var(--card);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--mute);margin-top:8px}
+form{background:var(--card);border-radius:18px;padding:20px;display:grid;gap:12px}
+label{display:grid;gap:4px;font-size:14px;font-weight:600}
+input,select,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;width:100%}
+form .btn{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
+.msg{display:none;background:#E6F6F2;border-radius:10px;padding:12px;font-size:14.5px}
+.msg.on{display:block}
+footer{text-align:center;font-size:13px;color:var(--mute);padding:30px 20px 110px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line)}
+.dock a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:12px;border-radius:99px;background:var(--ink);color:#fff;font-size:15px}
+.chat{display:flex;gap:10px;flex-wrap:wrap}
+.chat a,.dock a{flex:1;min-width:150px;text-align:center;text-decoration:none;font-weight:700;padding:13px;border-radius:99px;color:#fff;font-size:15px}
+.chat .ln,.dock .ln{background:#06C755}.chat .ms,.dock .ms{background:#0866FF}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--volt);outline-offset:2px}
+@media (min-width:860px){
+  .hero{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:10px;padding:28px 20px}
+  .slides img{border-radius:20px}.slides{border-radius:20px}
+  h1{font-size:46px}
+  .grid{grid-template-columns:1fr 1fr}
+  .why{grid-template-columns:repeat(3,1fr)}
+  .dock{display:none}footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+<header class="top">
+  <div class="logo"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="#1C2230"/><path d="M16.5 5 9 17h5.5L13 25l8-12h-5.5z" fill="#0A9E86"/></svg><span data-t="brand">E-Scooter Showroom</span></div>
+  <div class="langs" role="group" aria-label="Language"><button type="button" data-l="en" lang="en" title="English" aria-pressed=true>EN</button><button type="button" data-l="id" lang="id" title="Bahasa Indonesia">ID</button><button type="button" data-l="tl" lang="tl" title="Filipino">PH</button><button type="button" data-l="th" lang="th" title="ภาษาไทย">TH</button><button type="button" data-l="vi" lang="vi" title="Tiếng Việt">VN</button></div>
+</header>
+<nav class="tabbar"><div class="tabs" id="tabs">
+  <a href="#home" class="on"><span data-t="tHome">Home</span></a><a href="#models"><span data-t="tModels">Models</span></a><a href="#why"><span data-t="tWhy">Why electric</span></a><a href="#faq"><span data-t="tFaq">Before you buy</span></a><a href="#ask"><span data-t="tAsk">Ask us</span></a>
+</div></nav>
+<main>
+<section class="hero" id="home" data-ch>
+  <div class="slides" id="slides" aria-label="photos">
+    <img src="img/b1.jpg" alt="" width="1200" height="900"><img src="img/a1.jpg" alt="" width="1200" height="900"><img src="img/c1.jpg" alt="" width="1200" height="900"><img src="img/d2.jpg" alt="" width="1200" height="900">
+  </div>
+  <div class="in">
+    <h1 data-t="h1">Pick your color. Ride electric.</h1>
+    <p data-t="sub" class="sub">Six styles and many colors, ready to see in person.</p>
+    <p class="pal" aria-hidden="true"><i style="background:#A8DCC8"></i><i style="background:#F4B6C4"></i><i style="background:#F2D42E"></i><i style="background:#3BA7E0"></i><i style="background:#B7A6DA"></i><i style="background:#B3142A"></i><i style="background:#8A9097"></i></p>
+    <div class="btns"><a class="btn" href="#models"><span data-t="ctaModels">See the models</span></a><a class="btn ghost" href="#ask"><span data-t="ctaAsk">Ask about a scooter</span></a></div>
+    <p data-t="priceNote" class="note">Prices depend on the model. Tell us which one you like and we will send you the price.</p>
+    <div class="gift"><b data-t="giftH">Free with every scooter</b><ul><li><span data-t="g1">3 years of compulsory insurance</span></li><li><span data-t="g2">6 batteries</span></li><li><span data-t="g3">Helmet</span></li><li><span data-t="g4">Raincoat</span></li><li><span data-t="g5">Scooter cover</span></li></ul><p data-t="gNote">While stocks last.</p></div>
+  </div>
+</section>
+<section id="models" data-ch>
+  <h2 data-t="modelsH">Six styles to choose from</h2>
+  <div class="grid"><article class="model" id="m-b">
+  <div class="pics" aria-label="photos, swipe"><img src="img/b1.jpg" alt="" loading="lazy" width="1200" height="900"><img src="img/b2.jpg" alt="" loading="lazy" width="1200" height="900"></div><p class="hint"><span data-t="swipe">← Swipe for more photos</span></p>
+  <div class="mb"><h3><span data-t="bN">Square Headlight</span></h3><p><span data-t="bD">Square front, wide LED headlight and bright solid colors, with a front disc brake. Six colors to choose from. Good for: riders who want to be seen on the road.</span></p>
+  <p class="sw" aria-hidden="true"><i style="background:#F2D42E"></i><i style="background:#8CC63E"></i><i style="background:#3BA7E0"></i><i style="background:#8E6FD8"></i><i style="background:#F08A2C"></i><i style="background:#D9342B"></i></p>
+  <p class="cl"><b><span data-t="colors">Colors</span></b> <span data-t="bC">Lemon yellow · Grass green · Sky blue · Purple · Orange · Red</span></p>
+  <a class="pr" href="#ask" data-m="b"><span data-t="askPrice">Ask for price</span></a></div>
+</article><article class="model" id="m-c">
+  <div class="pics" aria-label="photos, swipe"><img src="img/c1.jpg" alt="" loading="lazy" width="1200" height="900"></div>
+  <div class="mb"><h3><span data-t="cN">LISOM X3 Sport</span></h3><p><span data-t="cD">Our sportiest model. Front and rear disc brakes, dual rear shocks, a USB port to charge your phone and big storage under the seat. Good for: the daily ride to the factory.</span></p>
+  <p class="sw" aria-hidden="true"><i style="background:#8A9097"></i><i style="background:#24262A"></i></p>
+  <p class="cl"><b><span data-t="colors">Colors</span></b> <span data-t="cC">Cement grey with black</span></p>
+  <a class="pr" href="#ask" data-m="c"><span data-t="askPrice">Ask for price</span></a></div>
+</article><article class="model" id="m-d">
+  <div class="pics" aria-label="photos, swipe"><img src="img/d2.jpg" alt="" loading="lazy" width="1200" height="900"><img src="img/d1.jpg" alt="" loading="lazy" width="1200" height="900"><img src="img/d3.jpg" alt="" loading="lazy" width="1200" height="900"></div><p class="hint"><span data-t="swipe">← Swipe for more photos</span></p>
+  <div class="mb"><h3><span data-t="dN">V-Stripe Classic</span></h3><p><span data-t="dD">Classic scooter body with a carbon-look V-stripe, an LED headlight on the handlebar, black wheels and a front disc brake. Good for: riding around town in style.</span></p>
+  <p class="sw" aria-hidden="true"><i style="background:#F3F3F1"></i><i style="background:#9AA0A6"></i><i style="background:#B7A6DA"></i><i style="background:#2B47A8"></i></p>
+  <p class="cl"><b><span data-t="colors">Colors</span></b> <span data-t="dC">White · Grey · Lavender · Royal blue</span></p>
+  <a class="pr" href="#ask" data-m="d"><span data-t="askPrice">Ask for price</span></a></div>
+</article><article class="model" id="m-f">
+  <div class="pics" aria-label="photos, swipe"><img src="img/a1.jpg" alt="" loading="lazy" width="1200" height="900"></div>
+  <div class="mb"><h3><span data-t="fN">Retro Windshield</span></h3><p><span data-t="fD">Round LED headlight, a two-tone front and a clear windshield that keeps the wind off your face. Good for: windy morning rides to work.</span></p>
+  <p class="sw" aria-hidden="true"><i style="background:#A8DCC8"></i><i style="background:#A99BC9"></i><i style="background:#F4B6C4"></i></p>
+  <p class="cl"><b><span data-t="colors">Colors</span></b> <span data-t="fC">Mint green · Taro purple · Sakura pink</span></p>
+  <a class="pr" href="#ask" data-m="f"><span data-t="askPrice">Ask for price</span></a></div>
+</article><article class="model" id="m-e">
+  <div class="pics" aria-label="photos, swipe"><img src="img/e1.jpg" alt="" loading="lazy" width="1200" height="900"></div>
+  <div class="mb"><h3><span data-t="eN">Rounded Square-Light</span></h3><p><span data-t="eD">One-piece rounded front with a wide oval headlight, a front disc brake and a clean, simple look. Good for: easy everyday rides to work and the market.</span></p>
+  <p class="sw" aria-hidden="true"><i style="background:#8A9097"></i><i style="background:#B3142A"></i><i style="background:#F3F3F1"></i></p>
+  <p class="cl"><b><span data-t="colors">Colors</span></b> <span data-t="eC">Cement grey · Cherry red · White</span></p>
+  <a class="pr" href="#ask" data-m="e"><span data-t="askPrice">Ask for price</span></a></div>
+</article><article class="model" id="m-a">
+  <div class="pics" aria-label="photos, swipe"><img src="img/a2.jpg" alt="" loading="lazy" width="1200" height="900"></div>
+  <div class="mb"><h3><span data-t="aN">LISOM Retro Round-Gauge</span></h3><p><span data-t="aD">Round headlight in the front panel, a round cover over the handlebars and soft pastel colors. The cutest one here. Good for: short city trips and first-time riders.</span></p>
+  <p class="sw" aria-hidden="true"><i style="background:#E6D6BE"></i><i style="background:#9FB4C6"></i><i style="background:#B9D3E6"></i><i style="background:#A9C08A"></i><i style="background:#A99BC9"></i></p>
+  <p class="cl"><b><span data-t="colors">Colors</span></b> <span data-t="aC">Milk-tea beige · Misty blue · Powder blue · Matcha green · Taro purple</span></p>
+  <a class="pr" href="#ask" data-m="a"><span data-t="askPrice">Ask for price</span></a></div>
+</article></div>
+</section>
+<section id="why" data-ch>
+  <h2 data-t="whyH">Why ride electric</h2>
+  <div class="why">
+    <div><b data-t="w1h">No gas</b><p data-t="w1">Charge it and go. No more trips to the gas station.</p></div><div><b data-t="w2h">Quiet ride</b><p data-t="w2">No engine noise on the way to work or the market.</p></div><div><b data-t="w3h">Simple upkeep</b><p data-t="w3">No engine oil to change. Fewer moving parts than a gas scooter.</p></div>
+  </div>
+</section>
+<section id="faq" data-ch>
+  <h2 data-t="faqH">Before you buy</h2>
+  <details><summary><span data-t="q1">Do I need a driver's license?</span></summary><p data-t="a1">It depends on the type. In Taiwan, a micro e-bike (top speed 25 km/h) needs a license plate and insurance, but no driver's license. An electric scooter needs a scooter driver's license and a plate. Ask us which type each model is before you buy.</p></details><details><summary><span data-t="q2">How much is it?</span></summary><p data-t="a2">The price depends on the model. Send us the model and color you like and we will tell you the price.</p></details><details><summary><span data-t="q3">Can I see it in person?</span></summary><p data-t="a3">Yes. We have many colors to see in person. Message us to set a time.</p></details><details><summary><span data-t="q4">How far does one charge go?</span></summary><p data-t="a4">Range and battery are different for each model. Ask us about the model you like and we will send you the details.</p></details><details><summary><span data-t="q5">Can I choose the color?</span></summary><p data-t="a5">Yes. Each model comes in several colors. Ask us which colors are available now.</p></details><details><summary><span data-t="q6">Is there a warranty?</span></summary><p data-t="a6">Ask us about the warranty for the model you choose before you buy.</p></details>
+</section>
+<section id="ask" data-ch>
+  <h2 data-t="askH">Ask about a scooter</h2>
+  <p data-t="contactP" style="color:var(--mute);margin:-8px 0 14px">Message us and tell us the model and color you like. We will reply with the price.</p>
+  <div class="chat"><a class="ln" href="https://line.me/R/ti/p/@236yfafn" target="_blank" rel="noopener"><span data-t="chatLine">Chat on LINE</span></a><a class="ms" href="https://m.me/grace.lerio.bacud.2025" target="_blank" rel="noopener"><span data-t="chatMsgr">Chat on Messenger</span></a></div>
+  <p data-t="orForm" style="color:var(--mute);margin:22px 0 10px;font-weight:600">Or leave your details here:</p>
+  <form id="f">
+    <label><span data-t="fName">Your name</span><input name="n" required autocomplete="name"></label>
+    <label><span data-t="fContact">Phone or LINE ID</span><input name="c" required></label>
+    <label><span data-t="fModel">Model</span><select name="m" id="fm"><option value="b" data-t="bN">Square Headlight</option><option value="c" data-t="cN">LISOM X3 Sport</option><option value="d" data-t="dN">V-Stripe Classic</option><option value="f" data-t="fN">Retro Windshield</option><option value="e" data-t="eN">Rounded Square-Light</option><option value="a" data-t="aN">LISOM Retro Round-Gauge</option></select></label>
+    <label><span data-t="fColor">Color you like</span><input name="k"></label>
+    <label><span data-t="fMsg">Message (optional)</span><textarea name="x" rows="3"></textarea></label>
+    <button class="btn" type="submit"><span data-t="fSend">Send</span></button>
+    <p data-t="fDone" class="msg" id="msg" role="status">Online sending is coming soon. Your details were not sent this time.</p>
+  </form>
+</section>
+</main>
+<footer><p data-t="foot">Web design: 台灣店家地圖 SHOP MAP</p></footer>
+<div class="dock"><a class="ln" href="https://line.me/R/ti/p/@236yfafn" target="_blank" rel="noopener">LINE</a><a class="ms" href="https://m.me/grace.lerio.bacud.2025" target="_blank" rel="noopener">Messenger</a></div>
+<script>
+const DICT = {"id": {"brand": "Showroom Skuter Listrik", "tHome": "Beranda", "tModels": "Model", "tWhy": "Kenapa listrik", "tFaq": "Sebelum membeli", "tAsk": "Tanya kami", "h1": "Pilih warnamu. Naik motor listrik.", "sub": "Enam gaya dan banyak warna, bisa dilihat langsung.", "ctaModels": "Lihat model", "ctaAsk": "Tanya soal skuter", "priceNote": "Harga tergantung model. Beri tahu kami model yang kamu suka, kami kirim harganya.", "modelsH": "Enam gaya untuk dipilih", "colors": "Warna", "askPrice": "Tanya harga", "aN": "LISOM Retro Speedometer Bulat", "aD": "Lampu bulat di panel depan, penutup setang bulat, dan warna pastel yang lembut. Paling imut di sini. Cocok untuk: perjalanan pendek di kota dan pemula.", "aC": "Krem milk-tea · Biru kabut · Biru muda · Hijau matcha · Ungu taro", "fN": "Retro Kaca Depan", "fD": "Lampu LED bulat, bagian depan dua warna, dan kaca depan bening yang menahan angin dari wajah. Cocok untuk: berangkat kerja di pagi yang berangin.", "fC": "Hijau mint · Ungu taro · Pink sakura", "bN": "Lampu Kotak", "bD": "Depan kotak, lampu LED lebar, warna cerah, dan rem cakram depan. Ada enam warna. Cocok untuk: yang ingin terlihat jelas di jalan.", "bC": "Kuning lemon · Hijau rumput · Biru langit · Ungu · Oranye · Merah", "cN": "LISOM X3 Sport", "cD": "Model paling sporty. Rem cakram depan dan belakang, shock belakang ganda, port USB untuk mengisi HP, dan bagasi besar di bawah jok. Cocok untuk: berangkat ke pabrik setiap hari.", "cC": "Abu semen dan hitam", "dN": "Klasik Garis V", "dD": "Bodi skuter klasik dengan garis V motif karbon, lampu LED di setang, velg hitam, dan rem cakram depan. Cocok untuk: keliling kota dengan gaya.", "dC": "Putih · Abu-abu · Lavender · Biru royal", "eN": "Lampu Kotak Membulat", "eD": "Depan membulat satu bagian, lampu oval lebar, rem cakram depan, dan tampilan yang bersih dan simpel. Cocok untuk: dipakai sehari-hari ke tempat kerja dan pasar.", "eC": "Abu semen · Merah ceri · Putih", "swipe": "← Geser untuk foto lain", "whyH": "Kenapa motor listrik", "w1h": "Tanpa bensin", "w1": "Cukup diisi daya lalu jalan. Tidak perlu ke pom bensin.", "w2h": "Tenang", "w2": "Tidak ada suara mesin saat ke tempat kerja atau pasar.", "w3h": "Perawatan simpel", "w3": "Tidak perlu ganti oli mesin. Komponen bergerak lebih sedikit dari motor bensin.", "faqH": "Sebelum membeli", "q1": "Apakah perlu SIM?", "a1": "Tergantung jenisnya. Di Taiwan, sepeda listrik mikro (kecepatan maks. 25 km/jam) wajib pelat nomor dan asuransi, tapi tidak perlu SIM. Skuter listrik wajib SIM motor dan pelat nomor. Tanyakan jenis setiap model sebelum membeli.", "q2": "Berapa harganya?", "a2": "Harga tergantung model. Kirim model dan warna yang kamu suka, kami akan beri tahu harganya.", "q3": "Bisa lihat langsung?", "a3": "Bisa. Banyak warna yang bisa dilihat langsung. Kirim pesan untuk atur waktu.", "q4": "Sekali isi daya bisa sejauh apa?", "a4": "Jarak tempuh dan baterai berbeda tiap model. Tanyakan model yang kamu suka, kami kirim detailnya.", "q5": "Bisa pilih warna?", "a5": "Bisa. Setiap model ada beberapa warna. Tanyakan warna yang tersedia sekarang.", "q6": "Ada garansi?", "a6": "Tanyakan garansi untuk model pilihanmu sebelum membeli.", "askH": "Tanya soal skuter", "askP": "Pilih model dan beri tahu cara menghubungimu. Kami akan balas dengan harga dan warna.", "fName": "Nama", "fContact": "No. HP atau ID LINE", "fModel": "Model", "fColor": "Warna yang disukai", "fMsg": "Pesan (opsional)", "fSend": "Kirim", "fDone": "Pengiriman online segera hadir. Datamu belum terkirim kali ini.", "foot": "Desain web: 台灣店家地圖 SHOP MAP", "giftH": "Gratis untuk setiap pembelian skuter", "g1": "Asuransi wajib 3 tahun", "g2": "6 baterai", "g3": "Helm", "g4": "Jas hujan", "g5": "Sarung motor", "gNote": "Selama persediaan masih ada.", "chatLine": "Chat di LINE", "chatMsgr": "Chat di Messenger", "contactP": "Kirim pesan dan sebutkan model serta warna yang kamu suka. Kami akan balas dengan harganya.", "orForm": "Atau tinggalkan datamu di sini:", "langL": "Bahasa"}, "tl": {"brand": "E-Scooter Showroom", "tHome": "Home", "tModels": "Mga Modelo", "tWhy": "Bakit electric", "tFaq": "Bago bumili", "tAsk": "Magtanong", "h1": "Piliin ang kulay mo. Sumakay ng electric.", "sub": "Anim na istilo at maraming kulay — puwedeng makita nang personal.", "ctaModels": "Tingnan ang mga modelo", "ctaAsk": "Magtanong tungkol sa scooter", "priceNote": "Depende sa modelo ang presyo. Sabihin lang kung alin ang gusto mo at ipapadala namin ang presyo.", "modelsH": "Anim na istilo na pagpipilian", "colors": "Mga kulay", "askPrice": "Magtanong ng presyo", "aN": "LISOM Retro Round-Gauge", "aD": "Bilog na headlight sa harap, bilog na takip sa manibela at soft pastel na kulay. Ito ang pinaka-cute. Bagay sa: maiikling biyahe sa city at first-time riders.", "aC": "Milk-tea beige · Misty blue · Powder blue · Matcha green · Taro purple", "fN": "Retro Windshield", "fD": "Bilog na LED headlight, two-tone na harap at malinaw na windshield para hindi tumama ang hangin sa mukha mo. Bagay sa: mahanging umaga papuntang trabaho.", "fC": "Mint green · Taro purple · Sakura pink", "bN": "Square Headlight", "bD": "Square na harap, malapad na LED headlight, matitingkad na kulay at front disc brake. Anim na kulay ang pagpipilian. Bagay sa: gustong kitang-kita sa daan.", "bC": "Lemon yellow · Grass green · Sky blue · Purple · Orange · Red", "cN": "LISOM X3 Sport", "cD": "Pinaka-sporty sa lahat. May front at rear disc brakes, dual rear shocks, USB port para mag-charge ng phone at malaking storage sa ilalim ng upuan. Bagay sa: araw-araw na biyahe papuntang factory.", "cC": "Cement grey na may itim", "dN": "V-Stripe Classic", "dD": "Classic na scooter body na may carbon-look na V-stripe, LED headlight sa manibela, itim na gulong at front disc brake. Bagay sa: porma habang umiikot sa city.", "dC": "White · Grey · Lavender · Royal blue", "eN": "Rounded Square-Light", "eD": "One-piece na rounded na harap, malapad na oval headlight, front disc brake at malinis na simpleng itsura. Bagay sa: araw-araw na gamit papuntang trabaho at palengke.", "eC": "Cement grey · Cherry red · White", "swipe": "← I-swipe para sa iba pang litrato", "whyH": "Bakit electric", "w1h": "Walang gasolina", "w1": "I-charge lang at go na. Wala nang punta sa gasolinahan.", "w2h": "Tahimik", "w2": "Walang ingay ng makina papunta sa trabaho o palengke.", "w3h": "Simpleng maintenance", "w3": "Walang engine oil na papalitan. Mas kaunti ang gumagalaw na parte kaysa sa gas scooter.", "faqH": "Bago ka bumili", "q1": "Kailangan ba ng driver's license?", "a1": "Depende sa uri. Sa Taiwan, ang micro e-bike (max 25 km/h) ay kailangan ng plaka at insurance, pero hindi ng driver's license. Ang electric scooter ay kailangan ng scooter driver's license at plaka. Itanong muna sa amin kung anong uri ang bawat modelo bago bumili.", "q2": "Magkano?", "a2": "Depende sa modelo. I-send lang ang modelo at kulay na gusto mo at sasabihin namin ang presyo.", "q3": "Puwede bang makita nang personal?", "a3": "Oo. Maraming kulay na puwedeng makita. Mag-message lang para mag-set ng oras.", "q4": "Gaano kalayo ang isang charge?", "a4": "Magkakaiba ang range at battery ng bawat modelo. Itanong ang modelong gusto mo at ipapadala namin ang detalye.", "q5": "Puwede bang pumili ng kulay?", "a5": "Oo. Bawat modelo ay may iba't ibang kulay. Itanong kung anong kulay ang available ngayon.", "q6": "May warranty ba?", "a6": "Itanong ang warranty ng modelong pipiliin mo bago bumili.", "askH": "Magtanong tungkol sa scooter", "askP": "Pumili ng modelo at sabihin kung paano ka namin makokontak. Sasagot kami ng presyo at kulay.", "fName": "Pangalan", "fContact": "Phone o LINE ID", "fModel": "Modelo", "fColor": "Kulay na gusto", "fMsg": "Mensahe (optional)", "fSend": "I-send", "fDone": "Malapit nang magamit ang online sending. Hindi pa naipadala ang detalye mo ngayon.", "foot": "Web design: 台灣店家地圖 SHOP MAP", "giftH": "Libre sa bawat bili ng scooter", "g1": "3 taong compulsory insurance", "g2": "6 na baterya", "g3": "Helmet", "g4": "Kapote", "g5": "Takip ng scooter", "gNote": "Habang may stock pa.", "chatLine": "Mag-chat sa LINE", "chatMsgr": "Mag-chat sa Messenger", "contactP": "I-message kami at sabihin ang modelo at kulay na gusto mo. Sasagot kami ng presyo.", "orForm": "O iwan ang detalye mo rito:", "langL": "Wika"}, "th": {"brand": "โชว์รูมสกูตเตอร์ไฟฟ้า", "tHome": "หน้าแรก", "tModels": "รุ่นรถ", "tWhy": "ทำไมต้องไฟฟ้า", "tFaq": "ก่อนซื้อ", "tAsk": "สอบถาม", "h1": "เลือกสีที่ชอบ แล้วขี่ไฟฟ้า", "sub": "หกสไตล์ หลายสี มาดูของจริงได้", "ctaModels": "ดูรุ่นรถ", "ctaAsk": "สอบถามเรื่องรถ", "priceNote": "ราคาขึ้นอยู่กับรุ่น บอกเราว่าชอบรุ่นไหน แล้วเราจะแจ้งราคาให้", "modelsH": "หกสไตล์ให้เลือก", "colors": "สี", "askPrice": "สอบถามราคา", "aN": "LISOM เรโทรเรือนไมล์กลม", "aD": "ไฟหน้ากลมบนแผงหน้า ฝาครอบแฮนด์ทรงกลม และสีพาสเทลนุ่มตา รุ่นที่น่ารักที่สุด เหมาะกับ: ขี่ใกล้ ๆ ในเมือง และคนเพิ่งหัดขี่", "aC": "เบจชานม · ฟ้าหมอก · ฟ้าอ่อน · เขียวมัทฉะ · ม่วงเผือก", "fN": "เรโทรบังลม", "fD": "ไฟหน้า LED ทรงกลม หน้ารถทูโทน และบังลมใสกันลมปะทะหน้า เหมาะกับ: ขี่ไปทำงานตอนเช้าที่ลมแรง", "fC": "เขียวมิ้นต์ · ม่วงเผือก · ชมพูซากุระ", "bN": "ไฟหน้าเหลี่ยม", "bD": "หน้ารถเหลี่ยม ไฟหน้า LED กว้าง สีสดใส และดิสก์เบรกหน้า มีให้เลือกหกสี เหมาะกับ: คนที่อยากให้รถเด่นบนถนน", "bC": "เหลืองมะนาว · เขียวหญ้า · ฟ้า · ม่วง · ส้ม · แดง", "cN": "LISOM X3 สปอร์ต", "cD": "รุ่นสปอร์ตที่สุด ดิสก์เบรกหน้าและหลัง โช้คหลังคู่ ช่อง USB ชาร์จมือถือ และที่เก็บของใต้เบาะขนาดใหญ่ เหมาะกับ: ขี่ไปโรงงานทุกวัน", "cC": "เทาซีเมนต์ตัดดำ", "dN": "คลาสสิกลาย V", "dD": "ตัวรถสกูตเตอร์คลาสสิก ลาย V ลายคาร์บอน ไฟหน้า LED บนแฮนด์ ล้อสีดำ และดิสก์เบรกหน้า เหมาะกับ: ขี่เที่ยวในเมืองแบบมีสไตล์", "dC": "ขาว · เทา · ลาเวนเดอร์ · น้ำเงินรอยัล", "eN": "ไฟเหลี่ยมมุมมน", "eD": "หน้ารถโค้งมนชิ้นเดียว ไฟหน้าวงรีกว้าง ดิสก์เบรกหน้า ดีไซน์เรียบง่าย เหมาะกับ: ใช้ทุกวันไปทำงานและไปตลาด", "eC": "เทาซีเมนต์ · แดงเชอร์รี่ · ขาว", "swipe": "← ปัดเพื่อดูรูปเพิ่ม", "whyH": "ทำไมต้องขี่รถไฟฟ้า", "w1h": "ไม่ต้องเติมน้ำมัน", "w1": "ชาร์จแล้วไปได้เลย ไม่ต้องแวะปั๊ม", "w2h": "เงียบ", "w2": "ไม่มีเสียงเครื่องยนต์ ทั้งไปทำงานหรือไปตลาด", "w3h": "ดูแลง่าย", "w3": "ไม่ต้องเปลี่ยนน้ำมันเครื่อง ชิ้นส่วนเคลื่อนไหวน้อยกว่ารถน้ำมัน", "faqH": "ก่อนตัดสินใจซื้อ", "q1": "ต้องมีใบขับขี่ไหม", "a1": "ขึ้นอยู่กับประเภท ในไต้หวัน จักรยานไฟฟ้าขนาดเล็ก (ความเร็วสูงสุด 25 กม./ชม.) ต้องมีป้ายทะเบียนและประกัน แต่ไม่ต้องมีใบขับขี่ ส่วนสกูตเตอร์ไฟฟ้าต้องมีใบขับขี่รถจักรยานยนต์และป้ายทะเบียน สอบถามเราก่อนซื้อว่าแต่ละรุ่นเป็นประเภทไหน", "q2": "ราคาเท่าไร", "a2": "ราคาขึ้นอยู่กับรุ่น ส่งรุ่นและสีที่ชอบมา แล้วเราจะแจ้งราคาให้", "q3": "มาดูของจริงได้ไหม", "a3": "ได้ เรามีหลายสีให้ดูของจริง ส่งข้อความมานัดเวลาได้เลย", "q4": "ชาร์จครั้งหนึ่งวิ่งได้ไกลแค่ไหน", "a4": "ระยะทางและแบตเตอรี่แต่ละรุ่นไม่เหมือนกัน สอบถามรุ่นที่ชอบ แล้วเราจะส่งรายละเอียดให้", "q5": "เลือกสีได้ไหม", "a5": "ได้ แต่ละรุ่นมีหลายสี สอบถามได้ว่าตอนนี้มีสีอะไรบ้าง", "q6": "มีประกันไหม", "a6": "สอบถามเรื่องประกันของรุ่นที่เลือกก่อนซื้อ", "askH": "สอบถามเรื่องรถ", "askP": "เลือกรุ่นและบอกช่องทางติดต่อ เราจะตอบกลับพร้อมราคาและสี", "fName": "ชื่อ", "fContact": "เบอร์โทรหรือ LINE ID", "fModel": "รุ่น", "fColor": "สีที่ชอบ", "fMsg": "ข้อความ (ไม่บังคับ)", "fSend": "ส่ง", "fDone": "ระบบส่งออนไลน์จะเปิดเร็ว ๆ นี้ ครั้งนี้ยังไม่ได้ส่งข้อมูลของคุณ", "foot": "ออกแบบเว็บ: 台灣店家地圖 SHOP MAP", "giftH": "ซื้อรถ แถมฟรี", "g1": "ประกันภัยภาคบังคับ 3 ปี", "g2": "แบตเตอรี่ 6 ลูก", "g3": "หมวกกันน็อก", "g4": "เสื้อกันฝน", "g5": "ผ้าคลุมรถ", "gNote": "มีจำนวนจำกัด หมดแล้วหมดเลย", "chatLine": "แชทผ่าน LINE", "chatMsgr": "แชทผ่าน Messenger", "contactP": "ส่งข้อความบอกรุ่นและสีที่ชอบ แล้วเราจะตอบกลับพร้อมราคา", "orForm": "หรือฝากข้อมูลไว้ที่นี่", "langL": "ภาษา"}, "vi": {"brand": "Showroom Xe Máy Điện", "tHome": "Trang chủ", "tModels": "Mẫu xe", "tWhy": "Vì sao xe điện", "tFaq": "Trước khi mua", "tAsk": "Hỏi chúng tôi", "h1": "Chọn màu bạn thích. Đi xe điện.", "sub": "Sáu kiểu dáng, nhiều màu, có xe để xem tận nơi.", "ctaModels": "Xem các mẫu", "ctaAsk": "Hỏi về xe", "priceNote": "Giá tùy theo mẫu. Cho chúng tôi biết bạn thích mẫu nào, chúng tôi sẽ báo giá.", "modelsH": "Sáu kiểu dáng để chọn", "colors": "Màu sắc", "askPrice": "Hỏi giá", "aN": "LISOM Retro Đồng Hồ Tròn", "aD": "Đèn pha tròn trên mặt nạ trước, ốp tay lái tròn và màu pastel dịu. Mẫu dễ thương nhất. Phù hợp: đi gần trong thành phố và người mới tập chạy.", "aC": "Be trà sữa · Xanh sương · Xanh phấn · Xanh matcha · Tím khoai môn", "fN": "Retro Kính Chắn Gió", "fD": "Đèn pha LED tròn, mặt trước hai tông màu và kính chắn gió trong giúp gió không tạt vào mặt. Phù hợp: đi làm buổi sáng nhiều gió.", "fC": "Xanh bạc hà · Tím khoai môn · Hồng anh đào", "bN": "Đèn Vuông", "bD": "Đầu xe vuông, đèn pha LED rộng, màu tươi và phanh đĩa trước. Có sáu màu. Phù hợp: ai muốn xe thật nổi bật trên đường.", "bC": "Vàng chanh · Xanh cỏ · Xanh da trời · Tím · Cam · Đỏ", "cN": "LISOM X3 Thể Thao", "cD": "Mẫu thể thao nhất. Phanh đĩa trước và sau, giảm xóc sau đôi, cổng USB sạc điện thoại và cốp lớn dưới yên. Phù hợp: đi làm ở nhà máy mỗi ngày.", "cC": "Xám xi măng phối đen", "dN": "Cổ Điển Sọc V", "dD": "Thân xe tay ga cổ điển với sọc V vân carbon, đèn pha LED trên tay lái, bánh mâm đen và phanh đĩa trước. Phù hợp: dạo phố thật phong cách.", "dC": "Trắng · Xám · Tím oải hương · Xanh hoàng gia", "eN": "Đèn Vuông Bo Tròn", "eD": "Đầu xe bo tròn liền khối, đèn pha bầu dục rộng, phanh đĩa trước và kiểu dáng gọn gàng. Phù hợp: đi làm và đi chợ hằng ngày.", "eC": "Xám xi măng · Đỏ anh đào · Trắng", "swipe": "← Vuốt để xem thêm ảnh", "whyH": "Vì sao nên đi xe điện", "w1h": "Không cần xăng", "w1": "Sạc rồi đi. Không phải ghé cây xăng nữa.", "w2h": "Êm ái", "w2": "Không có tiếng động cơ khi đi làm hay đi chợ.", "w3h": "Bảo dưỡng đơn giản", "w3": "Không phải thay nhớt máy. Ít bộ phận chuyển động hơn xe xăng.", "faqH": "Trước khi mua", "q1": "Có cần bằng lái không?", "a1": "Tùy loại xe. Ở Đài Loan, xe đạp điện mini (tốc độ tối đa 25 km/h) cần biển số và bảo hiểm nhưng không cần bằng lái. Xe máy điện cần bằng lái xe máy và biển số. Hãy hỏi chúng tôi từng mẫu thuộc loại nào trước khi mua.", "q2": "Giá bao nhiêu?", "a2": "Giá tùy theo mẫu. Gửi cho chúng tôi mẫu và màu bạn thích, chúng tôi sẽ báo giá.", "q3": "Có thể xem xe tận nơi không?", "a3": "Được. Có nhiều màu để xem tận nơi. Nhắn tin để hẹn giờ.", "q4": "Sạc một lần đi được bao xa?", "a4": "Quãng đường và pin khác nhau tùy mẫu. Hỏi về mẫu bạn thích, chúng tôi sẽ gửi chi tiết.", "q5": "Có được chọn màu không?", "a5": "Được. Mỗi mẫu có nhiều màu. Hỏi chúng tôi màu nào đang có sẵn.", "q6": "Có bảo hành không?", "a6": "Hãy hỏi về bảo hành của mẫu bạn chọn trước khi mua.", "askH": "Hỏi về xe", "askP": "Chọn mẫu và cho biết cách liên lạc. Chúng tôi sẽ trả lời giá và màu.", "fName": "Tên của bạn", "fContact": "Số điện thoại hoặc LINE ID", "fModel": "Mẫu xe", "fColor": "Màu bạn thích", "fMsg": "Lời nhắn (không bắt buộc)", "fSend": "Gửi", "fDone": "Chức năng gửi trực tuyến sắp ra mắt. Lần này thông tin của bạn chưa được gửi.", "foot": "Thiết kế web: 台灣店家地圖 SHOP MAP", "giftH": "Mua xe tặng kèm", "g1": "Bảo hiểm bắt buộc 3 năm", "g2": "6 bình ắc quy", "g3": "Mũ bảo hiểm", "g4": "Áo mưa", "g5": "Bạt phủ xe", "gNote": "Số lượng có hạn, tặng đến khi hết.", "chatLine": "Nhắn qua LINE", "chatMsgr": "Nhắn qua Messenger", "contactP": "Nhắn cho chúng tôi mẫu và màu bạn thích. Chúng tôi sẽ trả lời kèm giá.", "orForm": "Hoặc để lại thông tin tại đây:", "langL": "Ngôn ngữ"}};
+const EN = {}; document.querySelectorAll('[data-t]').forEach(e => EN[e.dataset.t] = e.textContent);
+function setLang(l) {
+  if (l !== 'en' && !DICT[l]) l = 'en';
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-t]').forEach(e => e.textContent = l === 'en' ? EN[e.dataset.t] : DICT[l][e.dataset.t]);
+  document.title = (l === 'en' ? EN.brand : DICT[l].brand) + '｜台灣店家地圖 SHOP MAP';
+  document.querySelectorAll('.langs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === l));
+  try { localStorage.setItem('lang', l); } catch (e) {}
+}
+document.querySelector('.langs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setLang(b.dataset.l); });
+const q = new URLSearchParams(location.search).get('lang');
+let saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
+const nav = (navigator.language || '').slice(0, 2).replace('fi', 'tl');
+setLang(q || saved || (DICT[nav] ? nav : 'en'));
+// 「詢問價格」帶入款式
+document.querySelectorAll('.pr').forEach(a => a.addEventListener('click', () => document.getElementById('fm').value = a.dataset.m));
+document.getElementById('f').addEventListener('submit', e => { e.preventDefault(); document.getElementById('msg').classList.add('on'); });
+// 首屏輪播：每 5 秒，碰過就停
+const sl = document.getElementById('slides'), n = sl.children.length;
+let auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => { if (!auto) return; const i = Math.round(sl.scrollLeft / sl.clientWidth); sl.scrollTo({left: ((i + 1) % n) * sl.clientWidth, behavior: 'smooth'}); }, 5000);
+// 分頁亮燈
+const secs = [...document.querySelectorAll('section[data-ch]')], links = [...document.querySelectorAll('#tabs a')], tabs = document.getElementById('tabs');
+const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i)); tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'}); }),
+  {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+</script>
+<!-- 電腦版：可左右滑的相簿加箭頭＋滑鼠拖曳（手機不受影響） -->
+<style>
+@media (hover:hover) and (pointer:fine){
+  .sx{position:relative}
+  .sx-b{position:absolute;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#222;box-shadow:0 2px 10px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;z-index:3}
+  .sx-b:focus-visible{outline:2px solid #222;outline-offset:2px}
+  .sx-b.l{left:8px}.sx-b.r{right:8px}
+  .sx-b[disabled]{opacity:0;pointer-events:none}
+  .sx>div{cursor:grab}
+  .sx>.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+}
+</style>
+<script>
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.querySelectorAll('.pics, .slides').forEach(function (s) {
+  var w = document.createElement('div'); w.className = 'sx'; s.parentNode.insertBefore(w, s); w.appendChild(s);
+  var mk = function (c, t, d) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sx-b ' + c; b.textContent = t; b.setAttribute('aria-label', d < 0 ? '往左看' : '往右看');
+    b.onclick = function () { s.scrollBy({ left: d * s.clientWidth * 0.8, behavior: 'smooth' }); }; w.appendChild(b); return b; };
+  var l = mk('l', '‹', -1), r = mk('r', '›', 1);
+  var upd = function () { var y = s.offsetTop + s.offsetHeight / 2 + 'px'; l.style.top = r.style.top = y;
+    l.disabled = s.scrollLeft < 4; r.disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; };
+  s.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); addEventListener('load', upd); upd();
+  var x0 = null, sl0 = 0, moved = false;
+  s.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button) return; x0 = e.clientX; sl0 = s.scrollLeft; moved = false; });
+  s.addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0;
+    if (!moved && Math.abs(d) > 5) { moved = true; s.classList.add('drag'); s.setPointerCapture(e.pointerId); } if (moved) s.scrollLeft = sl0 - d; });
+  var end = function () { if (x0 === null) return; x0 = null; if (moved) { var p = s.scrollLeft; s.classList.remove('drag'); s.scrollLeft = p; } };
+  s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
+  s.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  s.addEventListener('dragstart', function (e) { e.preventDefault(); });
+});
+</script>
+
+</body>
+</html>
