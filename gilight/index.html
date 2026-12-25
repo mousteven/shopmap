@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>股市紅綠黃燈 Gi 紅綠黃燈股市決策程式｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="許宇騰的個人發明作品「Gi 紅綠黃燈股市決策程式」。綠燈向上、黃燈注意、紅燈向下，收盤後紀錄燈訊，隔天照實覆盤。個人作品與學習紀錄分享，非證券投資顧問服務。">
+<meta name="theme-color" content="#121A22">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121A22;--ink2:#1C2731;--paper:#F4F5F1;--line:#DCE0D8;--mute:#646B70;--text:#262D33;
+  --go:#1F9D55;--amber:#E2A400;--stop:#D33A3A;--goD:#147A41;--amberD:#8A6400;--stopD:#B02A2A;
+  --sans:'Noto Sans TC',-apple-system,BlinkMacSystemFont,'PingFang TC','Microsoft JhengHei',sans-serif;--mono:'IBM Plex Mono',ui-monospace,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+h1,h2,h3{font-weight:900;line-height:1.3;letter-spacing:.02em}
+h2{font-size:clamp(28px,6.8vw,42px);color:var(--ink)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--mono);font-weight:600;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+figure{position:relative}
+
+.demo{background:#0b1016;color:#dfe3e0;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.demo a{color:#fff;font-weight:700;text-decoration:none}
+
+/* 三盞燈：品牌記號 */
+.lamp{display:inline-flex;gap:5px;vertical-align:middle}
+.lamp i{width:10px;height:10px;border-radius:50%;background:var(--stop)}
+.lamp i:nth-child(2){background:var(--amber)}
+.lamp i:nth-child(3){background:var(--go)}
+
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;background:#fff;border:1px solid var(--line)}
+.brand b{font:900 18px var(--sans);letter-spacing:.06em}
+.brand small{display:block;font:500 11px var(--sans);letter-spacing:.12em;white-space:nowrap;color:var(--mute)}
+.pill{margin-left:auto;display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;padding:3px 11px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--stop),var(--amber),var(--go));transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(244,245,241,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:700;color:#6a7075;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--stop) 33%,var(--amber) 33% 66%,var(--go) 66%);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--goD);margin-bottom:12px;letter-spacing:.08em}
+.ch i{font:600 14px var(--mono);font-style:normal;border:1.5px solid currentColor;border-radius:99px;padding:0 9px}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.3}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#454c52}
+
+/* 首屏 */
+.hero{padding:0;background:var(--ink);color:#fff}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:48svh;min-height:300px;max-height:560px;background:#fff}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide.fit img{object-fit:contain;padding:20px}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;color:#fff;background:rgba(18,26,34,.7);padding:3px 10px;border-radius:99px}
+.carousel{position:relative}
+.dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(18,26,34,.35);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--amber)}
+.arrow{display:none}
+.heroText{padding:26px 0 34px}
+.heroText .k{font-size:14px;letter-spacing:.12em;color:#c9d0cc;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.heroText h1{font-size:clamp(32px,8.4vw,60px);margin-top:8px;line-height:1.3}
+.heroText h1 em{font-style:normal;background:linear-gradient(90deg,#ff6b6b,#ffd34d,#3fd486);-webkit-background-clip:text;background-clip:text;color:transparent}
+.heroText .sub{margin-top:12px;font-size:16px;color:#dbe0dc;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.go{background:var(--goD);color:#fff}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn.line{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.notice{background:#FFF8E1;border-bottom:1px solid #EBDDAF;color:#4a3b0c;font-size:14px;line-height:1.65;padding:12px 0}
+.notice b{color:var(--amberD)}
+
+/* 關於 */
+.about{display:grid;gap:30px}
+.about figure{border-radius:18px;overflow:hidden;background:var(--ink)}
+.about figure img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%}
+.who{font-size:15px;color:var(--mute);margin-top:18px}
+.who b{display:block;font-size:24px;color:var(--ink);letter-spacing:.06em}
+.motto{font:900 clamp(20px,4.8vw,26px)/1.6 var(--sans);margin-top:16px;color:var(--ink)}
+.facts{list-style:none;display:grid;gap:10px;margin-top:22px}
+.facts li{display:grid;grid-template-columns:5.5em 1fr;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:15.5px}
+.facts b{color:var(--goD)}
+
+/* 燈號 */
+#lights{background:#fff}
+.lgrid{display:grid;gap:12px;margin-top:26px}
+.light{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--paper)}
+.light .dot{width:46px;height:46px;border-radius:50%;box-shadow:inset 0 -4px 0 rgba(0,0,0,.12)}
+.light.g .dot{background:var(--go)}.light.y .dot{background:var(--amber)}.light.r .dot{background:var(--stop)}
+.lw{display:grid;gap:12px}
+.light.w .dot{background:#fff;border:2px solid #b9bfb9;box-shadow:none}
+.light h3{font-size:21px}
+.light h3 span{font-size:15px;font-weight:700;margin-left:8px}
+.light.g h3 span{color:var(--goD)}.light.y h3 span{color:var(--amberD)}.light.r h3 span{color:var(--stopD)}.light.w h3 span{color:var(--mute)}
+.light p{font-size:15px;color:#4d5459;margin-top:4px}
+.flow{list-style:none;display:grid;gap:10px;margin-top:30px;counter-reset:f}
+.flow li{counter-increment:f;background:var(--ink);color:#e5e9e6;border-radius:14px;padding:16px 18px 16px 62px;position:relative;font-size:15.5px}
+.flow li::before{content:counter(f,decimal-leading-zero);position:absolute;left:18px;top:15px;font:600 18px var(--mono);color:var(--amber)}
+.flow b{display:block;color:#fff;font-size:17px}
+
+/* 每月紀錄 */
+.months{display:grid;gap:12px;margin-top:26px}
+.month{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none}
+.month time{font:600 14px/1.2 var(--mono);color:#fff;background:var(--ink);border-radius:10px;padding:9px 11px;text-align:center;min-width:72px}
+.month time b{display:block;font-size:24px;color:var(--amber)}
+.month h3{font-size:18px}
+.month p{font-size:14.5px;color:#4d5459}
+.month em{font-style:normal;font-size:14px;font-weight:700;color:var(--goD);white-space:nowrap}
+.daily{margin-top:14px;background:var(--paper);border:1px dashed #c8cdc4;border-radius:16px;padding:16px 18px;font-size:15px;color:#4d5459}
+.daily b{color:var(--ink)}
+
+/* 影片 */
+#videos{background:var(--ink);color:#e5e9e6}
+#videos h2{color:#fff}#videos .ch{color:#7fd8a6}#videos .lead{color:#c3cac6}
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.vid{display:flex;flex-direction:column;gap:6px;background:var(--ink2);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px;text-decoration:none;min-height:112px}
+.vid time{font:600 13px var(--mono);color:var(--amber)}
+.vid b{font-size:16px;color:#fff;line-height:1.45}
+.vid span{margin-top:auto;font-size:13px;color:#aab3ae}
+.vid span::before{content:"▶ ";color:#ff6b6b}
+.vid.first{grid-column:span 2;border-color:rgba(226,164,0,.55)}
+.vid.first b{font-size:19px}
+
+/* 社群 */
+.join{display:grid;gap:22px;margin-top:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{font-size:20px}
+.card p{font-size:15.5px;color:#4d5459;margin-top:6px}
+.qr{display:flex;gap:18px;align-items:center;margin-top:16px;flex-wrap:wrap}
+.qr img{width:150px;height:150px;border-radius:10px;border:1px solid var(--line)}
+.qr .btn{flex:1;min-width:200px}
+.order h3{font-size:20px}
+.order form{display:grid;gap:12px;margin-top:14px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:700}
+.order input,.order select,.order textarea{font:16px var(--sans);padding:11px 12px;border:1px solid #cfd4cc;border-radius:10px;background:#fff;width:100%;color:var(--text)}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .note{font-size:13px;color:var(--mute)}
+.order .msg{display:none;background:#E6F2EA;border-radius:12px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:500 26px var(--mono);color:var(--goD);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4d5459;font-size:16px}
+
+/* 聲明 */
+#notice{padding-top:20px}
+.stmt{background:#fff;border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:14px;padding:22px;margin-top:22px}
+.stmt p{font-size:17px;line-height:1.85;color:var(--ink)}
+.stmt p+p{margin-top:6px}
+
+footer{background:#0b1016;color:#a5aca8;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .brand small{color:#8a918d}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#d3d9d5}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #222b33;font-size:12.5px;line-height:1.8}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(244,245,241,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--ink);color:var(--amber);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero .in{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;padding:48px 0}
+  .heroText{padding:0}
+  .carousel{border-radius:20px;overflow:hidden}
+  .slide{height:520px;max-height:none}
+  .arrow{display:grid;place-items:center;position:absolute;bottom:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(18,26,34,.75);color:#fff;font-size:22px;cursor:pointer;z-index:3}
+  .arrow.prev{right:66px}.arrow.next{right:16px}
+  .about{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .lgrid{grid-template-columns:repeat(3,1fr);gap:16px}
+  .lw{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:16px}
+  .flow{grid-template-columns:repeat(3,1fr);gap:16px}
+  .months{grid-template-columns:1fr 1fr;gap:16px}
+  .vids{grid-template-columns:repeat(3,1fr);gap:14px}
+  .vid.first{grid-column:1/-1;min-height:0}
+  .join{grid-template-columns:1fr 1fr;align-items:start}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="demo"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>股市紅綠黃燈</b><small>Gi 紅綠黃燈</small></span></a>
+    <span class="pill"><span class="lamp" aria-hidden="true"><i></i><i></i><i></i></span>收盤後紀錄</span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#about">關於</a><a href="#lights">燈號怎麼看</a><a href="#records">每月紀錄</a><a href="#videos">影片</a><a href="#join">加入社群</a><a href="#faq">常見問題</a><a href="#notice">特別聲明</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="wrap in">
+    <div class="carousel">
+      <div class="slides" id="slides" aria-roledescription="輪播" aria-label="網站與作者的圖片，可以左右滑">
+        <figure class="slide"><img src="img/portrait.jpg" alt="許宇騰雙手托著 Gi 紅綠黃燈的形象圖" style="object-position:50% 22%"><p>股市大數據發明人　許宇騰</p></figure>
+        <figure class="slide fit"><img src="img/lights.jpg" alt="Gi 紅綠黃燈股市決策程式：綠燈向上、黃燈注意、紅燈向下" loading="lazy"><p>綠燈向上・黃燈注意・紅燈向下</p></figure>
+        <figure class="slide fit"><img src="img/logo.jpg" alt="Gi 紅綠黃燈標誌" loading="lazy"><p>Gi 紅綠黃燈</p></figure>
+      </div>
+      <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+      <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button></div>
+    </div>
+    <div class="heroText">
+      <p class="k"><span class="lamp" aria-hidden="true"><i></i><i></i><i></i></span>台股・收盤後紀錄・個人研究作品</p>
+      <h1>收盤之後，<br>看一盞<em>紅綠黃燈</em>。</h1>
+      <p class="sub">許宇騰的個人發明作品「Gi 紅綠黃燈股市決策程式」。燈訊在收盤後產生，看隔天方向；隔天照實覆盤，成功和失敗都記錄。</p>
+      <div class="cta">
+        <a class="btn go" href="https://line.me/ti/g2/e_17uuW6vBIr3vDMqwE7TNA-Ino8AA6YnpVdxg?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default" target="_blank" rel="noopener">加入 LINE 社群</a>
+        <a class="btn ghost" href="#lights">燈號怎麼看</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="notice" role="note"><div class="wrap"><b>特別聲明｜</b>本內容為個人作品與學習紀錄分享，非證券投資顧問服務，不提供個股買賣建議、目標價或進出場指示。過去紀錄不代表未來績效，投資有風險，請獨立判斷、自負盈虧。</div></div>
+
+<section id="about" data-ch="關於">
+  <div class="wrap about">
+    <figure><img src="img/portrait.jpg" alt="許宇騰" loading="lazy"></figure>
+    <div>
+      <p class="ch"><i>02</i>關於</p>
+      <h2>一個人的<br>股市研究作品。</h2>
+      <p class="who">股市大數據發明人<b>許宇騰</b></p>
+      <p class="motto">「我是許宇騰，分享個人發明作品「Gi紅綠黃燈股票決策程式」的紀錄與教學。」</p>
+      <ul class="facts">
+        <li><b>作品</b><span>Gi 紅綠黃燈股市決策程式</span></li>
+        <li><b>做法</b><span>收盤後產生燈訊，看隔天方向；隔天照實覆盤</span></li>
+        <li><b>原則</b><span>紀錄燈訊，獨立判斷</span></li>
+        <li><b>在哪裡看</b><span>入口網站、YouTube 短影音、LINE 社群</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="lights" data-ch="燈號怎麼看">
+  <div class="wrap">
+    <p class="ch"><i>03</i>燈號怎麼看</p>
+    <h2>三盞燈，<br>加兩個白圈。</h2>
+    <p class="lead">Gi 紅綠黃燈股市決策程式用燈號標示股性方向。燈號只是方向的紀錄，不是買賣指示。</p>
+    <div class="lgrid">
+      <article class="light g"><span class="dot" aria-hidden="true"></span><div><h3>綠燈<span>向上</span></h3><p>方向向上。綠燈不是買進指示。</p></div></article>
+      <article class="light y"><span class="dot" aria-hidden="true"></span><div><h3>黃燈<span>注意</span></h3><p>注意、觀察。不是買進訊號，也不是賣出訊號。</p></div></article>
+      <article class="light r"><span class="dot" aria-hidden="true"></span><div><h3>紅燈<span>向下</span></h3><p>方向向下。</p></div></article>
+      <div class="lw">
+        <article class="light w"><span class="dot" aria-hidden="true"></span><div><h3>白圈<span>提醒</span></h3><p>股性方向應注意未注意！</p></div></article>
+        <article class="light w"><span class="dot" aria-hidden="true"></span><div><h3>白圈<span>原則</span></h3><p>紀錄燈訊＆獨立判斷。</p></div></article>
+      </div>
+    </div>
+    <ol class="flow">
+      <li><b>收盤後產生燈訊</b>每天收盤後，程式標出當天的燈號。</li>
+      <li><b>看隔天方向</b>燈號看的是隔一個交易日的方向。</li>
+      <li><b>隔天照實覆盤</b>隔天回頭對照，成功和失敗都記錄下來。</li>
+    </ol>
+  </div>
+</section>
+
+<section id="records" data-ch="每月紀錄">
+  <div class="wrap">
+    <p class="ch"><i>04</i>每日與每月紀錄</p>
+    <h2>每一天，<br>都留下紀錄。</h2>
+    <p class="lead">入口網站首頁每天放一張當日收盤紀錄；整個月的紀錄按月份整理，點進去看原頁。</p>
+    <div class="months">
+      <a class="month" href="https://sites.google.com/view/giigiigii/%E9%A6%96%E9%A1%B5/202612" target="_blank" rel="noopener"><time>2026<b>12月</b></time><div><h3>2026 年 12 月紀錄</h3><p>12/1、12/8、12/17、12/18、12/21、12/22、12/23，共 7 個交易日</p></div><em>看原頁 ›</em></a>
+      <a class="month" href="https://sites.google.com/view/giigiigii/%E9%A6%96%E9%A1%B5/202611" target="_blank" rel="noopener"><time>2026<b>11月</b></time><div><h3>2026 年 11 月紀錄</h3><p>11/25</p></div><em>看原頁 ›</em></a>
+    </div>
+    <p class="daily"><b>每天的紀錄在入口網站首頁。</b>收盤數據來源為臺灣證券交易所。紀錄中的個人交易回顧金額已遮蔽；賣出紀錄不是賣出建議，單一個案不代表未來績效。　<a href="https://sites.google.com/view/giigiigii" target="_blank" rel="noopener">開啟入口網站 ›</a></p>
+  </div>
+</section>
+
+<section id="videos" data-ch="影片">
+  <div class="wrap">
+    <p class="ch"><i>05</i>影片</p>
+    <h2>一分鐘看完<br>當天的紀錄。</h2>
+    <p class="lead">YouTube 頻道「許宇騰Gi紅綠黃燈」，收盤後的短影音紀錄與燈號教學。</p>
+    <div class="vids">
+      <a class="vid first" href="https://www.youtube.com/@XuYuTengGi/shorts" target="_blank" rel="noopener"><time>最新</time><b>最新一集收盤紀錄</b><span>到頻道看最新影片</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/0RuHLwO0LX4" target="_blank" rel="noopener"><time>2026/12/24</time><b>收盤紀錄</b><span>YouTube Shorts</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/Vg5GUogLcMg" target="_blank" rel="noopener"><time>2026/12/23</time><b>收盤紀錄</b><span>YouTube Shorts</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/o292USec8K0" target="_blank" rel="noopener"><time>2026/12/22</time><b>收盤紀錄</b><span>YouTube Shorts</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/whOL-qr62pI" target="_blank" rel="noopener"><time>2026/12/21</time><b>覆盤紀錄</b><span>YouTube Shorts</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/0ucRXEQsBJA" target="_blank" rel="noopener"><time>2026/12/18</time><b>紀錄法：綠燈隔天怎麼看</b><span>YouTube Shorts</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/8KfSvMCgrJk" target="_blank" rel="noopener"><time>2026/12/17</time><b>紀錄法：黃燈隔天怎麼看</b><span>YouTube Shorts</span></a>
+    </div>
+    <div class="cta"><a class="btn ghost" href="https://www.youtube.com/@XuYuTengGi" target="_blank" rel="noopener">YouTube 頻道 @XuYuTengGi</a></div>
+  </div>
+</section>
+
+<section id="join" data-ch="加入社群">
+  <div class="wrap">
+    <p class="ch"><i>06</i>加入社群</p>
+    <h2>收盤後，<br>一起覆盤。</h2>
+    <p class="lead">分享股票程式教學與每日燈訊紀錄。想學程式輔助看盤、重視紀律的朋友，歡迎加入交流。</p>
+    <div class="join">
+      <div class="card">
+        <h3>LINE 社群「Gi紅綠黃燈股票決策程式」</h3>
+        <p>燈訊收盤後產生，看隔天方向，隔天一起覆盤。社群由管理者負責回覆訊息。</p>
+        <div class="qr">
+          <img src="img/qr.jpg" alt="LINE 社群 QR Code" loading="lazy">
+          <a class="btn go" href="https://line.me/ti/g2/e_17uuW6vBIr3vDMqwE7TNA-Ino8AA6YnpVdxg?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default" target="_blank" rel="noopener">用 LINE 加入社群</a>
+        </div>
+      </div>
+      <div class="card order">
+        <h3>留言聯絡</h3>
+        <form id="orderForm">
+          <div class="two">
+            <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+            <label>想聊什麼<select name="what" required>
+              <option value="">請選擇</option>
+              <option>程式使用與教學</option><option>LINE 社群</option><option>影片內容</option><option>合作邀約</option><option>其他</option>
+            </select></label>
+          </div>
+          <label>聯絡方式<input name="contact" required placeholder="LINE ID 或 Email"></label>
+          <label>留言<textarea name="note" rows="3"></textarea></label>
+          <p class="note">不回覆個股買賣、目標價或進出場的問題。</p>
+          <button class="btn ink" type="submit">送出留言</button>
+          <p class="msg" id="orderMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="常見問題" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>常見問題</p>
+    <h2>第一次來先看</h2>
+    <div class="faq">
+      <details><summary>紅綠黃燈是什麼？</summary><p>許宇騰的個人發明作品「Gi 紅綠黃燈股市決策程式」，用綠、黃、紅三種燈號標示股性方向：綠燈向上、黃燈注意、紅燈向下。</p></details>
+      <details><summary>燈訊什麼時候出來？</summary><p>收盤後產生，看的是隔一個交易日的方向；隔天再照實覆盤。</p></details>
+      <details><summary>綠燈是叫我買進嗎？</summary><p>不是。綠燈代表方向向上，綠燈不是買進指示。</p></details>
+      <details><summary>黃燈代表什麼？</summary><p>注意、觀察。黃燈不是買進訊號，也不是賣出訊號。</p></details>
+      <details><summary>紀錄裡的交易是建議嗎？</summary><p>不是。那是個人交易回顧，金額已遮蔽；賣出紀錄不是賣出建議，單一個案不代表未來績效。</p></details>
+      <details><summary>可以問某一檔股票要不要買嗎？</summary><p>不行。這裡是個人作品與學習紀錄分享，非證券投資顧問服務，不提供個股買賣建議、目標價或進出場指示。</p></details>
+      <details><summary>在哪裡看每天的紀錄？</summary><p>入口網站首頁每天更新，按月份整理在「每月紀錄」；也可以看 YouTube 短影音，或加入 LINE 社群一起覆盤。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="notice" data-ch="特別聲明">
+  <div class="wrap">
+    <p class="ch"><i>08</i>特別聲明</p>
+    <h2>請先讀完這段</h2>
+    <div class="stmt">
+      <p>本內容為個人作品與學習紀錄分享</p>
+      <p>非證券投資顧問服務，不提供個股買賣建議、目標價或進出場指示。</p>
+      <p>過去紀錄不代表未來績效，投資有風險，請獨立判斷、自負盈虧。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>股市紅綠黃燈</b><small>Gi 紅綠黃燈股市決策程式</small></span></a>
+    <div class="cols">
+      <div><h4>入口網站</h4><a href="https://sites.google.com/view/giigiigii" target="_blank" rel="noopener">sites.google.com/view/giigiigii</a></div>
+      <div><h4>YouTube</h4><a href="https://www.youtube.com/@XuYuTengGi" target="_blank" rel="noopener">許宇騰Gi紅綠黃燈</a></div>
+      <div><h4>LINE 社群</h4><a href="https://line.me/ti/g2/e_17uuW6vBIr3vDMqwE7TNA-Ino8AA6YnpVdxg?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default" target="_blank" rel="noopener">Gi紅綠黃燈股票決策程式</a></div>
+    </div>
+    <p class="credit">特別聲明：本內容為個人作品與學習紀錄分享，非證券投資顧問服務，不提供個股買賣建議、目標價或進出場指示。過去紀錄不代表未來績效，投資有風險，請獨立判斷、自負盈虧。<br>
+    網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速連結">
+  <a class="btn go" href="https://line.me/ti/g2/e_17uuW6vBIr3vDMqwE7TNA-Ino8AA6YnpVdxg?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default" target="_blank" rel="noopener">加入 LINE 社群</a>
+  <a class="btn ink" href="https://www.youtube.com/@XuYuTengGi/shorts" target="_blank" rel="noopener">看最新影片</a>
+</nav>
+
+<script>
+// ── 留言單：送出不傳資料
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>現在可以加入 <a href="https://line.me/ti/g2/e_17uuW6vBIr3vDMqwE7TNA-Ino8AA6YnpVdxg" target="_blank" rel="noopener">LINE 社群「Gi紅綠黃燈股票決策程式」</a>交流。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+
+// ── 章節分頁列亮燈＋進度條
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
+}, {passive: true});
+// ── 分頁列滑到最右邊就拿掉淡出和箭頭
+const ends = () => tabs.classList.toggle('end', tabs.scrollLeft + tabs.clientWidth >= tabs.scrollWidth - 4);
+tabs.addEventListener('scroll', ends, {passive: true}); ends(); addEventListener('resize', ends);
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>
