@@ -10,7 +10,7 @@
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"板凳麵","servesCuisine":"眷村麵食","telephone":"+886-2-2967-4482","address":{"@type":"PostalAddress","streetAddress":"僑中一街125巷1號對面","addressLocality":"板橋區","addressRegion":"新北市","addressCountry":"TW"},"openingHours":["Tu-Fr 11:00-14:00","Tu-Fr 16:30-20:30","Sa-Su 11:00-20:30"],"priceRange":"$"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"板凳麵","servesCuisine":"眷村麵食","telephone":"+886-2-2967-4482","address":{"@type":"PostalAddress","streetAddress":"僑中一街125巷1號對面","addressLocality":"板橋區","addressRegion":"新北市","addressCountry":"TW"},"openingHours":["Tu-Fr 11:00-14:00","Tu-Fr 16:30-20:30","Sa-Su 11:00-20:30"]}</script>
 <style>
 :root{--red:#E50012;--tin:#14957A;--green:#0B5E4E;--flour:#F4EFE6;--iron:#1F2422;--wheat:#C9A46A;--line:#E2DACB;--mute:#6f6c64;
   --serif:'Noto Serif TC',serif;--num:'Barlow Condensed',system-ui,sans-serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
@@ -110,7 +110,7 @@ section{padding:72px 0}
 
 /* 菜單 */
 #menu{background:#fff}
-.catbar{position:sticky;top:45px;z-index:6;background:#fff;margin:26px -20px 0;border-bottom:1px solid var(--line)}   /* 不透明底：淡出時不會透出下面的價格 */
+.catbar{position:sticky;top:45px;z-index:6;background:#fff;margin:26px -20px 0;border-bottom:1px solid var(--line)}   /* 不透明底：淡出時不會透出下面的內容 */
 .cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
 .cats::-webkit-scrollbar{display:none}
 .cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--flour);color:#4b524e}
@@ -124,7 +124,6 @@ section{padding:72px 0}
 .card img{width:100%;aspect-ratio:1;object-fit:cover}
 .card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
 .card h4{font-size:16px;line-height:1.35;display:flex;justify-content:space-between;gap:6px}
-.card h4 .num{font-size:21px;color:var(--red);line-height:1}
 .card h4 small{font:400 12px var(--sans);color:var(--mute)}
 .card p{font-size:13.5px;line-height:1.55;color:#5a605c}
 .card.big{grid-column:span 2}
@@ -136,14 +135,12 @@ section{padding:72px 0}
 .rows li{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed #DCD3C3;font-size:16px}
 .rows .n{flex:1}
 .rows .n small{color:var(--mute);font-size:13px;margin-left:4px}
-.rows .p{font:700 20px var(--num);color:var(--green)}
 .addon{font-size:13.5px;color:var(--mute);margin-top:6px}
 .chili{display:grid;margin-top:40px;background:var(--iron);color:#fff;border-radius:18px;overflow:hidden}
 .chili img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .chili .b{padding:22px}
 .chili h3{font-size:24px}
 .chili p{color:#cfd3cf;margin:8px 0 14px;font-size:15.5px}
-.chili .num{font-size:32px;color:var(--wheat)}
 
 /* 外帶詢問單（示範） */
 .order{margin-top:28px;background:var(--flour);border-radius:18px;padding:22px}
@@ -170,7 +167,6 @@ section{padding:72px 0}
 .sets li{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.14)}
 .sets .n{flex:1;font-weight:600}
 .sets .n small{display:block;font-weight:400;color:#a9a497;font-size:13px}
-.sets .p{font:700 22px var(--num);color:var(--wheat)}
 .nextinfo{margin-top:18px;font-size:15px;color:#cfcabe;display:grid;gap:4px}
 .nextinfo b{color:#fff}
 .warn{display:inline-block;margin-top:12px;font-size:12px;border:1px solid #6d6a62;padding:3px 9px;border-radius:6px;color:#bdb8ad}
@@ -280,6 +276,7 @@ footer a{color:#cfd3cf}
   footer .cols{grid-template-columns:1.4fr 1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}}
+.pnote{font-size:14px;color:var(--mute);margin-top:8px}.pnote a{color:inherit;font-weight:700}
 </style>
 </head>
 <body>
@@ -353,28 +350,28 @@ footer a{color:#cfd3cf}
   <div class="wrap">
     <p class="ch"><i>03</i>菜單</p>
     <h2>今天吃什麼</h2>
-    <p class="lead">麵類都能選寬麵、細麵或冬粉，加麵 20 元。有照片的是客人最常點的。</p>
+    <p class="lead">麵類都能選寬麵、細麵或冬粉，也可以加麵。有照片的是客人最常點的。</p>
+    <p class="pnote">價格請洽店家：<a href="tel:0229674482">02-2967-4482</a></p>
     <div class="catbar"><nav class="cats" id="cats" aria-label="菜單分類"><a href="#c0">麵</a><a href="#c1">湯</a><a href="#c2">餅</a><a href="#c3">點心・飯</a><a href="#c4">小菜</a><a href="#c5">飲料</a></nav></div>
     <div id="menuBody"><div class="cat" id="c0"><h3>麵<small>乾麵、湯麵</small></h3><div class="cards"><article class="card big"><figure><img src="img/beefsoup.jpg" alt="招牌牛肉麵" loading="lazy"></figure>
-       <div class="b"><h4><span>招牌牛肉麵<small> 炙燒牛五花</small><span class="tag">招牌</span></span><span class="num">160</span></h4><p>牛五花先上煎台炒香、再用噴槍炙燒，最後下牛肉湯。</p></div></article><article class="card"><figure><img src="img/ganmian.jpg" alt="板凳乾麵" loading="lazy"></figure>
-       <div class="b"><h4><span>板凳乾麵<span class="tag">招牌</span></span><span class="num">60</span></h4><p>手工麵配熬五小時以上的肉燥、高麗菜、韓式泡菜。</p></div></article><article class="card"><figure><img src="img/beefdry.jpg" alt="牛肉乾拌麵" loading="lazy"></figure>
-       <div class="b"><h4><span>牛肉乾拌麵</span><span class="num">120</span></h4><p>大片牛肉拌手工麵。</p></div></article></div><ul class="rows"><li><span class="n">麻醬麵</span><span class="p">60</span></li><li><span class="n">油蔥拌麵</span><span class="p">60</span></li><li><span class="n">炸醬麵</span><span class="p">70</span></li><li><span class="n">雙醬麵</span><span class="p">80</span></li><li><span class="n">油蔥炒手麵</span><span class="p">80</span></li><li><span class="n">油蔥炒手<small>10 顆</small></span><span class="p">80</span></li><li><span class="n">榨菜肉絲乾麵＋炸醬</span><span class="p">100</span></li><li><span class="n">半筋半肉乾拌麵</span><span class="p">180</span></li><li><span class="n">板凳湯麵</span><span class="p">60</span></li><li><span class="n">餛飩麵<small>可選乾</small></span><span class="p">80</span></li><li><span class="n">榨菜肉絲麵</span><span class="p">80</span></li><li><span class="n">餛飩牛湯麵</span><span class="p">90</span></li><li><span class="n">紅燒牛肉麵<small>牛腱</small></span><span class="p">130</span></li><li><span class="n">現煎排骨麵<small>可選乾</small></span><span class="p">160</span></li><li><span class="n">紅燒半筋半肉麵</span><span class="p">200</span></li><li><span class="n">現煎牛排麵＋蛋<small>翼板牛 120g，可選乾</small></span><span class="p">220</span></li></ul><p class="addon">寬麵／細麵／冬粉任選，加麵 +20</p></div><div class="cat" id="c1"><h3>湯</h3><div class="cards"><article class="card"><figure><img src="img/beefsoup2.jpg" alt="炙燒牛五花肉湯" loading="lazy"></figure>
-       <div class="b"><h4><span>炙燒牛五花肉湯<span class="tag">招牌</span></span><span class="num">140</span></h4><p>招牌那碗湯，不加麵。</p></div></article></div><ul class="rows"><li><span class="n">青菜蛋湯</span><span class="p">50</span></li><li><span class="n">榨菜肉絲湯</span><span class="p">50</span></li><li><span class="n">餛飩湯</span><span class="p">60</span></li><li><span class="n">餛飩牛清湯</span><span class="p">70</span></li><li><span class="n">牛肉湯<small>牛腱</small></span><span class="p">110</span></li><li><span class="n">牛半筋半肉湯</span><span class="p">180</span></li></ul></div><div class="cat" id="c2"><h3>餅<small>捲餅、抓餅、煎餅</small></h3><div class="cards"><article class="card"><figure><img src="img/beefroll.jpg" alt="牛肉捲餅" loading="lazy"></figure>
-       <div class="b"><h4><span>牛肉捲餅<span class="tag">招牌</span></span><span class="num">110</span></h4><p>餅皮現點現擀，捲牛肉和小黃瓜。</p></div></article><article class="card"><figure><img src="img/zhuabing.jpg" alt="鮪魚蛋抓餅" loading="lazy"></figure>
-       <div class="b"><h4><span>鮪魚蛋抓餅</span><span class="num">65</span></h4><p>現煎抓餅夾鮪魚和蛋。</p></div></article><article class="card"><figure><img src="img/scallion.jpg" alt="蔥油餅" loading="lazy"></figure>
-       <div class="b"><h4><span>蔥油餅</span><span class="num">50</span></h4><p>手擀麵皮煎到外酥。</p></div></article><article class="card"><figure><img src="img/sweetpotato.jpg" alt="千層地瓜拉餅" loading="lazy"></figure>
-       <div class="b"><h4><span>千層地瓜拉餅<span class="tag veg">素</span></span><span class="num">45</span></h4><p>一層一層的地瓜拉餅。</p></div></article></div><ul class="rows"><li><span class="n">玉米捲餅</span><span class="p">80</span></li><li><span class="n">鮪魚捲餅</span><span class="p">80</span></li><li><span class="n">泡菜捲餅</span><span class="p">90</span></li><li><span class="n">豬肉捲餅</span><span class="p">110</span></li><li><span class="n">抓餅</span><span class="p">35</span></li><li><span class="n">玉米蛋抓餅</span><span class="p">65</span></li><li><span class="n">泡菜蛋抓餅</span><span class="p">70</span></li><li><span class="n">豬肉蛋抓餅</span><span class="p">85</span></li><li><span class="n">牛肉蛋抓餅</span><span class="p">85</span></li><li><span class="n">千層滷肉餅</span><span class="p">45</span></li><li><span class="n">紅豆鍋餅<span class="tag veg">素</span></span><span class="p">50</span></li><li><span class="n">蘿蔔絲煎餅</span><span class="p">50</span></li><li><span class="n">芋頭煎餅<span class="tag veg">素</span></span><span class="p">50</span></li></ul><p class="addon">捲餅、抓餅：加蛋 +15　加泡菜 +20　加起司 +20</p></div><div class="cat" id="c3"><h3>點心・飯</h3><div class="cards"><article class="card"><figure><img src="img/jiucai.jpg" alt="韭菜盒" loading="lazy"></figure>
-       <div class="b"><h4><span>韭菜盒<span class="tag">招牌</span></span><span class="num">45</span></h4><p>店裡的招牌之一。</p></div></article><article class="card"><figure><img src="img/dumpling.jpg" alt="水餃" loading="lazy"></figure>
-       <div class="b"><h4><span>水餃<small> 10 顆</small></span><span class="num">80</span></h4><p>高麗菜或韭菜口味。</p></div></article><article class="card"><figure><img src="img/luroufan.jpg" alt="滷肉飯＋荷包蛋" loading="lazy"></figure>
-       <div class="b"><h4><span>滷肉飯＋荷包蛋</span><span class="num">40</span></h4><p>肉燥飯配荷包蛋和泡菜。</p></div></article></div><ul class="rows"><li><span class="n">清雞湯餃<small>8 顆</small></span><span class="p">100</span></li><li><span class="n">牛肉湯餃<small>8 顆</small></span><span class="p">100</span></li><li><span class="n">小米粥</span><span class="p">30</span></li><li><span class="n">港式蘿蔔糕</span><span class="p">40</span></li></ul></div><div class="cat" id="c4"><h3>小菜</h3><div class="cards"><article class="card"><figure><img src="img/veg.jpg" alt="燙青菜" loading="lazy"></figure>
-       <div class="b"><h4><span>燙青菜</span><span class="num">40</span></h4><p>燙好的青菜淋上肉燥。</p></div></article></div><ul class="rows"><li><span class="n">荷包蛋</span><span class="p">15</span></li><li><span class="n">滷味拼盤</span><span class="p">60</span></li><li><span class="n">玉米煎蛋</span><span class="p">60</span></li><li><span class="n">鮪魚煎蛋</span><span class="p">60</span></li><li><span class="n">現煎排骨<small>2 片</small></span><span class="p">100</span></li><li><span class="n">現煎牛排＋蛋<small>翼板牛 120g</small></span><span class="p">150</span></li></ul></div><div class="cat" id="c5"><h3>飲料</h3><ul class="rows"><li><span class="n">豆漿</span><span class="p">25</span></li><li><span class="n">黑豆漿</span><span class="p">25</span></li><li><span class="n">無糖豆漿</span><span class="p">25</span></li><li><span class="n">米漿</span><span class="p">30</span></li><li><span class="n">薏仁漿</span><span class="p">30</span></li><li><span class="n">十穀漿</span><span class="p">30</span></li><li><span class="n">芝麻糊</span><span class="p">30</span></li></ul></div></div>
+       <div class="b"><h4><span>招牌牛肉麵<small> 炙燒牛五花</small><span class="tag">招牌</span></span></h4><p>牛五花先上煎台炒香、再用噴槍炙燒，最後下牛肉湯。</p></div></article><article class="card"><figure><img src="img/ganmian.jpg" alt="板凳乾麵" loading="lazy"></figure>
+       <div class="b"><h4><span>板凳乾麵<span class="tag">招牌</span></span></h4><p>手工麵配熬五小時以上的肉燥、高麗菜、韓式泡菜。</p></div></article><article class="card"><figure><img src="img/beefdry.jpg" alt="牛肉乾拌麵" loading="lazy"></figure>
+       <div class="b"><h4><span>牛肉乾拌麵</span></h4><p>大片牛肉拌手工麵。</p></div></article></div><ul class="rows"><li><span class="n">麻醬麵</span></li><li><span class="n">油蔥拌麵</span></li><li><span class="n">炸醬麵</span></li><li><span class="n">雙醬麵</span></li><li><span class="n">油蔥炒手麵</span></li><li><span class="n">油蔥炒手<small>10 顆</small></span></li><li><span class="n">榨菜肉絲乾麵＋炸醬</span></li><li><span class="n">半筋半肉乾拌麵</span></li><li><span class="n">板凳湯麵</span></li><li><span class="n">餛飩麵<small>可選乾</small></span></li><li><span class="n">榨菜肉絲麵</span></li><li><span class="n">餛飩牛湯麵</span></li><li><span class="n">紅燒牛肉麵<small>牛腱</small></span></li><li><span class="n">現煎排骨麵<small>可選乾</small></span></li><li><span class="n">紅燒半筋半肉麵</span></li><li><span class="n">現煎牛排麵＋蛋<small>翼板牛 120g，可選乾</small></span></li></ul><p class="addon">寬麵／細麵／冬粉任選，可以加麵</p></div><div class="cat" id="c1"><h3>湯</h3><div class="cards"><article class="card"><figure><img src="img/beefsoup2.jpg" alt="炙燒牛五花肉湯" loading="lazy"></figure>
+       <div class="b"><h4><span>炙燒牛五花肉湯<span class="tag">招牌</span></span></h4><p>招牌那碗湯，不加麵。</p></div></article></div><ul class="rows"><li><span class="n">青菜蛋湯</span></li><li><span class="n">榨菜肉絲湯</span></li><li><span class="n">餛飩湯</span></li><li><span class="n">餛飩牛清湯</span></li><li><span class="n">牛肉湯<small>牛腱</small></span></li><li><span class="n">牛半筋半肉湯</span></li></ul></div><div class="cat" id="c2"><h3>餅<small>捲餅、抓餅、煎餅</small></h3><div class="cards"><article class="card"><figure><img src="img/beefroll.jpg" alt="牛肉捲餅" loading="lazy"></figure>
+       <div class="b"><h4><span>牛肉捲餅<span class="tag">招牌</span></span></h4><p>餅皮現點現擀，捲牛肉和小黃瓜。</p></div></article><article class="card"><figure><img src="img/zhuabing.jpg" alt="鮪魚蛋抓餅" loading="lazy"></figure>
+       <div class="b"><h4><span>鮪魚蛋抓餅</span></h4><p>現煎抓餅夾鮪魚和蛋。</p></div></article><article class="card"><figure><img src="img/scallion.jpg" alt="蔥油餅" loading="lazy"></figure>
+       <div class="b"><h4><span>蔥油餅</span></h4><p>手擀麵皮煎到外酥。</p></div></article><article class="card"><figure><img src="img/sweetpotato.jpg" alt="千層地瓜拉餅" loading="lazy"></figure>
+       <div class="b"><h4><span>千層地瓜拉餅<span class="tag veg">素</span></span></h4><p>一層一層的地瓜拉餅。</p></div></article></div><ul class="rows"><li><span class="n">玉米捲餅</span></li><li><span class="n">鮪魚捲餅</span></li><li><span class="n">泡菜捲餅</span></li><li><span class="n">豬肉捲餅</span></li><li><span class="n">抓餅</span></li><li><span class="n">玉米蛋抓餅</span></li><li><span class="n">泡菜蛋抓餅</span></li><li><span class="n">豬肉蛋抓餅</span></li><li><span class="n">牛肉蛋抓餅</span></li><li><span class="n">千層滷肉餅</span></li><li><span class="n">紅豆鍋餅<span class="tag veg">素</span></span></li><li><span class="n">蘿蔔絲煎餅</span></li><li><span class="n">芋頭煎餅<span class="tag veg">素</span></span></li></ul><p class="addon">捲餅、抓餅可以加蛋、加泡菜、加起司</p></div><div class="cat" id="c3"><h3>點心・飯</h3><div class="cards"><article class="card"><figure><img src="img/jiucai.jpg" alt="韭菜盒" loading="lazy"></figure>
+       <div class="b"><h4><span>韭菜盒<span class="tag">招牌</span></span></h4><p>店裡的招牌之一。</p></div></article><article class="card"><figure><img src="img/dumpling.jpg" alt="水餃" loading="lazy"></figure>
+       <div class="b"><h4><span>水餃<small> 10 顆</small></span></h4><p>高麗菜或韭菜口味。</p></div></article><article class="card"><figure><img src="img/luroufan.jpg" alt="滷肉飯＋荷包蛋" loading="lazy"></figure>
+       <div class="b"><h4><span>滷肉飯＋荷包蛋</span></h4><p>肉燥飯配荷包蛋和泡菜。</p></div></article></div><ul class="rows"><li><span class="n">清雞湯餃<small>8 顆</small></span></li><li><span class="n">牛肉湯餃<small>8 顆</small></span></li><li><span class="n">小米粥</span></li><li><span class="n">港式蘿蔔糕</span></li></ul></div><div class="cat" id="c4"><h3>小菜</h3><div class="cards"><article class="card"><figure><img src="img/veg.jpg" alt="燙青菜" loading="lazy"></figure>
+       <div class="b"><h4><span>燙青菜</span></h4><p>燙好的青菜淋上肉燥。</p></div></article></div><ul class="rows"><li><span class="n">荷包蛋</span></li><li><span class="n">滷味拼盤</span></li><li><span class="n">玉米煎蛋</span></li><li><span class="n">鮪魚煎蛋</span></li><li><span class="n">現煎排骨<small>2 片</small></span></li><li><span class="n">現煎牛排＋蛋<small>翼板牛 120g</small></span></li></ul></div><div class="cat" id="c5"><h3>飲料</h3><ul class="rows"><li><span class="n">豆漿</span></li><li><span class="n">黑豆漿</span></li><li><span class="n">無糖豆漿</span></li><li><span class="n">米漿</span></li><li><span class="n">薏仁漿</span></li><li><span class="n">十穀漿</span></li><li><span class="n">芝麻糊</span></li></ul></div></div>
     <div class="chili">
       <figure><img src="img/chili.jpg" alt="手工辣椒醬和酸菜" loading="lazy"></figure>
       <div class="b">
         <h3>板凳精選　手工辣椒醬</h3>
         <p>三種辣椒手工熬，店裡每一碗麵配的就是這一罐。帶回家拌麵、炒菜、配水餃。</p>
-        <p style="margin:0 0 14px"><span class="num">200</span>　元／罐</p>
-        <a class="btn red" href="tel:0229674482">打電話訂一罐</a>
+                <a class="btn red" href="tel:0229674482">打電話訂一罐</a>
       </div>
     </div>
 
@@ -408,14 +405,15 @@ footer a{color:#cfd3cf}
       <p class="slogan">吃麵坐板凳，<br>吃飯到隔壁。</p>
       <p class="lead">2026 年 11 月開幕，就在正隔壁。關東煮 × 冷滷味，晚上開到半夜十二點。</p>
       <ul class="sets">
-        <li><span class="n">高麗菜捲套餐<small>熱銷 No.1</small></span><span class="p">150</span></li>
-        <li><span class="n">手工苦瓜封套餐<small>傳統手作</small></span><span class="p">150</span></li>
-        <li><span class="n">香煎大雞腿套餐<small>限量供應</small></span><span class="p">170</span></li>
-        <li><span class="n">鐵板花枝串套餐<small>小資激推</small></span><span class="p">120</span></li>
+        <li><span class="n">高麗菜捲套餐<small>熱銷 No.1</small></span></li>
+        <li><span class="n">手工苦瓜封套餐<small>傳統手作</small></span></li>
+        <li><span class="n">香煎大雞腿套餐<small>限量供應</small></span></li>
+        <li><span class="n">鐵板花枝串套餐<small>小資激推</small></span></li>
       </ul>
       <div class="nextinfo">
         <span>套餐都附白飯、兩格小菜、蘿蔔湯，<b>內用免費續湯、續白飯</b>。</span>
-        <span>關東煮、冷滷味單點 10 元起：手工苦瓜封、魚卵福袋、米血、鴨舌、牛腱……</span>
+        <span>價格請洽店家：<a href="tel:0912432543" style="color:#fff">0912-432-543</a></span>
+        <span>關東煮、冷滷味可以單點：手工苦瓜封、魚卵福袋、米血、鴨舌、牛腱……</span>
       </div>
       <span class="warn">有賣啤酒｜未滿 18 歲禁止飲酒，飲酒過量有害健康</span>
     </div>
@@ -434,7 +432,7 @@ footer a{color:#cfd3cf}
     <div class="news">
       <article><time datetime="2027-01-11">2027<b>1/11</b></time><div><h3>1/11～1/13 店休三天</h3><p>週一到週三休息，1/14（四）照常營業。</p></div></article>
       <article><time datetime="2026-11-01">2026<b>11/1</b></time><div><h3>板凳隔壁開幕</h3><p>正隔壁的關東煮 × 冷滷味專賣店，週二到週日 16:30 開到半夜。</p></div></article>
-      <article><time>停車</time><div><h3>板凳特約停車場</h3><p>一次 50 元，5 個車位，到店裡繳費。</p></div></article>
+      <article><time>停車</time><div><h3>板凳特約停車場</h3><p>5 個車位，到店裡繳費。</p></div></article>
     </div>
     </div>
 </section>
@@ -462,12 +460,12 @@ footer a{color:#cfd3cf}
     <h2>來之前先看</h2>
     <div class="faq">
       <details><summary>店在哪？找不到門牌</summary><p>店沒有門牌，在僑中一街 125 巷 1 號的對面，綠色鐵皮屋就是。</p></details>
-      <details><summary>可以停車嗎？</summary><p>有板凳特約停車場，一次 50 元、5 個車位，到店裡繳費。附近也有收費停車場。</p></details>
+      <details><summary>可以停車嗎？</summary><p>有板凳特約停車場，5 個車位，到店裡繳費。附近也有收費停車場。</p></details>
       <details><summary>可以外帶嗎？</summary><p>可以。打 02-2967-4482 先點，到了直接拿。</p></details>
       <details><summary>有素食嗎？</summary><p>千層地瓜拉餅、紅豆鍋餅、芋頭煎餅是素的。</p></details>
-      <details><summary>麵可以換嗎？</summary><p>麵類都能選寬麵、細麵或冬粉，加麵 20 元。</p></details>
+      <details><summary>麵可以換嗎？</summary><p>麵類都能選寬麵、細麵或冬粉，也可以加麵。</p></details>
       <details><summary>哪天休息？</summary><p>每週一公休，每月另有一天店休，日期公告在門口和粉絲專頁。</p></details>
-      <details><summary>辣椒醬可以買回家嗎？</summary><p>可以，一罐 200 元。打電話先訂，或來店直接買。</p></details>
+      <details><summary>辣椒醬可以買回家嗎？</summary><p>可以。打電話先訂，或來店直接買。</p></details>
       <details><summary>店裡多大？要排隊嗎？</summary><p>約 16～20 個位子，餐具醬料自助。尖峰時段可能要等一下，翻桌很快。</p></details>
     </div>
   </div>
@@ -498,7 +496,7 @@ footer a{color:#cfd3cf}
           </table>
           <p class="src" style="margin-top:4px">訂購專線 <a href="tel:0912432543">0912-432-543</a></p>
         </div>
-        <div class="park"><span class="P">P</span><div>板凳特約停車場<br><b>50</b> 元／次　5 個車位</div></div>
+        <div class="park"><span class="P">P</span><div>板凳特約停車場<br><b>5</b> 個車位　到店裡繳費</div></div>
         <ul class="ways">
           <li><b>公車</b><span>「歡仔園」站下車，走路 2～5 分鐘</span></li>
           <li><b>火車</b><span>浮洲站，走路約 10 分鐘</span></li>

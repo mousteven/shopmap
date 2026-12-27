@@ -10,7 +10,7 @@
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"宇豐逍遙遊 身心調和工作室","telephone":"+886-927-666-888","address":{"@type":"PostalAddress","streetAddress":"中和街292號","addressLocality":"太平區","addressRegion":"台中市","addressCountry":"TW"},"openingHours":"Mo-Su 09:00-22:00","priceRange":"$$"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"宇豐逍遙遊 身心調和工作室","telephone":"+886-927-666-888","address":{"@type":"PostalAddress","streetAddress":"中和街292號","addressLocality":"太平區","addressRegion":"台中市","addressCountry":"TW"},"openingHours":"Mo-Su 09:00-22:00"}</script>
 <style>
 :root{--ink:#17191E;--gold:#B8893E;--gold2:#D9B878;--paper:#F3EFE7;--sage:#56624F;--line:#E1DACC;--mute:#6E6A62;--text:#2A2C30;
   --serif:'Noto Serif TC',serif;--num:'DM Serif Display','Noto Serif TC',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
@@ -109,7 +109,7 @@ section{padding:72px 0}
 .album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(0,0,0,.5);padding:2px 9px;border-radius:99px}
 .hint{font-size:13px;color:var(--mute);margin-top:8px}
 
-/* 服務價目 */
+/* 服務項目 */
 #services{background:#fff}
 .catbar{position:sticky;top:45px;z-index:6;background:#FFFFFF;margin:26px -20px 0;border-bottom:1px solid var(--line)}   /* 不透明底：淡出時不透出下面內容 */
 .cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
@@ -126,7 +126,6 @@ section{padding:72px 0}
 .card img{width:100%;aspect-ratio:1;object-fit:cover}
 .card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
 .card h4{font-size:16px;line-height:1.35;display:flex;justify-content:space-between;gap:6px}
-.card h4 .num{font-size:25px;color:var(--gold);line-height:1}
 .card h4 small{display:block;font:400 12.5px var(--sans);color:var(--mute)}
 .card p{font-size:13.5px;line-height:1.55;color:#5a5b5f}
 .card.big{grid-column:span 2}
@@ -137,14 +136,13 @@ section{padding:72px 0}
 .rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #DCD3C3;font-size:16px}
 .rows .n{flex:1}
 .rows .n small{color:var(--mute);font-size:13px;margin-left:6px}
-.rows .p{font:400 23px var(--num);color:var(--ink)}
-.rows .p.up::after,.card .num.up::after{content:"起";font:500 12px var(--sans);color:var(--mute);margin-left:2px}
+.askp{margin-top:10px;font-size:15px;color:var(--mute)}
+.askp a{white-space:nowrap;color:var(--ink);font-weight:700}
 .rows .ez{font-size:11px;font-weight:700;color:var(--sage);background:#E9EDE4;border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap}
 .addon{font-size:13.5px;color:var(--mute);margin-top:8px}
 .fate{margin-top:14px;background:var(--ink);color:#e8e3d8;border-radius:18px;padding:22px;position:relative;overflow:hidden}
 .fate::before{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;border:1.5px solid rgba(217,184,120,.35);background:linear-gradient(90deg,rgba(217,184,120,.12) 50%,transparent 50%)}
 .fate .rows li{border-color:rgba(255,255,255,.16)}
-.fate .rows .p{color:var(--gold2)}
 .fate .rows .n small{color:#a9a49a}
 .fate p{font-size:15px;color:#cfc9bc;position:relative}
 .fate .note{font-size:12.5px;color:#a9a49a;margin-top:12px}
@@ -293,7 +291,7 @@ footer a{color:#d6d1c6}
   </div>
 </header>
 <div class="tabbar">
-  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">故事</a><a href="#services">服務價目</a><a href="#team">師資</a><a href="#booking">預約</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">故事</a><a href="#services">服務項目</a><a href="#team">師資</a><a href="#booking">預約</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
   <button class="more" id="more" aria-label="看更多章節">›</button>
 </div>
 
@@ -315,7 +313,7 @@ footer a{color:#d6d1c6}
     <p class="sub">退伍特戰弟兄開的身心調和工作室。運動按摩、日式指壓、古法經絡撥筋，也有紫微命理。</p>
     <div class="cta">
       <a class="btn gold" href="tel:0927666888">打電話預約</a>
-      <a class="btn ghost" href="#services">看服務價目</a>
+      <a class="btn ghost" href="#services">看服務項目</a>
     </div>
     <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">每天 09:00–22:00</span><a href="#visit">營業時間</a></p>
   </div>
@@ -349,11 +347,12 @@ footer a{color:#d6d1c6}
   </div>
 </section>
 
-<section id="services" data-ch="服務價目">
+<section id="services" data-ch="服務項目">
   <div class="wrap">
-    <p class="ch"><i>03</i>服務項目與價目</p>
+    <p class="ch"><i>03</i>服務項目</p>
     <h2>今天想怎麼放鬆？</h2>
-    <p class="lead">全部預約制。標「線上預約」的是線上預約的價格，現場可能不同。</p>
+    <p class="lead">全部預約制，標「線上預約」的項目也可以在線上預約。</p>
+    <p class="askp">價格請洽店家：<a href="tel:0927666888">0927-666-888</a></p>
     <div class="catbar"><nav class="cats" id="cats" aria-label="服務分類"><a href="#c0">運動按摩</a><a href="#c1">日式指壓</a><a href="#c2">經絡撥筋</a><a href="#c3">拔罐・刮痧</a><a href="#c4">組合優惠</a><a href="#c5">紫微命理</a></nav></div>
 
     <div class="cat" id="c0">
@@ -361,13 +360,13 @@ footer a{color:#d6d1c6}
       <p class="fit"><b>適合</b>剛跑完步、練完球、久坐一整天，想把緊繃的肌肉放鬆開來的人。</p>
       <div class="cards">
         <article class="card big"><figure><img src="img/sport.jpg" alt="運動按摩" loading="lazy" style="object-position:50% 35%"></figure>
-          <div class="b"><h4><span>運動按摩　全身<small>60 分鐘</small></span><span class="num">800</span></h4><p>全身走一遍。力道輕重可以直接跟師傅說。</p></div></article>
+          <div class="b"><h4><span>運動按摩　全身<small>60 分鐘</small></span></h4><p>全身走一遍。力道輕重可以直接跟師傅說。</p></div></article>
       </div>
       <ul class="rows">
-        <li><span class="n">運動按摩　半身<small>30 分鐘</small></span><span class="p">500</span></li>
-        <li><span class="n">運動按摩　全身<small>60 分鐘</small></span><span class="p">800</span></li>
-        <li><span class="n">運動按摩　全身<small>90 分鐘</small><span class="ez">線上預約</span></span><span class="p up">1200</span></li>
-        <li><span class="n">運動按摩　全身<small>120 分鐘</small><span class="ez">線上預約</span></span><span class="p up">1600</span></li>
+        <li><span class="n">運動按摩　半身<small>30 分鐘</small></span></li>
+        <li><span class="n">運動按摩　全身<small>60 分鐘</small></span></li>
+        <li><span class="n">運動按摩　全身<small>90 分鐘</small><span class="ez">線上預約</span></span></li>
+        <li><span class="n">運動按摩　全身<small>120 分鐘</small><span class="ez">線上預約</span></span></li>
       </ul>
     </div>
 
@@ -375,8 +374,8 @@ footer a{color:#d6d1c6}
       <h3>日式指壓</h3>
       <p class="fit"><b>適合</b>喜歡定點按壓、想慢慢放鬆的人。林文智師傅是店裡的日式指壓職人。</p>
       <ul class="rows">
-        <li><span class="n">日式指壓<small>60 分鐘</small></span><span class="p">1200</span></li>
-        <li><span class="n">日式指壓<small>120 分鐘</small></span><span class="p">2000</span></li>
+        <li><span class="n">日式指壓<small>60 分鐘</small></span></li>
+        <li><span class="n">日式指壓<small>120 分鐘</small></span></li>
       </ul>
     </div>
 
@@ -384,8 +383,8 @@ footer a{color:#d6d1c6}
       <h3>古法經絡撥筋</h3>
       <p class="fit"><b>適合</b>想試試傳統手法、喜歡深層放鬆的人。Rita 琬琳師傅專長。</p>
       <ul class="rows">
-        <li><span class="n">古法經絡撥筋<small>60 分鐘</small></span><span class="p">1200</span></li>
-        <li><span class="n">古法經絡撥筋<small>120 分鐘</small></span><span class="p">2200</span></li>
+        <li><span class="n">古法經絡撥筋<small>60 分鐘</small></span></li>
+        <li><span class="n">古法經絡撥筋<small>120 分鐘</small></span></li>
       </ul>
     </div>
 
@@ -394,11 +393,11 @@ footer a{color:#d6d1c6}
       <p class="fit"><b>適合</b>按摩之外，想加一段傳統手法的人。</p>
       <div class="cards">
         <article class="card big"><figure><img src="img/cup.jpg" alt="師傅在小腿上拔罐" loading="lazy"></figure>
-          <div class="b"><h4><span>拔罐<small>10 分鐘</small></span><span class="num">200</span></h4><p>可以單點，也可以跟全身推拿一起做。</p></div></article>
+          <div class="b"><h4><span>拔罐<small>10 分鐘</small></span></h4><p>可以單點，也可以跟全身推拿一起做。</p></div></article>
       </div>
       <ul class="rows">
-        <li><span class="n">刮痧<small>30 分鐘</small></span><span class="p">500</span></li>
-        <li><span class="n">滑罐<small>30 分鐘</small><span class="ez">線上預約</span></span><span class="p up">500</span></li>
+        <li><span class="n">刮痧<small>30 分鐘</small></span></li>
+        <li><span class="n">滑罐<small>30 分鐘</small><span class="ez">線上預約</span></span></li>
       </ul>
     </div>
 
@@ -406,9 +405,9 @@ footer a{color:#d6d1c6}
       <h3>組合優惠<small>全身推拿＋一項</small></h3>
       <p class="fit"><b>適合</b>第一次來、想一次體驗兩種的人。</p>
       <ul class="rows">
-        <li><span class="n">全身推拿＋拔罐<small>60 分鐘</small></span><span class="p">1000</span></li>
-        <li><span class="n">全身推拿＋刮痧<small>90 分鐘</small></span><span class="p">1200</span></li>
-        <li><span class="n">全身推拿＋滑罐<small>90 分鐘</small><span class="ez">線上預約</span></span><span class="p up">1200</span></li>
+        <li><span class="n">全身推拿＋拔罐<small>60 分鐘</small></span></li>
+        <li><span class="n">全身推拿＋刮痧<small>90 分鐘</small></span></li>
+        <li><span class="n">全身推拿＋滑罐<small>90 分鐘</small><span class="ez">線上預約</span></span></li>
       </ul>
       <p class="addon">另有儲值優惠，方案與贈送金額請直接問店家。</p>
     </div>
@@ -421,8 +420,8 @@ footer a{color:#d6d1c6}
           <p class="note">命理內容僅供參考，不代表任何結果保證。</p>
         </div>
         <ul class="rows">
-          <li><span class="n">卜卦問事<small>20 分鐘・心裡有一件事想問</small></span><span class="p">300</span></li>
-          <li><span class="n">命盤解析<small>60 分鐘・想從命盤認識自己</small></span><span class="p">2000</span></li>
+          <li><span class="n">卜卦問事<small>20 分鐘・心裡有一件事想問</small></span></li>
+          <li><span class="n">命盤解析<small>60 分鐘・想從命盤認識自己</small></span></li>
         </ul>
       </div>
     </div>
@@ -532,10 +531,10 @@ footer a{color:#d6d1c6}
     <div class="faq">
       <details><summary>一定要預約嗎？</summary><p>是的，全部預約制。可以用 Google 地圖線上預約、官方 LINE @286axqzu，或打 0927-666-888。</p></details>
       <details><summary>可以指定師傅嗎？</summary><p>可以。線上預約系統能直接選師傅、選時間。</p></details>
-      <details><summary>第一次來，不知道選哪個？</summary><p>可以先從 30 分鐘運動按摩（500 元）開始，或選全身推拿＋拔罐的組合，一次體驗兩種。</p></details>
+      <details><summary>第一次來，不知道選哪個？</summary><p>可以先從 30 分鐘運動按摩開始，或選全身推拿＋拔罐的組合，一次體驗兩種。</p></details>
       <details><summary>力道可以調整嗎？</summary><p>可以，按的時候直接跟師傅說輕一點或重一點。</p></details>
       <details><summary>營業到幾點？</summary><p>每天 09:00–22:00，預約制。實際以店家公告為準。</p></details>
-      <details><summary>命理服務是什麼？</summary><p>卜卦問事 20 分鐘 300 元、紫微命盤解析 60 分鐘 2000 元，命理內容僅供參考。</p></details>
+      <details><summary>命理服務是什麼？</summary><p>有卜卦問事（20 分鐘）和紫微命盤解析（60 分鐘）兩種，價格請洽店家。命理內容僅供參考。</p></details>
       <details><summary>有儲值方案嗎？</summary><p>有儲值優惠，方案與贈送金額請直接問店家。</p></details>
       <details><summary>停車方便嗎？</summary><p>有無障礙停車位；一般停車可以先打電話問。</p></details>
     </div>

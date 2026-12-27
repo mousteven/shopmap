@@ -10,7 +10,7 @@
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"光之遇見·美 Shiny Beauty","telephone":"+886-909-138-866","address":{"@type":"PostalAddress","streetAddress":"山西路二段8巷21號1樓","addressLocality":"北區","addressRegion":"台中市","addressCountry":"TW"},"openingHours":"Mo-Su 09:00-19:00","priceRange":"$$"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"光之遇見·美 Shiny Beauty","telephone":"+886-909-138-866","address":{"@type":"PostalAddress","streetAddress":"山西路二段8巷21號1樓","addressLocality":"北區","addressRegion":"台中市","addressCountry":"TW"},"openingHours":"Mo-Su 09:00-19:00"}</script>
 <style>
 :root{--night:#22233A;--night2:#2E3050;--gold:#A87B32;--gold2:#D6B26E;--ivory:#FAF6EF;--mist:#F1EADF;--line:#E4D9C8;--ink:#2B2622;--mute:#7A6F63;--dusk:#56688A;
   --serif:'Noto Serif TC',serif;--latin:'Cormorant Garamond','Noto Serif TC',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
@@ -117,7 +117,7 @@ section{padding:76px 0}
 .album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(20,20,35,.5);padding:2px 9px;border-radius:99px}
 .hint{font-size:13px;color:var(--mute);margin-top:8px}
 
-/* 服務價目 */
+/* 服務項目 */
 #menu{background:#fff}
 .catbar{position:sticky;top:45px;z-index:6;background:#FFFFFF;margin:26px -20px 0;border-bottom:1px solid var(--line)}   /* 不透明底：淡出時不透出下面內容 */
 .cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
@@ -133,10 +133,6 @@ section{padding:76px 0}
 .card img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .card .b{padding:11px 13px 15px;display:flex;flex-direction:column;gap:4px;flex:1}
 .card h4{font-size:16px;line-height:1.4}
-.price{display:flex;align-items:baseline;gap:4px;color:var(--gold)}
-.price .num{font-size:26px;line-height:1}
-.price small{font-size:12px;color:var(--mute)}
-.price.ask{font-size:14px;font-weight:700}
 .card p{font-size:13.5px;line-height:1.6;color:#62584f}
 .card.big{grid-column:span 2}
 .card.big img{aspect-ratio:16/11;object-position:50% 30%}
@@ -146,14 +142,12 @@ section{padding:76px 0}
 .card:only-child figure{flex:0 0 44%}
 .card:only-child img{height:100%;aspect-ratio:auto;min-height:220px}
 .card:only-child .b{justify-content:center}
-.card.soul .price{color:var(--dusk)}
 .tag{font-size:11px;font-weight:700;color:#fff;background:var(--gold);border-radius:5px;padding:1px 6px;margin-left:5px;vertical-align:2px;white-space:nowrap;font-family:var(--sans);letter-spacing:0}
 .tag.blue{background:var(--dusk)}
 .rows{list-style:none;margin-top:10px}
 .rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:16px}
 .rows .n{flex:1}
 .rows .n small{display:block;color:var(--mute);font-size:13px}
-.rows .p{font:600 21px var(--latin);font-variant-numeric:lining-nums;color:var(--night)}
 .rows .p.ask{font:700 14px var(--sans);color:var(--mute)}
 .addon{font-size:13.5px;color:var(--mute);margin-top:8px}
 .free{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px 16px;border-radius:16px;background:var(--night);color:#efe8dc;font-size:14.5px}
@@ -200,7 +194,6 @@ section{padding:76px 0}
 .steps h4{font-size:17px}
 .steps p{font-size:14.5px;color:#5a5149;margin-top:2px}
 .fee{margin-top:18px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:14.5px;color:#5a5149}
-.fee b{font:600 34px/1 var(--latin);color:var(--gold)}
 
 /* 消息 */
 #news{background:var(--mist)}
@@ -315,6 +308,7 @@ footer a{color:#e3dccf}
   footer .cols{grid-template-columns:1.4fr 1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+.pnote{font-size:14px;color:var(--mute);margin-top:8px}.pnote a{color:inherit;font-weight:700}
 </style>
 </head>
 <body>
@@ -328,7 +322,7 @@ footer a{color:#e3dccf}
   </div>
 </header>
 <div class="tabbar">
-  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">品牌故事</a><a href="#menu">服務價目</a><a href="#works">作品</a><a href="#academy">教學</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">品牌故事</a><a href="#menu">服務項目</a><a href="#works">作品</a><a href="#academy">教學</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
   <button class="more" id="more" aria-label="看更多章節">›</button>
 </div>
 
@@ -350,7 +344,7 @@ footer a{color:#e3dccf}
     <p class="sub">兩位老師，兩種陪伴：萱萱陪妳找到適合自己的眉眼，洛靈陪妳聊聊正在經歷的事。</p>
     <div class="cta">
       <a class="btn gold" href="https://line.me/R/ti/p/@776pvbxs" target="_blank" rel="noopener">LINE 預約</a>
-      <a class="btn ghost" href="#menu">看服務價目</a>
+      <a class="btn ghost" href="#menu">看服務項目</a>
     </div>
     <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">每天 09:00–19:00</span><a href="#visit">營業時間</a></p>
   </div>
@@ -395,49 +389,50 @@ footer a{color:#e3dccf}
   </div>
 </section>
 
-<section id="menu" data-ch="服務價目">
+<section id="menu" data-ch="服務項目">
   <div class="wrap">
-    <p class="ch"><i>03</i>服務價目</p>
+    <p class="ch"><i>03</i>服務項目</p>
     <h2>今天，想為自己<br>安排什麼？</h2>
-    <p class="lead">每一項都是先聊、先看、先畫出來，確認喜歡了才開始。價格以現場評估為準。</p>
+    <p class="lead">每一項都是先聊、先看、先畫出來，確認喜歡了才開始。</p>
+    <p class="pnote">價格請洽店家：<a href="tel:0909138866">0909-138-866</a></p>
     <div class="catbar"><nav class="cats" id="cats" aria-label="服務分類"><a href="#c0">霧眉</a><a href="#c1">美瞳線</a><a href="#c2">美睫</a><a href="#c3">心靈陪伴</a><a href="#c4">舒壓・除毛</a><a href="#c5">教學</a></nav></div>
     <div id="menuBody">
       <div class="cat" id="c0"><h3>霧眉<small>女生眉・男士眉</small></h3>
         <div class="cards">
           <article class="card big"><figure><img src="img/w1.jpg" alt="霧眉作品" loading="lazy"></figure>
-            <div class="b"><h4>半永久霧眉<span class="tag">招牌</span></h4><p class="price"><small>NT$</small><span class="num">4,500</span></p><p>高級專屬的私人訂製霧眉。先看臉型、五官比例、原生眉毛和左右差異，畫出來和妳確認好，再開始施作，約 2～3 小時。</p></div></article>
+            <div class="b"><h4>半永久霧眉<span class="tag">招牌</span></h4><p>高級專屬的私人訂製霧眉。先看臉型、五官比例、原生眉毛和左右差異，畫出來和妳確認好，再開始施作，約 2～3 小時。</p></div></article>
           <article class="card"><figure><img src="img/w3men.jpg" alt="男士眉作品" loading="lazy"></figure>
-            <div class="b"><h4>男士眉</h4><p class="price"><small>NT$</small><span class="num">4,500</span></p><p>不是把眉毛畫濃，是整理出乾淨、自然、有精神的眉型。</p></div></article>
+            <div class="b"><h4>男士眉</h4><p>不是把眉毛畫濃，是整理出乾淨、自然、有精神的眉型。</p></div></article>
           <article class="card"><figure><img src="img/w4.jpg" alt="霧眉作品" loading="lazy"></figure>
-            <div class="b"><h4>霧眉・四個月內補色</h4><p class="price"><small>NT$</small><span class="num">1,500</span></p><p>修復後看留色和眉型，再評估要不要補。</p></div></article>
+            <div class="b"><h4>霧眉・四個月內補色</h4><p>修復後看留色和眉型，再評估要不要補。</p></div></article>
         </div>
         <div class="free"><b>0</b><div><strong>免費眉型試畫，約 10 分鐘</strong>老師一對一幫妳畫出適合的比例，看了喜歡再決定。</div></div>
-        <ul class="rows"><li><span class="n">男士眉・四個月內補色</span><span class="p">1,500</span></li><li><span class="n">年前限定・雙人霧眉<small>兩人同行，原價 9,000（2026/11 公告）</small></span><span class="p">8,000</span></li></ul>
+        <ul class="rows"><li><span class="n">男士眉・四個月內補色</span></li><li><span class="n">年前限定・雙人霧眉<small>兩人同行（2026/11 公告）</small></span></li></ul>
       </div>
       <div class="cat" id="c1"><h3>美瞳線<small>眼線</small></h3>
         <div class="cards">
           <article class="card"><figure><img src="img/w6liner.jpg" alt="妝感眼線作品" loading="lazy"></figure>
-            <div class="b"><h4>魅惑有神妝感眼線</h4><p class="price"><small>NT$</small><span class="num">4,500</span></p><p>看得出妝感、眼神更有精神的款式。</p></div></article>
+            <div class="b"><h4>魅惑有神妝感眼線</h4><p>看得出妝感、眼神更有精神的款式。</p></div></article>
         </div>
-        <ul class="rows"><li><span class="n">宛如天生隱形美瞳線<small>看不出畫過的自然款</small></span><span class="p">3,500</span></li><li><span class="n">美瞳線・四個月內補色</span><span class="p">1,500</span></li></ul>
+        <ul class="rows"><li><span class="n">宛如天生隱形美瞳線<small>看不出畫過的自然款</small></span></li><li><span class="n">美瞳線・四個月內補色</span></li></ul>
       </div>
       <div class="cat" id="c2"><h3>美睫</h3>
         <div class="cards">
           <article class="card"><figure><img src="img/w5lash.jpg" alt="美睫自然款作品" loading="lazy"></figure>
-            <div class="b"><h4>美睫・自然款</h4><p class="price"><small>NT$</small><span class="num">1,099</span></p><p>像原本就長這樣的自然感。</p></div></article>
+            <div class="b"><h4>美睫・自然款</h4><p>像原本就長這樣的自然感。</p></div></article>
         </div>
-        <ul class="rows"><li><span class="n">美睫・濃密款<small>想要更濃、更明顯的選這款</small></span><span class="p">1,299</span></li></ul>
+        <ul class="rows"><li><span class="n">美睫・濃密款<small>想要更濃、更明顯的選這款</small></span></li></ul>
       </div>
       <div class="cat" id="c3"><h3>心靈陪伴<small>心靈美學師 洛靈</small></h3>
         <div class="cards">
           <article class="card soul"><figure><img src="img/luoling.jpg" alt="心靈美學師洛靈" loading="lazy" style="object-position:50% 20%"></figure>
-            <div class="b"><h4>洛靈・聊聊<span class="tag blue">神性覺察陪伴</span></h4><p class="price ask">價格 LINE 詢問</p><p>給正在人生某個路口、想停下來看看自己的妳。不替妳選擇，也不替妳決定。</p></div></article>
+            <div class="b"><h4>洛靈・聊聊<span class="tag blue">神性覺察陪伴</span></h4><p>給正在人生某個路口、想停下來看看自己的妳。不替妳選擇，也不替妳決定。</p></div></article>
         </div>
-        <ul class="rows"><li><span class="n">高我對話：生命藍圖探索<small>連結內在神聖智慧，探索今生靈魂課題與天賦潛能</small></span><span class="p ask">LINE 詢問</span></li></ul>
+        <ul class="rows"><li><span class="n">高我對話：生命藍圖探索<small>連結內在神聖智慧，探索今生靈魂課題與天賦潛能</small></span></li></ul>
         <p class="note">這是陪伴與對話，不是醫療或心理治療，也不保證任何結果。答案在妳自己身上。</p>
       </div>
       <div class="cat" id="c4"><h3>舒壓・除毛<small>美感導航師 萱萱</small></h3>
-        <ul class="rows"><li><span class="n">身體放鬆舒壓</span><span class="p ask">LINE 詢問</span></li><li><span class="n">舒適除毛</span><span class="p ask">LINE 詢問</span></li></ul>
+        <ul class="rows"><li><span class="n">身體放鬆舒壓</span></li><li><span class="n">舒適除毛</span></li></ul>
       </div>
       <div class="cat" id="c5"><h3>霧眉教學<small>一對一・五堂課</small></h3>
         <ul class="rows"><li><span class="n">霧眉專業課程<small>五堂課含兩次真人實操、結業證書、一年內免費複訓</small></span><span class="p ask">見「教學」章</span></li></ul>
@@ -509,7 +504,7 @@ footer a{color:#e3dccf}
         <li><div><h4>結業</h4><p>符合結業要求，頒發「光之遇見・美」專業課程結業證書。</p></div></li>
         <li><div><h4>結業後</h4><p>課後線上作業輔導、技術問題可以繼續問；還沒有工作室的學員，可預約租用美容床位。</p></div></li>
       </ol>
-      <p class="fee"><span>學費可分期，月付</span><b>1,116</b><span>元起（3～24 期，總價請 LINE 詢問）</span></p>
+      <p class="fee"><span>學費可分期（3～24 期），費用請洽店家。</span></p>
       <div class="cta"><a class="btn night" href="https://line.me/R/ti/p/@776pvbxs" target="_blank" rel="noopener">LINE 詢問課程</a></div>
     </div>
   </div>
@@ -521,7 +516,7 @@ footer a{color:#e3dccf}
     <h2>店裡的公告</h2>
     <div class="news">
       <article><time datetime="2026-11-22">2026<b>11/22</b></time><div><h3>霧眉教學招生中</h3><p>一對一、彈性預約，五堂課含兩次真人實操，結業後一年內免費複訓。</p></div></article>
-      <article><time datetime="2026-11-19">2026<b>11/19</b></time><div><h3>年前限定・雙人霧眉 8,000</h3><p>兩人同行原價 9,000，優惠 8,000，平均一人 4,000。情侶、母女、閨蜜都可以，含免費眉型試畫。</p></div><figure class="thumb"><img src="img/promo.jpg" alt="年前限定雙人霧眉優惠海報" loading="lazy" style="object-position:50% 35%"></figure></article>
+      <article><time datetime="2026-11-19">2026<b>11/19</b></time><div><h3>年前限定・雙人霧眉</h3><p>兩人同行有優惠，詳情請洽店家。情侶、母女、閨蜜都可以，含免費眉型試畫。</p></div><figure class="thumb"><img src="img/promo.jpg" alt="年前限定雙人霧眉優惠海報" loading="lazy" style="object-position:50% 35%"></figure></article>
       <article><time datetime="2025-10-25">2025<b>10/25</b></time><div><h3>免費眉型試畫</h3><p>約 10 分鐘，老師一對一幫妳畫出適合臉型的比例，親眼看過再決定。</p></div></article>
     </div>
     </div>
@@ -550,7 +545,7 @@ footer a{color:#e3dccf}
     <div class="faq">
       <details><summary>霧眉會痛嗎？</summary><p>每個人感受不同，大多數人都在可以接受的範圍。過程中老師會留意妳的狀況、隨時問妳；比較怕痛可以先說，不用太緊張。</p></details>
       <details><summary>做一次要多久？</summary><p>一般約 2～3 小時。施作前會先聊喜好、看五官比例、畫出眉型和妳確認，所以時間會預留得比較寬。</p></details>
-      <details><summary>可以維持多久？要補色嗎？</summary><p>霧眉不是永久的，會隨肌膚代謝慢慢變淡，因人而異。修復後看留色和眉型再評估，四個月內補色 1,500 元。</p></details>
+      <details><summary>可以維持多久？要補色嗎？</summary><p>霧眉不是永久的，會隨肌膚代謝慢慢變淡，因人而異。修復後看留色和眉型再評估，四個月內可以補色，費用請洽店家。</p></details>
       <details><summary>做完要注意什麼？</summary><p>別摳結痂、避免摩擦，照老師給的方式清潔保濕；暫時不要三溫暖、游泳、大量流汗。若紅腫疼痛持續加劇，請聯絡老師並就醫評估。</p></details>
       <details><summary>在別家做得不滿意，可以修嗎？</summary><p>可以先讓老師看。是否能直接重新設計，要看原本的眉型、顏色和肌膚狀況，看過才會說，不會先承諾。</p></details>
       <details><summary>可以先試畫看看嗎？</summary><p>可以。免費眉型試畫約 10 分鐘，看了喜歡再決定。施作前也請先告訴老師妳的身體狀況（例如懷孕），由老師評估是否適合。</p></details>

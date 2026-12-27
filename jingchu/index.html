@@ -10,7 +10,7 @@
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"丼閦居酒屋","alternateName":"DONCHU IZAKAYA","servesCuisine":"日式居酒屋","telephone":"+886-967-206-776","address":{"@type":"PostalAddress","streetAddress":"新生里龍德路一段152號","addressLocality":"南屯區","addressRegion":"臺中市","postalCode":"408022","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":24.1494901,"longitude":120.624315},"openingHours":"Mo-Su 17:00-01:00","priceRange":"$$"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"丼閦居酒屋","alternateName":"DONCHU IZAKAYA","servesCuisine":"日式居酒屋","telephone":"+886-967-206-776","address":{"@type":"PostalAddress","streetAddress":"新生里龍德路一段152號","addressLocality":"南屯區","addressRegion":"臺中市","postalCode":"408022","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":24.1494901,"longitude":120.624315},"openingHours":"Mo-Su 17:00-01:00"}</script>
 <style>
 :root{--night:#152238;--wave:#2F4C6E;--straw:#D9A441;--washi:#EEE6D3;--shu:#C23B22;--ink:#1F1C19;--line:#D6CAB0;--mute:#6E675B;
   --kai:'LXGW WenKai TC','Kaiti TC','DFKai-SB',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
@@ -133,7 +133,6 @@ section{padding:72px 0}
 .card img{width:100%;aspect-ratio:1;object-fit:cover}
 .card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
 .card h4{font-size:17px;line-height:1.35;display:flex;justify-content:space-between;gap:6px}
-.card h4 .num{font-size:22px;color:var(--shu);line-height:1}
 .card p{font-size:13.5px;line-height:1.55;color:#5a5448}
 .card.big{grid-column:span 2}
 .card.big img{aspect-ratio:16/10}
@@ -144,8 +143,6 @@ section{padding:72px 0}
 .rows li{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed #D3C6A8;font-size:16px}
 .rows .n{flex:1}
 .rows .n small{color:var(--mute);font-size:13px;margin-left:6px}
-.rows .p{font:700 20px var(--kai);color:var(--night)}
-.rows .p::before{content:"$";font-size:.7em;margin-right:1px;opacity:.6}
 
 /* 深夜生蠔放題 */
 #oyster{position:relative;overflow:hidden}
@@ -193,7 +190,7 @@ section{padding:72px 0}
 .say blockquote{border-left:3px solid var(--shu);padding:2px 0 2px 16px}
 .say q{font:700 20px/1.55 var(--kai);quotes:"「" "」";color:var(--night)}
 .say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
-.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.score{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:28px}
 .score div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
 .score b{display:block;font:700 30px/1.1 var(--kai);color:var(--night);margin-bottom:4px}
 
@@ -279,6 +276,7 @@ footer .warn{color:var(--straw);opacity:1}
   footer .cols{grid-template-columns:1.4fr 1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+.pnote{font-size:14px;color:var(--mute);margin-top:8px}.pnote a{color:inherit;font-weight:700}
 </style>
 </head>
 <body>
@@ -357,49 +355,50 @@ footer .warn{color:var(--straw);opacity:1}
     <p class="ch">菜單</p>
     <h2>今晚點什麼</h2>
     <p class="lead">刺身、燒烤、串燒、熱炒到一鍋湯，一桌慢慢點、慢慢聊。有照片的是人氣品項。</p>
+    <p class="pnote">價格請洽店家：<a href="tel:0967206776">0967-206-776</a></p>
 <div class="catbar"><nav class="cats" id="cats" aria-label="菜單分類"><a href="#m-sashimi">刺身</a><a href="#m-grill">燒烤</a><a href="#m-kushi">串燒</a><a href="#m-rice">飯・麵</a><a href="#m-wok">炒物</a><a href="#m-age">揚物</a><a href="#m-veg">烤物・蔬菜</a><a href="#m-small">小菜</a><a href="#m-soup">湯・蒸物</a><a href="#m-drink">飲料・甜點</a><a href="#m-sake">酒</a></nav></div>
 <div id="menuBody">
 <div class="cat" id="m-sashimi"><h3>刺身<small>現點現切</small></h3>
 <div class="cards">
-<article class="card big"><figure><img src="img/platter.jpg" alt="極上海鮮盛合" loading="lazy"></figure><div class="b"><h4><span>極上海鮮盛合<span class="tag">人氣</span></span><span class="num">688</span></h4><p>兩隻手掌長的天使紅蝦、大干貝、厚切生魚片。</p></div></article>
-<article class="card"><figure><img src="img/straw_salmon.jpg" alt="藁火炙燒鮭魚" loading="lazy"></figure><div class="b"><h4><span>藁火炙燒鮭魚<span class="tag">招牌</span></span><span class="num">320</span></h4><p>稻草烈火瞬間炙燒，多一層煙燻尾韻。</p></div></article>
-<article class="card"><figure><img src="img/oyster_ikura.jpg" alt="日本生蠔" loading="lazy"></figure><div class="b"><h4><span>日本生蠔</span><span class="num">380</span></h4><p>生食級生蠔，佐鮭魚卵與金桔。</p></div></article>
+<article class="card big"><figure><img src="img/platter.jpg" alt="極上海鮮盛合" loading="lazy"></figure><div class="b"><h4><span>極上海鮮盛合<span class="tag">人氣</span></span></h4><p>兩隻手掌長的天使紅蝦、大干貝、厚切生魚片。</p></div></article>
+<article class="card"><figure><img src="img/straw_salmon.jpg" alt="藁火炙燒鮭魚" loading="lazy"></figure><div class="b"><h4><span>藁火炙燒鮭魚<span class="tag">招牌</span></span></h4><p>稻草烈火瞬間炙燒，多一層煙燻尾韻。</p></div></article>
+<article class="card"><figure><img src="img/oyster_ikura.jpg" alt="日本生蠔" loading="lazy"></figure><div class="b"><h4><span>日本生蠔</span></h4><p>生食級生蠔，佐鮭魚卵與金桔。</p></div></article>
 </div>
-<ul class="rows"><li><span class="n">本日綜合刺身</span><span class="p">320</span></li><li><span class="n">鮭魚刺身</span><span class="p">280</span></li><li><span class="n">鮪魚刺身</span><span class="p">320</span></li><li><span class="n">生食級干貝</span><span class="p">180</span></li><li><span class="n">天使紅蝦</span><span class="p">220</span></li><li><span class="n">鮭享脆時光</span><span class="p">380</span></li><li><span class="n">海老琥珀漬</span><span class="p">280</span></li></ul>
+<ul class="rows"><li><span class="n">本日綜合刺身</span></li><li><span class="n">鮭魚刺身</span></li><li><span class="n">鮪魚刺身</span></li><li><span class="n">生食級干貝</span></li><li><span class="n">天使紅蝦</span></li><li><span class="n">鮭享脆時光</span></li><li><span class="n">海老琥珀漬</span></li></ul>
 </div>
 <div class="cat" id="m-grill"><h3>燒烤<small>炭火燒魚、燒海鮮</small></h3>
-<ul class="rows"><li><span class="n">船釣中卷</span><span class="p">380</span></li><li><span class="n">烤海大蝦</span><span class="p">360</span></li><li><span class="n">青干魚下巴</span><span class="p">480</span></li><li><span class="n">鹽烤午仔魚</span><span class="p">350</span></li><li><span class="n">鹽烤秋刀魚</span><span class="p">160</span></li><li><span class="n">鹽烤鯖魚</span><span class="p">220</span></li><li><span class="n">炭烤母香魚</span><span class="p">320</span></li><li><span class="n">烤松阪豬</span><span class="p">280</span></li><li><span class="n">烤鮭魚肚</span><span class="p">220</span></li><li><span class="n">黑鮪魚頭兜茭</span><span class="p">380</span></li></ul>
+<ul class="rows"><li><span class="n">船釣中卷</span></li><li><span class="n">烤海大蝦</span></li><li><span class="n">青干魚下巴</span></li><li><span class="n">鹽烤午仔魚</span></li><li><span class="n">鹽烤秋刀魚</span></li><li><span class="n">鹽烤鯖魚</span></li><li><span class="n">炭烤母香魚</span></li><li><span class="n">烤松阪豬</span></li><li><span class="n">烤鮭魚肚</span></li><li><span class="n">黑鮪魚頭兜茭</span></li></ul>
 </div>
 <div class="cat" id="m-kushi"><h3>串燒<small>一串一串現烤</small></h3>
-<ul class="rows"><li><span class="n">鹽烤牛肉串</span><span class="p">120</span></li><li><span class="n">醬燒牛肉串</span><span class="p">120</span></li><li><span class="n">蔥鹽牛肉串</span><span class="p">120</span></li><li><span class="n">土雞心串</span><span class="p">70</span></li><li><span class="n">雞腿串</span><span class="p">120</span></li><li><span class="n">蔥鹽雞腿</span><span class="p">120</span></li><li><span class="n">黑松露雞腿</span><span class="p">120</span></li><li><span class="n">明太子雞腿</span><span class="p">120</span></li><li><span class="n">醬燒雞皮</span><span class="p">100</span></li><li><span class="n">醬燒七里香</span><span class="p">100</span></li><li><span class="n">醬燒雞刴</span><span class="p">70</span></li><li><span class="n">香蔥豚</span><span class="p">65</span></li><li><span class="n">水蓮豚</span><span class="p">65</span></li><li><span class="n">雞皮花支燒</span><span class="p">150</span></li><li><span class="n">柴燒牛小排</span><span class="p">680</span></li></ul>
+<ul class="rows"><li><span class="n">鹽烤牛肉串</span></li><li><span class="n">醬燒牛肉串</span></li><li><span class="n">蔥鹽牛肉串</span></li><li><span class="n">土雞心串</span></li><li><span class="n">雞腿串</span></li><li><span class="n">蔥鹽雞腿</span></li><li><span class="n">黑松露雞腿</span></li><li><span class="n">明太子雞腿</span></li><li><span class="n">醬燒雞皮</span></li><li><span class="n">醬燒七里香</span></li><li><span class="n">醬燒雞刴</span></li><li><span class="n">香蔥豚</span></li><li><span class="n">水蓮豚</span></li><li><span class="n">雞皮花支燒</span></li><li><span class="n">柴燒牛小排</span></li></ul>
 </div>
 <div class="cat" id="m-rice"><h3>飯・麵<small>丼飯、釜飯、烏龍</small></h3>
 <div class="cards">
-<article class="card"><figure><img src="img/eel_kama.jpg" alt="炭火鰻魚釜飯" loading="lazy"></figure><div class="b"><h4><span>炭火鰻魚釜飯</span><span class="num">320</span></h4><p>炭火烤過的鰻魚，鋪滿一鍋釜飯。</p></div></article>
-<article class="card"><figure><img src="img/sakura_rice.jpg" alt="櫻花蝦炒飯" loading="lazy"></figure><div class="b"><h4><span>櫻花蝦炒飯</span><span class="num">260</span></h4><p>長盤上桌，櫻花蝦鋪滿整盤。</p></div></article>
+<article class="card"><figure><img src="img/eel_kama.jpg" alt="炭火鰻魚釜飯" loading="lazy"></figure><div class="b"><h4><span>炭火鰻魚釜飯</span></h4><p>炭火烤過的鰻魚，鋪滿一鍋釜飯。</p></div></article>
+<article class="card"><figure><img src="img/sakura_rice.jpg" alt="櫻花蝦炒飯" loading="lazy"></figure><div class="b"><h4><span>櫻花蝦炒飯</span></h4><p>長盤上桌，櫻花蝦鋪滿整盤。</p></div></article>
 </div>
-<ul class="rows"><li><span class="n">明太子烏龍<span class="tag soft">人氣推薦</span></span><span class="p">220</span></li><li><span class="n">和風炒烏龍</span><span class="p">220</span></li><li><span class="n">醬燒松阪豚丼</span><span class="p">220</span></li><li><span class="n">蔥燒牛腩飯</span><span class="p">180</span></li><li><span class="n">白飯</span><span class="p">20</span></li></ul>
+<ul class="rows"><li><span class="n">明太子烏龍<span class="tag soft">人氣推薦</span></span></li><li><span class="n">和風炒烏龍</span></li><li><span class="n">醬燒松阪豚丼</span></li><li><span class="n">蔥燒牛腩飯</span></li><li><span class="n">白飯</span></li></ul>
 </div>
 <div class="cat" id="m-wok"><h3>炒物<small>下酒熱炒</small></h3>
-<ul class="rows"><li><span class="n">火焰菲力牛</span><span class="p">350</span></li><li><span class="n">麻油燒魚鰾雞白子</span><span class="p">480</span></li><li><span class="n">芹菜中卷</span><span class="p">280</span></li><li><span class="n">蔥爆牛肉</span><span class="p">220</span></li><li><span class="n">好吃的牛肚</span><span class="p">200</span></li><li><span class="n">好吃的大腸</span><span class="p">200</span></li><li><span class="n">爆炒雞心</span><span class="p">180</span></li><li><span class="n">本日時蔬</span><span class="p">120</span></li></ul>
+<ul class="rows"><li><span class="n">火焰菲力牛</span></li><li><span class="n">麻油燒魚鰾雞白子</span></li><li><span class="n">芹菜中卷</span></li><li><span class="n">蔥爆牛肉</span></li><li><span class="n">好吃的牛肚</span></li><li><span class="n">好吃的大腸</span></li><li><span class="n">爆炒雞心</span></li><li><span class="n">本日時蔬</span></li></ul>
 </div>
 <div class="cat" id="m-age"><h3>揚物<small>炸物</small></h3>
-<ul class="rows"><li><span class="n">炸物拼盤</span><span class="p">280</span></li><li><span class="n">黑金唐揚</span><span class="p">280</span></li><li><span class="n">酥炸牡蠣</span><span class="p">350</span></li><li><span class="n">蝦湯雞刴</span><span class="p">280</span></li><li><span class="n">海老果香蘿蔓捲</span><span class="p">240</span></li><li><span class="n">台灣鹹酥雞</span><span class="p">180</span></li><li><span class="n">松露薯條</span><span class="p">160</span></li><li><span class="n">椒鹽酥炸玉米</span><span class="p">160</span></li><li><span class="n">炸蝦麵</span><span class="p">150</span></li></ul>
+<ul class="rows"><li><span class="n">炸物拼盤</span></li><li><span class="n">黑金唐揚</span></li><li><span class="n">酥炸牡蠣</span></li><li><span class="n">蝦湯雞刴</span></li><li><span class="n">海老果香蘿蔓捲</span></li><li><span class="n">台灣鹹酥雞</span></li><li><span class="n">松露薯條</span></li><li><span class="n">椒鹽酥炸玉米</span></li><li><span class="n">炸蝦麵</span></li></ul>
 </div>
 <div class="cat" id="m-veg"><h3>烤物・蔬菜<small>炭烤蔬菜</small></h3>
-<ul class="rows"><li><span class="n">日本山藥</span><span class="p">220</span></li><li><span class="n">櫻香起司</span><span class="p">140</span></li><li><span class="n">黑松露玉米筍</span><span class="p">110</span></li><li><span class="n">明太子玉米筍</span><span class="p">110</span></li><li><span class="n">玉米筍</span><span class="p">90</span></li><li><span class="n">杏鮑菇</span><span class="p">49</span></li><li><span class="n">茄子</span><span class="p">49</span></li><li><span class="n">青椒</span><span class="p">39</span></li></ul>
+<ul class="rows"><li><span class="n">日本山藥</span></li><li><span class="n">櫻香起司</span></li><li><span class="n">黑松露玉米筍</span></li><li><span class="n">明太子玉米筍</span></li><li><span class="n">玉米筍</span></li><li><span class="n">杏鮑菇</span></li><li><span class="n">茄子</span></li><li><span class="n">青椒</span></li></ul>
 </div>
 <div class="cat" id="m-small"><h3>小菜<small>先上桌的</small></h3>
-<ul class="rows"><li><span class="n">海鮮和風沙拉</span><span class="p">240</span></li><li><span class="n">海鮮胡麻沙拉</span><span class="p">240</span></li><li><span class="n">不一樣的皮蛋豆腐</span><span class="p">150</span></li><li><span class="n">胡麻洋蔥</span><span class="p">120</span></li><li><span class="n">和風洋蔥</span><span class="p">100</span></li><li><span class="n">毛豆</span><span class="p">30</span></li></ul>
+<ul class="rows"><li><span class="n">海鮮和風沙拉</span></li><li><span class="n">海鮮胡麻沙拉</span></li><li><span class="n">不一樣的皮蛋豆腐</span></li><li><span class="n">胡麻洋蔥</span></li><li><span class="n">和風洋蔥</span></li><li><span class="n">毛豆</span></li></ul>
 </div>
 <div class="cat" id="m-soup"><h3>湯・蒸物<small>一鍋大家分</small></h3>
-<ul class="rows"><li><span class="n">蒜頭雞蛤蜊湯<small>鍋</small></span><span class="p">680</span></li><li><span class="n">森香四茸雞湯</span><span class="p">580</span></li><li><span class="n">鮮魚湯<small>鍋</small></span><span class="p">480</span></li><li><span class="n">蒜蓉蒸蝦</span><span class="p">360</span></li><li><span class="n">蛤蜊湯<small>碗</small></span><span class="p">180</span></li><li><span class="n">土瓶蒸</span><span class="p">180</span></li><li><span class="n">藥膳白鱔</span><span class="p">180</span></li><li><span class="n">海鮮茶碗蒸</span><span class="p">70</span></li></ul>
+<ul class="rows"><li><span class="n">蒜頭雞蛤蜊湯<small>鍋</small></span></li><li><span class="n">森香四茸雞湯</span></li><li><span class="n">鮮魚湯<small>鍋</small></span></li><li><span class="n">蒜蓉蒸蝦</span></li><li><span class="n">蛤蜊湯<small>碗</small></span></li><li><span class="n">土瓶蒸</span></li><li><span class="n">藥膳白鱔</span></li><li><span class="n">海鮮茶碗蒸</span></li></ul>
 </div>
 <div class="cat" id="m-drink"><h3>飲料・甜點<small>不喝酒的</small></h3>
-<ul class="rows"><li><span class="n">魔法藥水<small>倒下去會變色</small></span><span class="p">150</span></li><li><span class="n">奶蓋茶</span><span class="p">130</span></li><li><span class="n">柚香綠茶</span><span class="p">120</span></li><li><span class="n">蜜桃烏龍</span><span class="p">100</span></li><li><span class="n">可樂、雪碧、無糖綠茶、可爾必思、開喜烏龍茶<small>一杯 80｜一壺</small></span><span class="p">260</span></li><li><span class="n">氣泡水</span><span class="p">50</span></li><li><span class="n">烤布蕾</span><span class="p">89</span></li><li><span class="n">花好月圓</span><span class="p">89</span></li></ul>
+<ul class="rows"><li><span class="n">魔法藥水<small>倒下去會變色</small></span></li><li><span class="n">奶蓋茶</span></li><li><span class="n">柚香綠茶</span></li><li><span class="n">蜜桃烏龍</span></li><li><span class="n">可樂、雪碧、無糖綠茶、可爾必思、開喜烏龍茶<small>一杯／一壺</small></span></li><li><span class="n">氣泡水</span></li><li><span class="n">烤布蕾</span></li><li><span class="n">花好月圓</span></li></ul>
 </div>
 <div class="cat" id="m-sake"><h3>酒<small>生啤、調酒、清酒、威士忌</small></h3>
-<ul class="rows"><li><span class="n">1664 生啤酒</span><span class="p">150</span></li><li><span class="n">1664 生啤<small>一柱</small></span><span class="p">1,300</span></li><li><span class="n">康納斯黑啤酒</span><span class="p">150</span></li><li><span class="n">百威啤酒</span><span class="p">130</span></li><li><span class="n">百威金樽</span><span class="p">150</span></li><li><span class="n">百威黑金</span><span class="p">200</span></li><li><span class="n">雪山啤酒</span><span class="p">120</span></li><li><span class="n">海尼根銀星</span><span class="p">130</span></li><li><span class="n">18天</span><span class="p">130</span></li><li><span class="n">清酒<small>一壺</small></span><span class="p">180</span></li><li><span class="n">梅酒<small>一杯</small></span><span class="p">160</span></li><li><span class="n">夏日密蘋果酒</span><span class="p">250</span></li><li><span class="n">夏日海風</span><span class="p">250</span></li><li><span class="n">白日夢</span><span class="p">250</span></li><li><span class="n">野好</span><span class="p">250</span></li><li><span class="n">白桃初雪</span><span class="p">250</span></li><li><span class="n">頑皮豹</span><span class="p">250</span></li><li><span class="n">白雪拾光</span><span class="p">250</span></li><li><span class="n">吉拉 12 年</span><span class="p">2,200</span></li><li><span class="n">大摩 12 年</span><span class="p">3,500</span></li></ul>
+<ul class="rows"><li><span class="n">1664 生啤酒</span></li><li><span class="n">1664 生啤<small>一柱</small></span></li><li><span class="n">康納斯黑啤酒</span></li><li><span class="n">百威啤酒</span></li><li><span class="n">百威金樽</span></li><li><span class="n">百威黑金</span></li><li><span class="n">雪山啤酒</span></li><li><span class="n">海尼根銀星</span></li><li><span class="n">18天</span></li><li><span class="n">清酒<small>一壺</small></span></li><li><span class="n">梅酒<small>一杯</small></span></li><li><span class="n">夏日密蘋果酒</span></li><li><span class="n">夏日海風</span></li><li><span class="n">白日夢</span></li><li><span class="n">野好</span></li><li><span class="n">白桃初雪</span></li><li><span class="n">頑皮豹</span></li><li><span class="n">白雪拾光</span></li><li><span class="n">吉拉 12 年</span></li><li><span class="n">大摩 12 年</span></li></ul>
 <p class="warn">禁止酒駕｜未滿18歲禁止飲酒｜飲酒過量，有害健康</p>
 </div>
 </div>
@@ -411,11 +410,12 @@ footer .warn{color:var(--straw);opacity:1}
     <div>
       <p class="ch">生蠔放題</p>
       <h2>深夜 21:30，<br>生蠔派對開始。</h2>
-      <p class="price"><b>599</b><span>元／人　90 分鐘吃到飽</span></p>
+      <p class="price"><b>90</b><span>分鐘吃到飽</span></p>
       <ul class="facts">
         <li><b>時間</b><span>週日～週四深夜，21:30 開吃</span></li>
         <li><b>吃法</b><span>生吃、蒸爐、下火鍋，自己來</span></li>
-        <li><b>生啤</b><span>＋299 元 90 分鐘暢飲；＋399 元暢飲到打烊</span></li>
+        <li><b>生啤</b><span>可以加購 90 分鐘暢飲，或暢飲到打烊</span></li>
+        <li><b>價格</b><span>請洽店家：<a href="tel:0967206776" style="color:inherit">0967-206-776</a></span></li>
         <li><b>訂位</b><span>限 21:30 後訂位的客人，先私訊或打電話</span></li>
       </ul>
       <div class="sauces" aria-label="18 種配料">
@@ -450,7 +450,7 @@ footer .warn{color:var(--straw);opacity:1}
         </div>
         <label>時段<select name="slot"><option>17:00～19:00</option><option>19:00～21:30</option><option>21:30 之後（生蠔放題）</option></select></label>
         <label class="check"><input type="checkbox" name="room">想訂包廂</label>
-        <label>想先說的事<textarea name="note" rows="2" placeholder="例：公司尾牙，預算一人 800，有一位不吃生食"></textarea></label>
+        <label>想先說的事<textarea name="note" rows="2" placeholder="例：公司尾牙，有一位不吃生食"></textarea></label>
         <div class="two">
           <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
           <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
@@ -467,9 +467,9 @@ footer .warn{color:var(--straw);opacity:1}
     <p class="ch">最新消息</p>
     <h2>店裡的公告</h2>
     <div class="news">
-      <article><time datetime="2026-12-18">2026<b>12/18</b></time><div><h3>生蠔放題 2.0</h3><p>599 元 90 分鐘，蒸爐、火鍋交給你自己 DIY，18 種醬料隨你配。</p></div></article>
+      <article><time datetime="2026-12-18">2026<b>12/18</b></time><div><h3>生蠔放題 2.0</h3><p>90 分鐘吃到飽，蒸爐、火鍋交給你自己 DIY，18 種醬料隨你配。</p></div></article>
       <article><time datetime="2026-12-13">2026<b>12/13</b></time><div><h3>尾牙、聖誕訂包廂</h3><p>私訊聚餐日期＋人數＋時段，店家幫你確認包廂空位與方案。</p></div></article>
-      <article><time datetime="2026-12-09">2026<b>12/09</b></time><div><h3>聖誕禮物一把抓</h3><p>聖誕期間單桌消費滿 3,000 元，可以挑戰一次：矇眼抓啤酒，抓多少送多少。</p></div></article>
+      <article><time datetime="2026-12-09">2026<b>12/09</b></time><div><h3>聖誕禮物一把抓</h3><p>聖誕期間單桌消費達指定金額，可以挑戰一次：矇眼抓啤酒，抓多少送多少。活動細節請洽店家。</p></div></article>
       <article><time datetime="2026-11-19">2026<b>11/19</b></time><div><h3>謝謝等生蠔的你</h3><p>第一次放題備貨不夠，之後會把備貨和開蠔流程做好，讓平常也點得到。</p></div></article>
     </div>
     </div>
@@ -487,7 +487,6 @@ footer .warn{color:var(--straw);opacity:1}
     </div>
     <div class="score">
       <div><b>4.9</b>Google 評分<br>（222 則，2026/12/24）</div>
-      <div><b>400–600</b>平均每人（元）</div>
       <div><b>17</b>則 Google 評論<br>提到「生蠔」</div>
     </div>
   </div>
@@ -501,9 +500,8 @@ footer .warn{color:var(--straw);opacity:1}
       <details><summary>「閦」怎麼念？</summary><p>念「ㄔㄨˋ」。</p></details>
       <details><summary>營業到幾點？哪天休息？</summary><p>每天 17:00 開到凌晨 01:00，各平台都沒有列公休日。連假與特殊假日以店家公告為準。</p></details>
       <details><summary>怎麼訂位？</summary><p>打 0967-206-776，或在 Instagram、Facebook 私訊店家。</p></details>
-      <details><summary>生蠔吃到飽怎麼算？</summary><p>一位 599 元、90 分鐘，週日到週四深夜 21:30 開始，只限 21:30 之後有訂位的客人。生啤暢飲另加 299 元（90 分鐘）或 399 元（到打烊）。</p></details>
+      <details><summary>生蠔吃到飽怎麼算？</summary><p>一次 90 分鐘，週日到週四深夜 21:30 開始，只限 21:30 之後有訂位的客人。生啤可以加購 90 分鐘暢飲或暢飲到打烊。價格請洽店家。</p></details>
       <details><summary>有包廂嗎？可以辦尾牙嗎？</summary><p>有獨立包廂，有廁所和 65 吋電視。私訊聚餐日期、人數和時段，店家會確認空位與方案。</p></details>
-      <details><summary>一個人大概吃多少？</summary><p>平均每人 400～600 元。</p></details>
       <details><summary>不喝酒、帶小孩可以嗎？</summary><p>可以。有無酒精飲料，像會變色的魔法藥水、奶蓋茶；對嬰兒小孩也很友善。</p></details>
       <details><summary>有外送嗎？好停車嗎？</summary><p>Uber Eats 有上架。停車方便，位置可以先問店家。</p></details>
     </div>

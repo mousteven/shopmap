@@ -116,12 +116,8 @@ section{padding:72px 0}
 .card img{width:100%;aspect-ratio:1;object-fit:cover;background:#e9e5d8}
 .card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
 .card h4{font-size:15.5px;line-height:1.4}
-.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.price .num{font-size:27px;line-height:1;color:var(--forest)}
-.price .num::before{content:"$";font-size:.62em;margin-right:1px}
-.price s{font:600 14px var(--num);color:#8f8d84}
-.price s::before{content:"$"}
-.price em{font-style:normal;font-size:11px;font-weight:700;color:var(--rust);border:1px solid currentColor;border-radius:5px;padding:0 5px}
+.askp{margin-top:10px;font-size:15px;color:var(--mute)}
+.askp a{white-space:nowrap;color:var(--ink);font-weight:700}
 .card p{font-size:13.5px;line-height:1.55;color:#56585a}
 .card.big{grid-column:span 2}
 .card.big img{aspect-ratio:16/10}
@@ -130,7 +126,6 @@ section{padding:72px 0}
 .rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #D8D1BF;font-size:16px}
 .rows .n{flex:1}
 .rows .n small{display:block;color:var(--mute);font-size:13px}
-.rows .price .num{font-size:24px}
 .note{margin-top:22px;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
 .shopbtn{margin-top:16px}
 
@@ -142,8 +137,8 @@ section{padding:72px 0}
 #rent .card{background:#26372A}
 #rent .card h4{color:#fff}
 #rent .card p{color:#bdbaae}
-#rent .price .num{color:var(--sun)}
-#rent .price s{color:#8f938a}
+#rent .askp{color:#c9c6b9}
+#rent .askp a{white-space:nowrap;color:#fff}
 .steps{list-style:none;counter-reset:s;display:grid;gap:10px;margin-top:22px}
 .steps li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;font-size:15.5px}
 .steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--sun);color:var(--ink);font:700 17px/26px var(--num);text-align:center}
@@ -339,21 +334,22 @@ footer a{color:#d6d3c6}
     <p class="ch"><i>03</i>商品</p>
     <h2>門市看得到的裝備</h2>
     <p class="lead">各分類的代表商品。完整品項、規格與下單，請到官網。</p>
+    <p class="askp">價格請洽店家：<a href="tel:0424637060">04-2463-7060</a></p>
     <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c0">帳篷天幕</a><a href="#c1">桌椅睡眠</a><a href="#c2">焚火料理</a><a href="#c3">照明電力</a></nav></div>
 
     <div class="cat" id="c0">
       <h3>帳篷・天幕<small>充氣帳／快開帳／客廳帳</small></h3>
       <div class="cards">
         <article class="card big"><img src="img/p335.jpg" alt="LUYOUQU 小木屋充氣帳 主帳模式" loading="lazy">
-          <div class="b"><h4>【01主帳模式】LUYOUQU 小木屋充氣帳</h4><p class="price"><span class="num">18,800</span></p><p>五分鐘快速搭設，輕量好收納，露營新手也能上手。含主帳、可拆式防水地布、電動無線充吸氣機。</p></div></article>
+          <div class="b"><h4>【01主帳模式】LUYOUQU 小木屋充氣帳</h4><p>五分鐘快速搭設，輕量好收納，露營新手也能上手。含主帳、可拆式防水地布、電動無線充吸氣機。</p></div></article>
         <article class="card"><img src="img/p338.jpg" alt="小木屋充氣帳 車宿模式" loading="lazy">
-          <div class="b"><h4>【02車宿模式】小木屋充氣帳</h4><p class="price"><span class="num">21,800</span><s>22,780</s></p><p>主帳＋全包式車尾罩＋防水地布，車尾直接變客廳。</p></div></article>
+          <div class="b"><h4>【02車宿模式】小木屋充氣帳</h4><p>主帳＋全包式車尾罩＋防水地布，車尾直接變客廳。</p></div></article>
         <article class="card"><img src="img/p160.jpg" alt="GT23 屋脊帳" loading="lazy">
-          <div class="b"><h4>【GT23】屋脊帳 快開帳</h4><p class="price"><span class="num">4,600</span></p><p>屋脊造型，五分鐘快速開帳。</p></div></article>
+          <div class="b"><h4>【GT23】屋脊帳 快開帳</h4><p>屋脊造型，五分鐘快速開帳。</p></div></article>
         <article class="card"><img src="img/p37.jpg" alt="黑膠客廳帳" loading="lazy">
-          <div class="b"><h4>黑膠客廳帳</h4><p class="price"><span class="num">3,990</span><s>5,600</s></p><p>黑膠塗層阻隔 98% 陽光，防水 5000mm，展開 308×308cm。</p></div></article>
+          <div class="b"><h4>黑膠客廳帳</h4><p>黑膠塗層阻隔 98% 陽光，防水 5000mm，展開 308×308cm。</p></div></article>
         <article class="card"><img src="img/p331.jpg" alt="8角快速帳" loading="lazy">
-          <div class="b"><h4>8角快速帳 野餐帳</h4><p class="price"><span class="num">2,580</span><s>3,280</s></p><p>約 4kg 輕量快搭，野餐、露營一頂搞定。</p></div></article>
+          <div class="b"><h4>8角快速帳 野餐帳</h4><p>約 4kg 輕量快搭，野餐、露營一頂搞定。</p></div></article>
       </div>
     </div>
 
@@ -361,15 +357,15 @@ footer a{color:#d6d3c6}
       <h3>桌椅・睡眠<small>露營桌／月亮椅／行軍床／床墊</small></h3>
       <div class="cards">
         <article class="card"><img src="img/p409.jpg" alt="慢活椅 360度高背月亮椅" loading="lazy">
-          <div class="b"><h4>慢活椅 360度高背月亮椅</h4><p class="price"><span class="num">2,680</span><s>2,980</s><em>預購價</em></p><p>360 度旋轉、鋁合金支架，附杯架與收納袋。</p></div></article>
+          <div class="b"><h4>慢活椅 360度高背月亮椅</h4><p>360 度旋轉、鋁合金支架，附杯架與收納袋。</p></div></article>
         <article class="card"><img src="img/p411.jpg" alt="戶外露營蛋捲桌" loading="lazy">
-          <div class="b"><h4>【小編嚴選】蛋捲桌</h4><p class="price"><span class="num">1,788</span><s>2,180</s></p><p>輕量鋁合金、120kg 高承重，收合後 71cm。</p></div></article>
+          <div class="b"><h4>【小編嚴選】蛋捲桌</h4><p>輕量鋁合金、120kg 高承重，收合後 71cm。</p></div></article>
         <article class="card"><img src="img/p416.jpg" alt="自動油壓折疊戰術桌" loading="lazy">
-          <div class="b"><h4>自動油壓折疊戰術桌</h4><p class="price"><span class="num">1,299</span><s>1,499</s></p><p>3 秒快速展開收合，高度六段可調（45–60cm）。</p></div></article>
+          <div class="b"><h4>自動油壓折疊戰術桌</h4><p>3 秒快速展開收合，高度六段可調（45–60cm）。</p></div></article>
         <article class="card"><img src="img/p371.jpg" alt="加寬行軍床" loading="lazy">
-          <div class="b"><h4>行軍床</h4><p class="price"><span class="num">2,380</span><s>2,980</s></p><p>190×80cm 加寬床面，高低床兩用，承重 120kg。</p></div></article>
+          <div class="b"><h4>行軍床</h4><p>190×80cm 加寬床面，高低床兩用，承重 120kg。</p></div></article>
         <article class="card"><img src="img/p395.jpg" alt="車宿充氣床墊" loading="lazy">
-          <div class="b"><h4>車宿充氣床墊</h4><p class="price"><span class="num">3,580</span><s>3,788</s></p><p>一面法蘭絨、一面涼感布，兩面都能睡，整件可機洗。</p></div></article>
+          <div class="b"><h4>車宿充氣床墊</h4><p>一面法蘭絨、一面涼感布，兩面都能睡，整件可機洗。</p></div></article>
       </div>
     </div>
 
@@ -377,14 +373,14 @@ footer a{color:#d6d3c6}
       <h3>焚火・料理・保暖<small>焚火台／荷蘭鍋／暖爐／爐具</small></h3>
       <div class="cards">
         <article class="card"><img src="img/p311.jpg" alt="全鋼板焚火台" loading="lazy">
-          <div class="b"><h4>焚火台 柴火爐</h4><p class="price"><span class="num">5,580</span></p><p>全鋼板打造，多孔設計進氣順暢、火力強。</p></div></article>
+          <div class="b"><h4>焚火台 柴火爐</h4><p>全鋼板打造，多孔設計進氣順暢、火力強。</p></div></article>
         <article class="card"><img src="img/p362.jpg" alt="BELMONT 8吋不鏽鋼荷蘭鍋" loading="lazy">
-          <div class="b"><h4>【BELMONT】8吋不鏽鋼荷蘭鍋3件組</h4><p class="price"><span class="num">3,490</span><s>5,980</s></p><p>日本製不鏽鋼，不需開鍋養鍋；約 2.87L，6～8 人份。</p></div></article>
+          <div class="b"><h4>【BELMONT】8吋不鏽鋼荷蘭鍋3件組</h4><p>日本製不鏽鋼，不需開鍋養鍋；約 2.87L，6～8 人份。</p></div></article>
         <article class="card"><img src="img/p90.jpg" alt="煤油暖爐" loading="lazy">
-          <div class="b"><h4>煤油暖爐</h4><p class="price"><span class="num">2,580</span></p><p>發熱量 2310 大卡，供暖約 4～9 坪。</p></div></article>
+          <div class="b"><h4>煤油暖爐</h4><p>發熱量 2310 大卡，供暖約 4～9 坪。</p></div></article>
       </div>
       <ul class="rows">
-        <li><span class="n">黑旋風飛碟折疊爐<small>分體式爐頭，防風猛火</small></span><span class="price"><span class="num">533</span><s>699</s></span></li>
+        <li><span class="n">黑旋風飛碟折疊爐<small>分體式爐頭，防風猛火</small></span></li>
       </ul>
     </div>
 
@@ -392,14 +388,14 @@ footer a{color:#d6d3c6}
       <h3>照明・電力<small>燈串／露營燈／行動電源</small></h3>
       <div class="cards">
         <article class="card"><img src="img/p31.jpg" alt="G40 燈串" loading="lazy">
-          <div class="b"><h4>g40 燈串</h4><p class="price"><span class="num">497</span><s>899</s></p><p>25 顆燈＋2 顆備用燈泡，總長約 7.6 公尺，IP44 防水。</p></div></article>
+          <div class="b"><h4>g40 燈串</h4><p>25 顆燈＋2 顆備用燈泡，總長約 7.6 公尺，IP44 防水。</p></div></article>
         <article class="card"><img src="img/p39.jpg" alt="w891 多功能工作燈" loading="lazy">
-          <div class="b"><h4>w891 LED 燈</h4><p class="price"><span class="num">399</span><s>1,227</s></p><p>Type-C 快充，超過 100 顆燈珠，黃白光可調。</p></div></article>
+          <div class="b"><h4>w891 LED 燈</h4><p>Type-C 快充，超過 100 顆燈珠，黃白光可調。</p></div></article>
         <article class="card"><img src="img/p264.jpg" alt="BLUETTI EB3A 行動電源站" loading="lazy">
-          <div class="b"><h4>【BLUETTI】EB3A 行動電源站</h4><p class="price"><span class="num">9,900</span><s>12,800</s></p><p>268Wh／600W，磷酸鋰電池，機身約 4.6kg。</p></div></article>
+          <div class="b"><h4>【BLUETTI】EB3A 行動電源站</h4><p>268Wh／600W，磷酸鋰電池，機身約 4.6kg。</p></div></article>
       </div>
     </div>
-    <p class="note">價格與庫存以官網及門市為準。</p>
+    <p class="note">庫存以官網及門市為準。</p>
     <a class="btn forest shopbtn" href="https://www.luyouqu.com.tw/" target="_blank" rel="noopener">到官網看全部商品 ›</a>
   </div>
 </section>
@@ -409,18 +405,19 @@ footer a{color:#d6d3c6}
     <p class="ch"><i>04</i>裝備出租</p>
     <h2>先租回去用一次，<br>再決定要不要買。</h2>
     <p class="lead">帳篷、車宿模組、桌椅寢具、照明娛樂都能租。每次三天，從取裝備那天開始算。</p>
+    <p class="askp">租金請洽店家：<a href="tel:0424637060">04-2463-7060</a></p>
     <div class="rentwrap">
       <div class="cards">
         <article class="card"><img src="img/r49.jpg" alt="出租用小木屋充氣帳" loading="lazy">
-          <div class="b"><h4>小木屋充氣帳－客廳模式<small style="display:block;font-size:12.5px;color:#a9a69a;font-weight:400">三天兩夜</small></h4><p class="price"><span class="num">1,800</span><s>2,500</s></p><p>主帳、第一代延伸天幕（無紗網）、營柱 3 支、工具包、帳外防水地布。</p></div></article>
+          <div class="b"><h4>小木屋充氣帳－客廳模式<small style="display:block;font-size:12.5px;color:#a9a69a;font-weight:400">三天兩夜</small></h4><p>主帳、第一代延伸天幕（無紗網）、營柱 3 支、工具包、帳外防水地布。</p></div></article>
         <article class="card"><img src="img/r347.jpg" alt="出租用 GT23 鈦黑膠快速帳篷" loading="lazy">
-          <div class="b"><h4>#GT23 鈦黑膠快速帳篷 家庭套裝<small style="display:block;font-size:12.5px;color:#a9a69a;font-weight:400">三天兩夜／次</small></h4><p class="price"><span class="num">1,700</span></p><p>一房一廳＋延伸天幕，防水係數 8000。</p></div></article>
+          <div class="b"><h4>#GT23 鈦黑膠快速帳篷 家庭套裝<small style="display:block;font-size:12.5px;color:#a9a69a;font-weight:400">三天兩夜／次</small></h4><p>一房一廳＋延伸天幕，防水係數 8000。</p></div></article>
         <article class="card"><img src="img/r289.jpg" alt="出租用 091 雙人快速帳篷" loading="lazy">
-          <div class="b"><h4>#091 雙人套組帳篷套裝</h4><p class="price"><span class="num">1,200</span></p><p>雙人首選的快速帳篷套組。</p></div></article>
+          <div class="b"><h4>#091 雙人套組帳篷套裝</h4><p>雙人首選的快速帳篷套組。</p></div></article>
       </div>
       <ol class="steps">
         <li><b>加官方 LINE @luyouqu</b>，私訊想租的日期，確認可以租就開預約單。</li>
-        <li>預約單開立後 <b>3 天內匯訂金</b>（含押金）50%，最低 NT$1,000，匯款後提供帳號後五碼對帳。</li>
+        <li>預約單開立後 <b>3 天內匯訂金</b>（含押金），匯款後提供帳號後五碼對帳。</li>
         <li>取裝備日 <b>七天前取消可全額退費</b>（手續費另計）；四到七天前退 50%；三天內恕不退費。</li>
         <li>帳篷、睡墊、睡袋禁止寵物入內。完整規則請看 <a href="https://www.luyouqu.com.tw/rules.html" target="_blank" rel="noopener" style="color:var(--sun2)">租借規則</a>。</li>
       </ol>
@@ -502,7 +499,7 @@ footer a{color:#d6d3c6}
     <h2>來之前先看</h2>
     <div class="faq">
       <details><summary>第一次露營，一定要買整套嗎？</summary><p>不用。帳篷、桌椅、寢具、照明都能先租，用過一次再決定要不要買。</p></details>
-      <details><summary>裝備怎麼租？</summary><p>先加官方 LINE @luyouqu，私訊想租的日期。確認可以租之後會開預約單，請在 3 天內匯訂金（含押金）50%，最低 NT$1,000。每次租期三天。</p></details>
+      <details><summary>裝備怎麼租？</summary><p>先加官方 LINE @luyouqu，私訊想租的日期。確認可以租之後會開預約單，請在 3 天內匯訂金（含押金），金額請洽店家。每次租期三天。</p></details>
       <details><summary>取消租借可以退費嗎？</summary><p>取裝備日七天前取消可全額退費（手續費另計），四到七天前退 50%，三天內恕不退費。</p></details>
       <details><summary>我的車能車宿嗎？</summary><p>可以帶車來門市實際試裝。電動車、SUV、MPV、小車、旅行車都有實測資料，來之前，先用上方的看貨單或 LINE 告訴我們車型。</p></details>
       <details><summary>官網買的可以來店拿嗎？</summary><p>官網下單可以選「來店取貨」，請加 LINE，方便快速核對訂單。</p></details>

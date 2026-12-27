@@ -117,8 +117,6 @@ section{padding:72px 0}
 .card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
 .card h4{font-size:16px;line-height:1.4}
 .card p{font-size:13.5px;line-height:1.55;color:#55617a}
-.price{font-size:12.5px;color:var(--mute);margin-top:auto}
-.price b{font-weight:600;color:var(--ink)}
 .tag{display:inline-block;font-size:11px;font-weight:700;color:var(--ink);background:var(--sun);border-radius:5px;padding:1px 6px;margin-right:5px;vertical-align:2px;white-space:nowrap}
 .rows{list-style:none;margin-top:10px}
 .rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #d3dae5;font-size:16px}
@@ -252,6 +250,7 @@ footer a{color:#dbe2ee}
   footer .cols{grid-template-columns:1.4fr 1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+.pnote{font-size:14px;color:var(--mute);margin-top:8px}.pnote a{color:inherit;font-weight:700}
 </style>
 </head>
 <body>
@@ -322,42 +321,43 @@ footer a{color:#dbe2ee}
   <div class="wrap">
     <p class="ch">商品</p>
     <h2>今天幫孩子挑哪件</h2>
-    <p class="lead">款式每季換，這裡放的是近期的款式和店內陳列。價格、尺寸、還有沒有貨，打電話問最準。</p>
+    <p class="lead">款式每季換，這裡放的是近期的款式和店內陳列。尺寸、還有沒有貨，打電話問最準。</p>
+    <p class="pnote">價格請洽店家：<a href="tel:0422992583">04-2299-2583</a></p>
     <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c0">秋冬新品</a><a href="#c1">女童</a><a href="#c2">男童・外套</a><a href="#c3">更多款式</a><a href="#c4">品牌</a><a href="#c5">年齡尺碼</a></nav></div>
     <div class="cat" id="c0"><h3>秋冬新品<small>新品實拍</small></h3>
       <div class="cards">
-        <article class="card"><figure><img src="img/sweat.jpg" alt="灰色假兩件單肩開叉大學 T" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>假兩件單肩微開叉大學 T</h4><p>單肩微開叉、假兩件層次，背面也有設計。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/plaid.jpg" alt="黑白格紋多層蛋糕長裙" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>格紋蛋糕長裙</h4><p>份量感剪裁，多層次蛋糕裙襬，垂墜度好。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/vest.jpg" alt="黑色針織外套搭牛仔短裙" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>溫控兩件式套</h4><p>背心加外套，忽冷忽熱的換季天可以分開穿。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/lacecoat.jpg" alt="粉色針織外套，下擺有蕾絲" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>宮廷風雕花蕾絲外套</h4><p>針織外套，下擺一圈雕花蕾絲。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/flora.jpg" alt="白底粉色小碎花波浪洋裝" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>雙層碎花波浪洋裝</h4><p>法式小碎花配星星拼布，裙擺雙層波浪。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/blouse.jpg" alt="米杏色蕾絲荷葉邊襯衫" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>米杏緹花蕾絲衫</h4><p>立體波點蕾絲拼荷葉邊，冬天當內搭露出領口。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
+        <article class="card"><figure><img src="img/sweat.jpg" alt="灰色假兩件單肩開叉大學 T" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>假兩件單肩微開叉大學 T</h4><p>單肩微開叉、假兩件層次，背面也有設計。</p></div></article>
+        <article class="card"><figure><img src="img/plaid.jpg" alt="黑白格紋多層蛋糕長裙" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>格紋蛋糕長裙</h4><p>份量感剪裁，多層次蛋糕裙襬，垂墜度好。</p></div></article>
+        <article class="card"><figure><img src="img/vest.jpg" alt="黑色針織外套搭牛仔短裙" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>溫控兩件式套</h4><p>背心加外套，忽冷忽熱的換季天可以分開穿。</p></div></article>
+        <article class="card"><figure><img src="img/lacecoat.jpg" alt="粉色針織外套，下擺有蕾絲" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>宮廷風雕花蕾絲外套</h4><p>針織外套，下擺一圈雕花蕾絲。</p></div></article>
+        <article class="card"><figure><img src="img/flora.jpg" alt="白底粉色小碎花波浪洋裝" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>雙層碎花波浪洋裝</h4><p>法式小碎花配星星拼布，裙擺雙層波浪。</p></div></article>
+        <article class="card"><figure><img src="img/blouse.jpg" alt="米杏色蕾絲荷葉邊襯衫" loading="lazy"></figure><div class="b"><h4><span class="tag">新品</span>米杏緹花蕾絲衫</h4><p>立體波點蕾絲拼荷葉邊，冬天當內搭露出領口。</p></div></article>
       </div>
     </div>
     <div class="cat" id="c1"><h3>女童<small>洋裝、裙子、上衣</small></h3>
       <div class="cards">
-        <article class="card"><figure><img src="img/dress.jpg" alt="白色紗裙洋裝和格紋洋裝" loading="lazy"></figure><div class="b"><h4>紗裙洋裝・格紋洋裝</h4><p>白色蕾絲紗裙、藍白格紋，出門、拍照都適合。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/tier.jpg" alt="黃綠拼色多層長裙配牛仔外套" loading="lazy"></figure><div class="b"><h4>拼色多層長裙</h4><p>白黃綠三層拼色，搭一件牛仔外套。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/denim.jpg" alt="牛仔吊帶裙" loading="lazy"></figure><div class="b"><h4>牛仔吊帶裙</h4><p>荷葉裙襬的牛仔吊帶裙，內搭白色泡泡袖。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/floral.jpg" alt="藍色小碎花圓領上衣配牛仔寬褲" loading="lazy"></figure><div class="b"><h4>小碎花圓領上衣</h4><p>藍色小碎花配娃娃領，下搭牛仔寬褲。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
+        <article class="card"><figure><img src="img/dress.jpg" alt="白色紗裙洋裝和格紋洋裝" loading="lazy"></figure><div class="b"><h4>紗裙洋裝・格紋洋裝</h4><p>白色蕾絲紗裙、藍白格紋，出門、拍照都適合。</p></div></article>
+        <article class="card"><figure><img src="img/tier.jpg" alt="黃綠拼色多層長裙配牛仔外套" loading="lazy"></figure><div class="b"><h4>拼色多層長裙</h4><p>白黃綠三層拼色，搭一件牛仔外套。</p></div></article>
+        <article class="card"><figure><img src="img/denim.jpg" alt="牛仔吊帶裙" loading="lazy"></figure><div class="b"><h4>牛仔吊帶裙</h4><p>荷葉裙襬的牛仔吊帶裙，內搭白色泡泡袖。</p></div></article>
+        <article class="card"><figure><img src="img/floral.jpg" alt="藍色小碎花圓領上衣配牛仔寬褲" loading="lazy"></figure><div class="b"><h4>小碎花圓領上衣</h4><p>藍色小碎花配娃娃領，下搭牛仔寬褲。</p></div></article>
       </div>
     </div>
     <div class="cat" id="c2"><h3>男童・外套<small>T 恤、短褲、外套</small></h3>
       <div class="cards">
-        <article class="card"><figure><img src="img/puma.jpg" alt="深藍色 PUMA 大 logo T 恤" loading="lazy"></figure><div class="b"><h4>PUMA 印花 T 恤</h4><p>店內陳列的 PUMA 大 logo 款，男女都能穿。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/checker.jpg" alt="白色熊熊 T 恤配黑白棋盤格短褲" loading="lazy"></figure><div class="b"><h4>棋盤格短褲套</h4><p>黑白棋盤格短褲配印花 T，夏天整套穿。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/boys.jpg" alt="一整排男童上衣和短褲" loading="lazy"></figure><div class="b"><h4>男童上衣・短褲</h4><p>運動風、卡通印花、撞色拼接都有。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
-        <article class="card"><figure><img src="img/jacket.jpg" alt="牛仔外套和白色蕾絲上衣" loading="lazy"></figure><div class="b"><h4>牛仔外套</h4><p>一年四季都用得到的牛仔外套。</p><p class="price">價格｜<b>請洽店家</b></p></div></article>
+        <article class="card"><figure><img src="img/puma.jpg" alt="深藍色 PUMA 大 logo T 恤" loading="lazy"></figure><div class="b"><h4>PUMA 印花 T 恤</h4><p>店內陳列的 PUMA 大 logo 款，男女都能穿。</p></div></article>
+        <article class="card"><figure><img src="img/checker.jpg" alt="白色熊熊 T 恤配黑白棋盤格短褲" loading="lazy"></figure><div class="b"><h4>棋盤格短褲套</h4><p>黑白棋盤格短褲配印花 T，夏天整套穿。</p></div></article>
+        <article class="card"><figure><img src="img/boys.jpg" alt="一整排男童上衣和短褲" loading="lazy"></figure><div class="b"><h4>男童上衣・短褲</h4><p>運動風、卡通印花、撞色拼接都有。</p></div></article>
+        <article class="card"><figure><img src="img/jacket.jpg" alt="牛仔外套和白色蕾絲上衣" loading="lazy"></figure><div class="b"><h4>牛仔外套</h4><p>一年四季都用得到的牛仔外套。</p></div></article>
       </div>
     </div>
     <div class="cat" id="c3"><h3>更多款式<small>其他款式，沒有照片</small></h3>
       <ul class="rows">
-        <li><span class="n">FAIRYWORLD 韓系蝴蝶結滑板運動裙褲套組<small>運動科技面料、透氣彈力（2025/10）</small></span><span class="p">價格請洽店家</span></li>
-        <li><span class="n">FAIRYWORLD 赫本風繡花牛仔背心套<small>柔綿牛仔、繡花打褶設計</small></span><span class="p">價格請洽店家</span></li>
-        <li><span class="n">FAIRYWORLD 奶茶蕾絲領氣質系穿搭<small>實拍模特兒 139.5 cm／30.5 kg（2025/11）</small></span><span class="p">價格請洽店家</span></li>
-        <li><span class="n">貓耳帽 T<small>冬季新品</small></span><span class="p">價格請洽店家</span></li>
-        <li><span class="n">韓系波點純色精梳彈力棉七分打底褲<small>一組 2 件、高彈防走光（2023/05）</small></span><span class="p">價格請洽店家</span></li>
-        <li><span class="n">親子裝<small>也有親子裝</small></span><span class="p">價格請洽店家</span></li>
+        <li><span class="n">FAIRYWORLD 韓系蝴蝶結滑板運動裙褲套組<small>運動科技面料、透氣彈力（2025/10）</small></span></li>
+        <li><span class="n">FAIRYWORLD 赫本風繡花牛仔背心套<small>柔綿牛仔、繡花打褶設計</small></span></li>
+        <li><span class="n">FAIRYWORLD 奶茶蕾絲領氣質系穿搭<small>實拍模特兒 139.5 cm／30.5 kg（2025/11）</small></span></li>
+        <li><span class="n">貓耳帽 T<small>冬季新品</small></span></li>
+        <li><span class="n">韓系波點純色精梳彈力棉七分打底褲<small>一組 2 件、高彈防走光（2023/05）</small></span></li>
+        <li><span class="n">親子裝<small>也有親子裝</small></span></li>
         <li><span class="n">學校運動服<small>大鵬國小附設幼兒園曾公告到本店套量購買，品項依學校最新公告</small></span><span class="p">來店前先電話確認</span></li>
       </ul>
     </div>

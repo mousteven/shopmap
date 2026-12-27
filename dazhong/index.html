@@ -102,7 +102,7 @@ section{padding:72px 0}
 .album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(0,0,0,.55);padding:2px 9px;border-radius:99px}
 .hint{font-size:13px;color:var(--mute);margin-top:8px}
 
-/* 商品價目 */
+/* 商品 */
 #goods{background:#fff}
 .catbar{position:sticky;top:45px;z-index:6;background:#FFFFFF;margin:26px -20px 0;border-bottom:1px solid var(--line)}
 .cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
@@ -120,15 +120,13 @@ section{padding:72px 0}
 .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .card .b{padding:12px 14px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
 .card h4{font-size:19px;line-height:1.35;display:flex;justify-content:space-between;gap:6px;align-items:baseline}
-.card h4 .num{font-size:24px;color:var(--red);line-height:1;white-space:nowrap}
 .card p{font-size:14px;line-height:1.6;color:#5a5b5f}
 .rows{list-style:none;margin-top:10px}
 .rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #DCD3C3;font-size:16px}
 .rows .n{flex:1}
 .rows .n small{color:var(--mute);font-size:13px;margin-left:6px}
-.rows .p{font:800 21px var(--num);color:var(--ink);white-space:nowrap}
-.rows .p.up::after{content:"起";font:500 12px var(--sans);color:var(--mute);margin-left:2px}
-.rows .p.tbd,.rows .p.ask{font:700 14px var(--sans);color:var(--mute)}
+.askp{margin-top:10px;font-size:15px;color:var(--mute)}
+.askp a{white-space:nowrap;color:var(--ink);font-weight:700}
 .ez{font-size:11px;font-weight:700;color:var(--blue);background:#E6ECFA;border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap}
 .ez.used{color:#8a4b00;background:#FFF0D1}
 
@@ -273,7 +271,7 @@ footer a{color:#dfe2ee}
   </div>
 </header>
 <div class="tabbar">
-  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">故事</a><a href="#goods">商品價目</a><a href="#repair">維修</a><a href="#ask">詢價預訂</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">故事</a><a href="#goods">商品</a><a href="#repair">維修</a><a href="#ask">詢價預訂</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
   <button class="more" id="more" aria-label="看更多章節">›</button>
 </div>
 
@@ -293,7 +291,7 @@ footer a{color:#dfe2ee}
     <p class="sub">Switch 2、PS5、Xbox 主機，全新與二手遊戲片、周邊、點數卡，還有四驅車、模型和遊戲王卡。</p>
     <div class="cta">
       <a class="btn sun" href="tel:0424227167">打電話問現貨</a>
-      <a class="btn ghost" href="#goods">看商品價目</a>
+      <a class="btn ghost" href="#goods">看商品</a>
     </div>
     <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">週三～週日 12:00–22:00</span><a href="#visit">營業時間</a></p>
   </div>
@@ -325,27 +323,28 @@ footer a{color:#dfe2ee}
   </div>
 </section>
 
-<section id="goods" data-ch="商品價目">
+<section id="goods" data-ch="商品">
   <div class="wrap">
-    <p class="ch"><i>03</i>商品與價目</p>
+    <p class="ch"><i>03</i>商品</p>
     <h2>今天想帶哪一片回家？</h2>
-    <p class="lead">以下是 2026/12/27 的標價，挑部分商品列出。標「門市價」的是來店購買的價格。</p>
+    <p class="lead">以下挑部分商品列出，實際品項以門市現貨為準。</p>
+    <p class="askp">價格請洽店家：<a href="tel:0424227167">04-2422-7167</a></p>
     <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c0">全新主機</a><a href="#c1">二手主機</a><a href="#c2">遊戲片</a><a href="#c3">周邊配件</a><a href="#c4">點數卡</a><a href="#c5">模型・玩具・卡牌</a></nav></div>
 
     <div class="cat" id="c0">
       <h3>全新主機<small>台灣公司貨・保固一年</small></h3>
       <p class="fit"><b>適合</b>要買新主機、想先到店裡問清楚差在哪的人。</p>
       <ul class="rows">
-        <li><span class="n">Nintendo Switch 2 主機<small>不含遊戲</small><span class="ez">門市價</span></span><span class="p">15,180</span></li>
-        <li><span class="n">Switch 2《瑪利歐賽車 世界》同捆組<span class="ez">門市價</span></span><span class="p">16,580</span></li>
-        <li><span class="n">Switch 2 同捆組＋周邊組<small>收納包、保護貼</small><span class="ez">門市價</span></span><span class="p">16,680</span></li>
-        <li><span class="n">Switch 2 薩爾達傳說 40 週年紀念版特仕機<span class="ez">門市價</span></span><span class="p">17,500</span></li>
-        <li><span class="n">Nintendo Switch OLED 基本主機組<span class="ez">門市價</span></span><span class="p">10,200</span></li>
-        <li><span class="n">Switch OLED 主機＋遊戲＋周邊組合包<small>熱門遊戲任選 1 片</small><span class="ez">門市價</span></span><span class="p">11,800</span></li>
-        <li><span class="n">PS5 薄型 Slim 數位版<span class="ez">門市價</span></span><span class="p">27,900</span></li>
-        <li><span class="n">PS5 薄型 Slim 光碟版<span class="ez">門市價</span></span><span class="p">30,900</span></li>
-        <li><span class="n">PS5 Pro 主機</span><span class="p tbd">待確認</span></li>
-        <li><span class="n">Xbox Series X／Series S 主機</span><span class="p tbd">待確認</span></li>
+        <li><span class="n">Nintendo Switch 2 主機<small>不含遊戲</small></span></li>
+        <li><span class="n">Switch 2《瑪利歐賽車 世界》同捆組</span></li>
+        <li><span class="n">Switch 2 同捆組＋周邊組<small>收納包、保護貼</small></span></li>
+        <li><span class="n">Switch 2 薩爾達傳說 40 週年紀念版特仕機</span></li>
+        <li><span class="n">Nintendo Switch OLED 基本主機組</span></li>
+        <li><span class="n">Switch OLED 主機＋遊戲＋周邊組合包<small>熱門遊戲任選 1 片</small></span></li>
+        <li><span class="n">PS5 薄型 Slim 數位版</span></li>
+        <li><span class="n">PS5 薄型 Slim 光碟版</span></li>
+        <li><span class="n">PS5 Pro 主機</span></li>
+        <li><span class="n">Xbox Series X／Series S 主機</span></li>
       </ul>
     </div>
 
@@ -353,8 +352,8 @@ footer a{color:#dfe2ee}
       <h3>二手主機</h3>
       <p class="fit"><b>適合</b>預算有限，或想補一台舊主機玩以前的片。二手機數量少，先打電話問有沒有貨。</p>
       <ul class="rows">
-        <li><span class="n">PS4 Pro 7218 型 1TB 黑色<span class="ez used">二手</span><span class="ez">門市價</span></span><span class="p">6,900</span></li>
-        <li><span class="n">Switch 2、Switch OLED、PS5、Xbox 等二手機<span class="ez used">二手</span></span><span class="p tbd">待確認</span></li>
+        <li><span class="n">PS4 Pro 7218 型 1TB 黑色<span class="ez used">二手</span></span></li>
+        <li><span class="n">Switch 2、Switch OLED、PS5、Xbox 等二手機<span class="ez used">二手</span></span></li>
       </ul>
     </div>
 
@@ -366,26 +365,26 @@ footer a{color:#dfe2ee}
       </div>
       <h4 class="sub">預購中</h4>
       <ul class="rows">
-        <li><span class="n">PS5 極限競速：地平線 6<small>2027/1/26 發售</small></span><span class="p">1,990</span></li>
-        <li><span class="n">Switch 2 密特羅德 絕境嗜生<small>2027/1/28 發售</small></span><span class="p">2,080</span></li>
-        <li><span class="n">Switch 2 薩爾達無雙 災厄啟示錄 豪華版<small>2027/2/25 發售</small></span><span class="p">2,080</span></li>
-        <li><span class="n">Switch 2 星之卡比 躍然世界<small>2027 春季發售</small></span><span class="p">2,280</span></li>
-        <li><span class="n">PS5 戰神：勞菲<small>2027/5/20 發售</small></span><span class="p">2,080</span></li>
+        <li><span class="n">PS5 極限競速：地平線 6<small>2027/1/26 發售</small></span></li>
+        <li><span class="n">Switch 2 密特羅德 絕境嗜生<small>2027/1/28 發售</small></span></li>
+        <li><span class="n">Switch 2 薩爾達無雙 災厄啟示錄 豪華版<small>2027/2/25 發售</small></span></li>
+        <li><span class="n">Switch 2 星之卡比 躍然世界<small>2027 春季發售</small></span></li>
+        <li><span class="n">PS5 戰神：勞菲<small>2027/5/20 發售</small></span></li>
       </ul>
       <h4 class="sub">全新</h4>
       <ul class="rows">
-        <li><span class="n">Switch 2 快打旋風 6 Years 1-2 Fighters Edition</span><span class="p">1,250</span></li>
-        <li><span class="n">PS5 哥吉拉 怪獸大亂鬥 重製版</span><span class="p">1,350</span></li>
-        <li><span class="n">Switch 當個創世神 我的世界：地下城 2</span><span class="p">850</span></li>
-        <li><span class="n">PS5 魔戒：咕嚕<small>全新未拆</small></span><span class="p">980</span></li>
+        <li><span class="n">Switch 2 快打旋風 6 Years 1-2 Fighters Edition</span></li>
+        <li><span class="n">PS5 哥吉拉 怪獸大亂鬥 重製版</span></li>
+        <li><span class="n">Switch 當個創世神 我的世界：地下城 2</span></li>
+        <li><span class="n">PS5 魔戒：咕嚕<small>全新未拆</small></span></li>
       </ul>
       <h4 class="sub">二手</h4>
       <ul class="rows">
-        <li><span class="n">Switch 節奏天國 奇蹟之星<span class="ez used">二手</span></span><span class="p">1,150</span></li>
-        <li><span class="n">Switch 牧場物語 Welcome！美麗人生<span class="ez used">二手</span></span><span class="p">550</span></li>
-        <li><span class="n">Switch 音速小子 索尼克 起源 PLUS<span class="ez used">二手</span></span><span class="p">450</span></li>
-        <li><span class="n">PS4 煮過頭 2<small>光碟約 9 成 8 新</small><span class="ez used">二手</span></span><span class="p">590</span></li>
-        <li><span class="n">PS4 戰場女武神 4<small>光碟約 9 成 8 新</small><span class="ez used">二手</span></span><span class="p">290</span></li>
+        <li><span class="n">Switch 節奏天國 奇蹟之星<span class="ez used">二手</span></span></li>
+        <li><span class="n">Switch 牧場物語 Welcome！美麗人生<span class="ez used">二手</span></span></li>
+        <li><span class="n">Switch 音速小子 索尼克 起源 PLUS<span class="ez used">二手</span></span></li>
+        <li><span class="n">PS4 煮過頭 2<small>光碟約 9 成 8 新</small><span class="ez used">二手</span></span></li>
+        <li><span class="n">PS4 戰場女武神 4<small>光碟約 9 成 8 新</small><span class="ez used">二手</span></span></li>
       </ul>
     </div>
 
@@ -393,24 +392,24 @@ footer a{color:#dfe2ee}
       <h3>周邊配件</h3>
       <p class="fit"><b>適合</b>新主機到手、想補充電座、散熱、收納的人。</p>
       <ul class="rows">
-        <li><span class="n">Switch 2 Joy-Con 2 四充座<small>磁吸充電</small></span><span class="p">390</span></li>
-        <li><span class="n">Switch 2 底座散熱風扇<small>附 USB 擴充埠</small></span><span class="p">490</span></li>
-        <li><span class="n">Switch 2 AC 變壓器 60W<small>Type-C 1.5m</small></span><span class="p">560</span></li>
-        <li><span class="n">Switch 2 透明 Joy-Con 收納盒<small>6 卡帶槽</small></span><span class="p">199</span></li>
-        <li><span class="n">PS5 DualSense 無線控制器 經典藍特別版</span><span class="p">2,790</span></li>
-        <li><span class="n">Switch 2 薩爾達傳說 時之笛 無線連發手把</span><span class="p">1,890</span></li>
+        <li><span class="n">Switch 2 Joy-Con 2 四充座<small>磁吸充電</small></span></li>
+        <li><span class="n">Switch 2 底座散熱風扇<small>附 USB 擴充埠</small></span></li>
+        <li><span class="n">Switch 2 AC 變壓器 60W<small>Type-C 1.5m</small></span></li>
+        <li><span class="n">Switch 2 透明 Joy-Con 收納盒<small>6 卡帶槽</small></span></li>
+        <li><span class="n">PS5 DualSense 無線控制器 經典藍特別版</span></li>
+        <li><span class="n">Switch 2 薩爾達傳說 時之笛 無線連發手把</span></li>
       </ul>
     </div>
 
     <div class="cat" id="c4">
       <h3>點數卡</h3>
       <ul class="rows">
-        <li><span class="n">PSN 台灣帳號 預付卡 500 點</span><span class="p">500</span></li>
-        <li><span class="n">PSN 台灣帳號 預付卡 1000 點</span><span class="p">1,000</span></li>
-        <li><span class="n">PSN 台灣帳號 預付卡 2000 點</span><span class="p">2,000</span></li>
-        <li><span class="n">Nintendo eShop 日本帳號 3000 點</span><span class="p">990</span></li>
-        <li><span class="n">Nintendo eShop 日本帳號 5000 點</span><span class="p">1,530</span></li>
-        <li><span class="n">MyCard 點數<small>全部面額</small></span><span class="p ask">95 折</span></li>
+        <li><span class="n">PSN 台灣帳號 預付卡 500 點</span></li>
+        <li><span class="n">PSN 台灣帳號 預付卡 1000 點</span></li>
+        <li><span class="n">PSN 台灣帳號 預付卡 2000 點</span></li>
+        <li><span class="n">Nintendo eShop 日本帳號 3000 點</span></li>
+        <li><span class="n">Nintendo eShop 日本帳號 5000 點</span></li>
+        <li><span class="n">MyCard 點數<small>全部面額</small></span></li>
       </ul>
     </div>
 
@@ -421,16 +420,16 @@ footer a{color:#dfe2ee}
           <div class="b"><h4><span>四驅車、鋼彈模型、遊戲王卡</span></h4><p>招牌上就寫著「模型專賣」，四驅車和模型盒堆滿一整面櫃子。</p></div></article>
       </div>
       <ul class="rows">
-        <li><span class="n">田宮 四驅車 勝利者 皇帝號</span><span class="p">450</span></li>
-        <li><span class="n">田宮 四驅車 Manta Ray Mk.II</span><span class="p">790</span></li>
-        <li><span class="n">BANDAI HG 1/144 丘貝雷 Mk-II</span><span class="p">520</span></li>
-        <li><span class="n">寶可夢 極巨腕帶</span><span class="p">495</span></li>
-        <li><span class="n">遊戲王 補充包 一盒<small>30 包・公司貨</small></span><span class="p">1,500</span></li>
-        <li><span class="n">遊戲王 決鬥包 一盒<small>15 包・公司貨</small></span><span class="p">750</span></li>
-        <li><span class="n">遊戲王 STRUCTURE DECK<small>全新未拆</small></span><span class="p">400</span></li>
+        <li><span class="n">田宮 四驅車 勝利者 皇帝號</span></li>
+        <li><span class="n">田宮 四驅車 Manta Ray Mk.II</span></li>
+        <li><span class="n">BANDAI HG 1/144 丘貝雷 Mk-II</span></li>
+        <li><span class="n">寶可夢 極巨腕帶</span></li>
+        <li><span class="n">遊戲王 補充包 一盒<small>30 包・公司貨</small></span></li>
+        <li><span class="n">遊戲王 決鬥包 一盒<small>15 包・公司貨</small></span></li>
+        <li><span class="n">遊戲王 STRUCTURE DECK<small>全新未拆</small></span></li>
       </ul>
     </div>
-    <p class="note">價格與庫存以門市為準。熱門商品變動快，來店前先打 <a href="tel:0424227167">04-2422-7167</a> 問有沒有現貨。</p>
+    <p class="note">庫存以門市為準。熱門商品變動快，來店前先打 <a href="tel:0424227167">04-2422-7167</a> 問有沒有現貨。</p>
   </div>
 </section>
 
@@ -439,6 +438,7 @@ footer a{color:#dfe2ee}
     <p class="ch"><i>04</i>主機與手把維修</p>
     <h2>壞了先別丟，<br>拿來給我們看看。</h2>
     <p class="lead">檢測後報價再修理，也可以加大或更換硬碟。</p>
+    <p class="askp">維修價格請洽店家：<a href="tel:0424227167">04-2422-7167</a></p>
     <div class="fix">
       <div class="box">
         <h3>常見狀況</h3>
@@ -457,17 +457,16 @@ footer a{color:#dfe2ee}
         </ol>
       </div>
       <div class="box">
-        <h3>維修價目</h3>
+        <h3>維修項目</h3>
         <ul class="rows" style="columns:1">
-          <li><span class="n">主機、手把一般維修</span><span class="p ask">檢測後報價</span></li>
-          <li><span class="n">PS4 自動退片<small>約 1–3 個工作天</small></span><span class="p">800</span></li>
-          <li><span class="n">Joy-Con 原廠類比搖桿更換</span><span class="p">400</span></li>
-          <li><span class="n">Joy-Con 原廠側邊 SL／SR 排線更換</span><span class="p">400</span></li>
-          <li><span class="n">硬碟加大或更換</span><span class="p tbd">待確認</span></li>
+          <li><span class="n">主機、手把一般維修</span></li>
+          <li><span class="n">PS4 自動退片<small>約 1–3 個工作天</small></span></li>
+          <li><span class="n">Joy-Con 原廠類比搖桿更換</span></li>
+          <li><span class="n">Joy-Con 原廠側邊 SL／SR 排線更換</span></li>
+          <li><span class="n">硬碟加大或更換</span></li>
         </ul>
       </div>
     </div>
-    <p class="note">維修價格依實際狀況，以門市檢測報價為準。</p>
   </div>
 </section>
 
@@ -545,11 +544,11 @@ footer a{color:#dfe2ee}
     <h2>來之前先看</h2>
     <div class="faq">
       <details><summary>要怎麼確認有沒有現貨？</summary><p>購買前請先確認有沒有現貨：打 04-2422-7167，或到 Facebook 粉專私訊。</p></details>
-      <details><summary>來店買跟網路下標價格一樣嗎？</summary><p>不一定。主機分「門市價」和「網拍下標價」，來店購買用門市價。其他商品價格與庫存以門市為準。</p></details>
+      <details><summary>來店買跟網路下標價格一樣嗎？</summary><p>不一定，門市和網路賣場的價格分開計算。來店購買前，先打電話問門市最準。</p></details>
       <details><summary>新遊戲可以預購嗎？</summary><p>可以。告訴我們商品名稱、留下聯絡方式就能預購，到貨當天通知你。預購特典限量時，依下訂順序分配。</p></details>
       <details><summary>主機有保固嗎？</summary><p>全新主機是台灣公司貨，享一年保固（PS5 需上網註冊）。</p></details>
       <details><summary>主機或手把壞了可以修嗎？</summary><p>可以。帶到門市檢測後報價，同意再修，約 2–10 個工作天。</p></details>
-      <details><summary>有收購二手主機嗎？</summary><p>收購的機種、條件與價格待確認，帶主機來之前請先打電話問。</p></details>
+      <details><summary>有收購二手主機嗎？</summary><p>收購的機種與條件請洽門市，帶主機來之前請先打電話問。</p></details>
       <details><summary>遊戲片拆封後可以退換嗎？</summary><p>遊戲軟體屬於著作權商品，拆封後就視同購買，無法退換貨。</p></details>
       <details><summary>可以刷卡嗎？</summary><p>門市付款方式待確認，結帳前可以先打電話問。</p></details>
     </div>
@@ -598,7 +597,7 @@ footer a{color:#dfe2ee}
       <div><h4>電話</h4><a href="tel:0424227167">04-2422-7167</a><br><h4 style="margin-top:12px">Facebook</h4><a href="https://www.facebook.com/people/%E5%8F%B0%E4%B8%AD%E5%A4%A7%E7%9C%BE%E9%9B%BB%E7%8E%A9%E5%A4%A7%E7%9C%BE%E7%8E%A9%E5%85%B7%E5%BA%97/100057253339604/" target="_blank" rel="noopener">台中大眾電玩／大眾玩具店</a></div>
       <div><h4>網路賣場</h4><a href="https://www.ruten.com.tw/store/afd533/" target="_blank" rel="noopener">露天市集</a><br><a href="https://tw.bid.yahoo.com/booth/Y1287009618" target="_blank" rel="noopener">Yahoo 拍賣</a><br><a href="https://shopee.tw/afd24227167" target="_blank" rel="noopener">蝦皮購物</a></div>
     </div>
-    <p class="credit">Nintendo Switch、PlayStation、Xbox 等名稱為各公司的商標。價格與庫存以門市為準。<br>
+    <p class="credit">Nintendo Switch、PlayStation、Xbox 等名稱為各公司的商標。庫存以門市為準。<br>
     網頁製作：台灣店家地圖 SHOP MAP</p>
   </div>
 </footer>
