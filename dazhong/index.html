@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>台中大眾電玩｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="台中北屯昌平路的電視遊樂器專賣店。Switch 2、PS5、Xbox 主機，全新與二手遊戲片、周邊、點數卡、模型玩具，還有主機與手把維修。">
+<meta name="theme-color" content="#141A33">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"台中大眾電玩","telephone":"+886-4-2422-7167","address":{"@type":"PostalAddress","streetAddress":"昌平路二段69號","addressLocality":"北屯區","addressRegion":"台中市","addressCountry":"TW"},"openingHours":"We-Su 12:00-22:00"}</script>
+<style>
+:root{--ink:#141A33;--sun:#FFC928;--sun2:#FFE38A;--red:#E23B2E;--blue:#2350B8;--paper:#FFFBF0;--line:#EADFC4;--mute:#6B6656;--text:#24262E;
+  --head:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;--num:'Archivo','Noto Sans TC',sans-serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:900;line-height:1.3;letter-spacing:.02em}
+h2{font-size:clamp(28px,6.8vw,44px);color:var(--ink)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--num);font-weight:800;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.src{font-size:12.5px;color:var(--mute);margin-top:10px}
+figure{position:relative}
+
+.demo{background:#0c0f1e;color:#e6e1d2;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.demo a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:40px;height:40px;border-radius:9px;background:var(--sun);border:2.5px solid var(--ink);display:grid;place-items:center;font:900 15px/1 var(--head);color:var(--red);letter-spacing:0;box-shadow:3px 3px 0 var(--ink)}
+.brand b{font:900 19px var(--head);letter-spacing:.08em}
+.brand small{display:block;font:700 10.5px var(--num);letter-spacing:.22em;color:var(--mute)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--text)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--red);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(255,251,240,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:700;color:#6c6a66;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--red);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--red);margin-bottom:12px;letter-spacing:.08em}
+.ch i{font:800 14px var(--num);font-style:normal;background:var(--ink);color:var(--sun);border-radius:6px;padding:1px 8px}
+.ch::after{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 12px);opacity:.4}
+.lead{font-size:17px;max-width:36em;margin-top:12px;color:#45464a}
+.note{font-size:13.5px;color:var(--mute);margin-top:16px;padding:10px 14px;border-radius:10px;background:var(--paper);border:1px dashed #D9CBA6}
+
+/* 首屏輪播 */
+.hero{padding:0;background:var(--ink);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:48svh;min-height:300px;max-height:580px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(0,0,0,.55);padding:3px 10px;border-radius:99px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--sun)}
+.arrow{display:none}
+.heroText{padding:24px 0 34px}
+.heroText .k{font-size:14px;letter-spacing:.12em;color:var(--sun)}
+.heroText h1{font-size:clamp(31px,8.2vw,62px);margin-top:6px;line-height:1.3}
+.heroText h1 em{font-style:normal;color:var(--sun)}
+.heroText .sub{margin-top:12px;font-size:16px;opacity:.92;max-width:31em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.sun{background:var(--sun);color:var(--ink);box-shadow:0 3px 0 #C99A0A}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:#cfd3e4}
+
+/* 故事 */
+.story{display:grid;gap:30px}
+.motto{font:900 clamp(21px,5vw,28px)/1.6 var(--head);margin-top:16px;color:var(--ink)}
+.motto small{display:block;font:500 14px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.tl{list-style:none;position:relative;margin-top:8px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 22px 32px}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:4px;background:var(--sun);border:3px solid var(--ink)}
+.tl li:last-child{padding-bottom:0}
+.tl b{display:block;font:800 13px var(--num);letter-spacing:.12em;color:var(--red)}
+.tl h3{font-size:20px;margin:2px 0 4px}
+.tl p{font-size:15.5px;color:#4d4e52}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 72%;scroll-snap-align:start;border-radius:14px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(0,0,0,.55);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 商品價目 */
+#goods{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#FFFFFF;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:700;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--paper);color:#4d4e52}
+.cats a.on{background:var(--ink);color:var(--sun)}
+.cat{padding-top:34px;scroll-margin-top:110px}
+.cat h3{font-size:24px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.cat h4.sub{font:900 16px var(--head);margin-top:18px;color:var(--blue);letter-spacing:.06em}
+.fit{margin-top:6px;font-size:15px;color:#4d4e52}
+.fit b{display:inline-block;font-size:12px;font-weight:700;color:var(--blue);border:1px solid currentColor;border-radius:6px;padding:0 6px;margin-right:6px;vertical-align:1px}
+.cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+.card{border-radius:14px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column;border:1px solid var(--line)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card .b{padding:12px 14px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h4{font-size:19px;line-height:1.35;display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+.card h4 .num{font-size:24px;color:var(--red);line-height:1;white-space:nowrap}
+.card p{font-size:14px;line-height:1.6;color:#5a5b5f}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #DCD3C3;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{color:var(--mute);font-size:13px;margin-left:6px}
+.rows .p{font:800 21px var(--num);color:var(--ink);white-space:nowrap}
+.rows .p.up::after{content:"起";font:500 12px var(--sans);color:var(--mute);margin-left:2px}
+.rows .p.tbd,.rows .p.ask{font:700 14px var(--sans);color:var(--mute)}
+.ez{font-size:11px;font-weight:700;color:var(--blue);background:#E6ECFA;border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap}
+.ez.used{color:#8a4b00;background:#FFF0D1}
+
+/* 維修 */
+.fix{display:grid;gap:14px;margin-top:24px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.box h3{font-size:19px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:14px;font-weight:700;background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:4px 12px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:10px;margin-top:10px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:10px;font-size:15.5px}
+.steps li::before{content:counter(s);font:800 15px/30px var(--num);text-align:center;width:30px;height:30px;border-radius:8px;background:var(--ink);color:var(--sun)}
+
+/* 詢價 */
+#ask{background:var(--ink);color:#e6e8f0}
+#ask h2{color:#fff}
+#ask .lead{color:#c9cde0}
+.ways3{display:grid;gap:10px;margin-top:24px}
+.way{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;text-decoration:none}
+.way i{font:800 20px var(--num);font-style:normal;color:var(--sun);width:28px;text-align:center}
+.way b{display:block;color:#fff}
+.way span{font-size:13.5px;color:#b8bdd2}
+.way em{font-style:normal;font-size:14px;color:var(--sun);white-space:nowrap}
+.order{margin-top:22px;background:var(--paper);color:var(--text);border-radius:18px;padding:22px;border:3px solid var(--sun)}
+.order h3{font-size:22px;color:var(--ink)}
+.order form{display:grid;gap:12px;margin-top:14px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:700}
+.order input,.order select,.order textarea{font:16px var(--sans);padding:11px 12px;border:1px solid #d6cdb4;border-radius:10px;background:#fff;width:100%;color:var(--text)}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .msg{display:none;background:#FFF3C4;border-radius:12px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time{font:700 14px/1.2 var(--num);color:#fff;background:var(--ink);border-radius:10px;padding:8px 10px;text-align:center;min-width:64px}
+.news time b{display:block;font-size:22px;color:var(--sun)}
+.news h3{font-size:18px}
+.news p{font-size:15px;color:#4d4e52;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:4px solid var(--sun);padding:2px 0 2px 16px}
+.say q{font:700 18.5px/1.65 var(--head);quotes:"「" "」";color:var(--ink)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.score b{display:block;font:800 32px/1.1 var(--num);color:var(--ink);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:9px;font:800 26px var(--num);color:var(--red);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4d4e52;font-size:16px}
+
+/* 來店 */
+.pix{height:14px;background:repeating-linear-gradient(90deg,var(--sun) 0 14px,var(--ink) 14px 28px)}
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:700;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#4d4e52}
+.shop td{font:700 18px var(--num);padding:4px 0}
+.shop td.off{font:500 15px var(--sans);color:var(--mute)}
+.shop tr.me th,.shop tr.me td{color:var(--red)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:#fff;background:var(--red);border-radius:5px;padding:0 5px;margin-left:6px}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#ece4cf;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--blue)}
+
+footer{background:#0c0f1e;color:#a7abbd;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .brand small{color:#8d92a8}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#dfe2ee}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #262b44;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,251,240,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--ink);color:var(--sun);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(80svh,740px);max-height:none}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,26,51,.9) 0,rgba(20,26,51,.6) 38%,rgba(20,26,51,0) 68%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 72px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:460px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(80svh,740px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:32%}
+  .album{margin:30px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:1fr 1fr;gap:16px}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .fix{grid-template-columns:1fr 1fr}
+  .fix .wide{grid-column:span 2}
+  .askwrap{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:start}
+  .order{margin-top:0;padding:30px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:repeat(3,1fr);gap:28px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.3fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="demo"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">大眾</span><span><b>台中大眾電玩</b><small>TV GAME · TOYS</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">故事</a><a href="#goods">商品價目</a><a href="#repair">維修</a><a href="#ask">詢價預訂</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+    <figure class="slide"><img src="img/front.jpg" alt="黃色招牌的店門口，寫著電腦遊戲軟體、電視遊樂器專賣、模型專賣"><p>昌平路二段 69 號，黃色招牌</p></figure>
+    <figure class="slide"><img src="img/aisle.jpg" alt="兩側玻璃櫃擺滿遊戲片的走道" loading="lazy"><p>兩整排的遊戲片牆</p></figure>
+    <figure class="slide"><img src="img/models.jpg" alt="木櫃上堆滿四驅車與模型盒" loading="lazy"><p>四驅車、模型一整面</p></figure>
+    <figure class="slide"><img src="img/toys.jpg" alt="掛滿玩具與卡牌的網架，旁邊是二手專賣區玻璃櫃" loading="lazy" style="object-position:50% 40%"><p>玩具、卡牌與二手專區</p></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中北屯　·　電視遊樂器專賣　·　35 年實體店面</p>
+    <h1>新片、二手片、<br>主機維修，<br><em>來店裡一次找齊。</em></h1>
+    <p class="sub">Switch 2、PS5、Xbox 主機，全新與二手遊戲片、周邊、點數卡，還有四驅車、模型和遊戲王卡。</p>
+    <div class="cta">
+      <a class="btn sun" href="tel:0424227167">打電話問現貨</a>
+      <a class="btn ghost" href="#goods">看商品價目</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">週三～週日 12:00–22:00</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="story" data-ch="故事">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>故事</p>
+      <h2>一間開了 35 年的<br>電玩老店。</h2>
+      <p class="motto">「台中市實體店面，歡迎來店參觀選購，安心有保障。」<small>— 台中大眾電玩</small></p>
+      <p class="lead">從卡匣、CD 一路賣到 Switch 2 和 PS5。店裡新片、二手片都有，價格直接標在架上；主機和手把壞了，也可以拿來修。</p>
+    </div>
+    <ol class="tl">
+      <li><b>35 YEARS</b><h3>北屯的實體店面</h3><p>在台中北屯開了 35 年的電視遊樂器專賣店，招牌上寫著「電腦遊戲軟體」「電視遊樂器專賣」「模型專賣」。</p></li>
+      <li><b>2007</b><h3>開了網路賣場</h3><p>2007 年在 Yahoo 拍賣開店，2014 年開了露天賣場，蝦皮也有賣場。三個平台都搜尋得到「台中大眾電玩」。</p></li>
+      <li><b>TODAY</b><h3>主機、遊戲、周邊都齊</h3><p>Switch 1 代與 2 代、PS5 等各類主機，全新、二手遊戲片種類齊全。網路賣場上架超過 2,600 件商品。</p></li>
+      <li><b>REPAIR</b><h3>主機與手把維修</h3><p>無法開機、不讀片、沒畫面、搖桿飄移，送來門市檢測後報價再修理。</p></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="相簿，可以左右滑">
+      <figure><img src="img/front.jpg" alt="店門口" loading="lazy"><p>店門口</p></figure>
+      <figure><img src="img/aisle.jpg" alt="遊戲片走道" loading="lazy"><p>遊戲片走道</p></figure>
+      <figure><img src="img/models.jpg" alt="模型櫃" loading="lazy"><p>模型櫃</p></figure>
+      <figure><img src="img/toys.jpg" alt="玩具與二手專區" loading="lazy"><p>二手專區</p></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="goods" data-ch="商品價目">
+  <div class="wrap">
+    <p class="ch"><i>03</i>商品與價目</p>
+    <h2>今天想帶哪一片回家？</h2>
+    <p class="lead">以下是 2026/12/27 的標價，挑部分商品列出。標「門市價」的是來店購買的價格。</p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c0">全新主機</a><a href="#c1">二手主機</a><a href="#c2">遊戲片</a><a href="#c3">周邊配件</a><a href="#c4">點數卡</a><a href="#c5">模型・玩具・卡牌</a></nav></div>
+
+    <div class="cat" id="c0">
+      <h3>全新主機<small>台灣公司貨・保固一年</small></h3>
+      <p class="fit"><b>適合</b>要買新主機、想先到店裡問清楚差在哪的人。</p>
+      <ul class="rows">
+        <li><span class="n">Nintendo Switch 2 主機<small>不含遊戲</small><span class="ez">門市價</span></span><span class="p">15,180</span></li>
+        <li><span class="n">Switch 2《瑪利歐賽車 世界》同捆組<span class="ez">門市價</span></span><span class="p">16,580</span></li>
+        <li><span class="n">Switch 2 同捆組＋周邊組<small>收納包、保護貼</small><span class="ez">門市價</span></span><span class="p">16,680</span></li>
+        <li><span class="n">Switch 2 薩爾達傳說 40 週年紀念版特仕機<span class="ez">門市價</span></span><span class="p">17,500</span></li>
+        <li><span class="n">Nintendo Switch OLED 基本主機組<span class="ez">門市價</span></span><span class="p">10,200</span></li>
+        <li><span class="n">Switch OLED 主機＋遊戲＋周邊組合包<small>熱門遊戲任選 1 片</small><span class="ez">門市價</span></span><span class="p">11,800</span></li>
+        <li><span class="n">PS5 薄型 Slim 數位版<span class="ez">門市價</span></span><span class="p">27,900</span></li>
+        <li><span class="n">PS5 薄型 Slim 光碟版<span class="ez">門市價</span></span><span class="p">30,900</span></li>
+        <li><span class="n">PS5 Pro 主機</span><span class="p tbd">待確認</span></li>
+        <li><span class="n">Xbox Series X／Series S 主機</span><span class="p tbd">待確認</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c1">
+      <h3>二手主機</h3>
+      <p class="fit"><b>適合</b>預算有限，或想補一台舊主機玩以前的片。二手機數量少，先打電話問有沒有貨。</p>
+      <ul class="rows">
+        <li><span class="n">PS4 Pro 7218 型 1TB 黑色<span class="ez used">二手</span><span class="ez">門市價</span></span><span class="p">6,900</span></li>
+        <li><span class="n">Switch 2、Switch OLED、PS5、Xbox 等二手機<span class="ez used">二手</span></span><span class="p tbd">待確認</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c2">
+      <h3>遊戲片<small>預購・全新・二手</small></h3>
+      <div class="cards">
+        <article class="card"><figure><img src="img/aisle.jpg" alt="擺滿遊戲片的玻璃櫃走道" loading="lazy"></figure>
+          <div class="b"><h4><span>PS5、Switch 2、Switch、PS4…</span></h4><p>新片、二手片分區擺，PS3、PS Vita、3DS、Wii、PS2、NDS、PSP 的老片也找得到。</p></div></article>
+      </div>
+      <h4 class="sub">預購中</h4>
+      <ul class="rows">
+        <li><span class="n">PS5 極限競速：地平線 6<small>2027/1/26 發售</small></span><span class="p">1,990</span></li>
+        <li><span class="n">Switch 2 密特羅德 絕境嗜生<small>2027/1/28 發售</small></span><span class="p">2,080</span></li>
+        <li><span class="n">Switch 2 薩爾達無雙 災厄啟示錄 豪華版<small>2027/2/25 發售</small></span><span class="p">2,080</span></li>
+        <li><span class="n">Switch 2 星之卡比 躍然世界<small>2027 春季發售</small></span><span class="p">2,280</span></li>
+        <li><span class="n">PS5 戰神：勞菲<small>2027/5/20 發售</small></span><span class="p">2,080</span></li>
+      </ul>
+      <h4 class="sub">全新</h4>
+      <ul class="rows">
+        <li><span class="n">Switch 2 快打旋風 6 Years 1-2 Fighters Edition</span><span class="p">1,250</span></li>
+        <li><span class="n">PS5 哥吉拉 怪獸大亂鬥 重製版</span><span class="p">1,350</span></li>
+        <li><span class="n">Switch 當個創世神 我的世界：地下城 2</span><span class="p">850</span></li>
+        <li><span class="n">PS5 魔戒：咕嚕<small>全新未拆</small></span><span class="p">980</span></li>
+      </ul>
+      <h4 class="sub">二手</h4>
+      <ul class="rows">
+        <li><span class="n">Switch 節奏天國 奇蹟之星<span class="ez used">二手</span></span><span class="p">1,150</span></li>
+        <li><span class="n">Switch 牧場物語 Welcome！美麗人生<span class="ez used">二手</span></span><span class="p">550</span></li>
+        <li><span class="n">Switch 音速小子 索尼克 起源 PLUS<span class="ez used">二手</span></span><span class="p">450</span></li>
+        <li><span class="n">PS4 煮過頭 2<small>光碟約 9 成 8 新</small><span class="ez used">二手</span></span><span class="p">590</span></li>
+        <li><span class="n">PS4 戰場女武神 4<small>光碟約 9 成 8 新</small><span class="ez used">二手</span></span><span class="p">290</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c3">
+      <h3>周邊配件</h3>
+      <p class="fit"><b>適合</b>新主機到手、想補充電座、散熱、收納的人。</p>
+      <ul class="rows">
+        <li><span class="n">Switch 2 Joy-Con 2 四充座<small>磁吸充電</small></span><span class="p">390</span></li>
+        <li><span class="n">Switch 2 底座散熱風扇<small>附 USB 擴充埠</small></span><span class="p">490</span></li>
+        <li><span class="n">Switch 2 AC 變壓器 60W<small>Type-C 1.5m</small></span><span class="p">560</span></li>
+        <li><span class="n">Switch 2 透明 Joy-Con 收納盒<small>6 卡帶槽</small></span><span class="p">199</span></li>
+        <li><span class="n">PS5 DualSense 無線控制器 經典藍特別版</span><span class="p">2,790</span></li>
+        <li><span class="n">Switch 2 薩爾達傳說 時之笛 無線連發手把</span><span class="p">1,890</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c4">
+      <h3>點數卡</h3>
+      <ul class="rows">
+        <li><span class="n">PSN 台灣帳號 預付卡 500 點</span><span class="p">500</span></li>
+        <li><span class="n">PSN 台灣帳號 預付卡 1000 點</span><span class="p">1,000</span></li>
+        <li><span class="n">PSN 台灣帳號 預付卡 2000 點</span><span class="p">2,000</span></li>
+        <li><span class="n">Nintendo eShop 日本帳號 3000 點</span><span class="p">990</span></li>
+        <li><span class="n">Nintendo eShop 日本帳號 5000 點</span><span class="p">1,530</span></li>
+        <li><span class="n">MyCard 點數<small>全部面額</small></span><span class="p ask">95 折</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c5">
+      <h3>模型・玩具・卡牌<small>大眾玩具店</small></h3>
+      <div class="cards">
+        <article class="card"><figure><img src="img/models.jpg" alt="整面櫃子的四驅車與模型" loading="lazy"></figure>
+          <div class="b"><h4><span>四驅車、鋼彈模型、遊戲王卡</span></h4><p>招牌上就寫著「模型專賣」，四驅車和模型盒堆滿一整面櫃子。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">田宮 四驅車 勝利者 皇帝號</span><span class="p">450</span></li>
+        <li><span class="n">田宮 四驅車 Manta Ray Mk.II</span><span class="p">790</span></li>
+        <li><span class="n">BANDAI HG 1/144 丘貝雷 Mk-II</span><span class="p">520</span></li>
+        <li><span class="n">寶可夢 極巨腕帶</span><span class="p">495</span></li>
+        <li><span class="n">遊戲王 補充包 一盒<small>30 包・公司貨</small></span><span class="p">1,500</span></li>
+        <li><span class="n">遊戲王 決鬥包 一盒<small>15 包・公司貨</small></span><span class="p">750</span></li>
+        <li><span class="n">遊戲王 STRUCTURE DECK<small>全新未拆</small></span><span class="p">400</span></li>
+      </ul>
+    </div>
+    <p class="note">價格與庫存以門市為準。熱門商品變動快，來店前先打 <a href="tel:0424227167">04-2422-7167</a> 問有沒有現貨。</p>
+  </div>
+</section>
+
+<section id="repair" data-ch="維修">
+  <div class="wrap">
+    <p class="ch"><i>04</i>主機與手把維修</p>
+    <h2>壞了先別丟，<br>拿來給我們看看。</h2>
+    <p class="lead">檢測後報價再修理，也可以加大或更換硬碟。</p>
+    <div class="fix">
+      <div class="box">
+        <h3>常見狀況</h3>
+        <div class="chips"><span>無法開機</span><span>無法讀片</span><span>沒有畫面</span><span>無法充電</span><span>無法蓄電</span><span>搖桿飄移、自己亂動</span><span>按鍵沒反應</span><span>按鍵沒彈性</span></div>
+      </div>
+      <div class="box">
+        <h3>可以修的機種</h3>
+        <div class="chips"><span>PS5</span><span>PS4</span><span>PS3</span><span>PS2</span><span>PS Vita</span><span>Xbox Series S／X</span><span>Xbox One</span><span>Xbox 360</span><span>Switch（電力加強版、OLED、Lite）</span><span>Wii U</span><span>Wii</span><span>3DS</span></div>
+      </div>
+      <div class="box">
+        <h3>怎麼送修</h3>
+        <ol class="steps">
+          <li>把主機或手把帶到門市。</li>
+          <li>先檢測，報價給你，同意了才修。</li>
+          <li>約 2–10 個工作天，依送修的東西而定。</li>
+        </ol>
+      </div>
+      <div class="box">
+        <h3>維修價目</h3>
+        <ul class="rows" style="columns:1">
+          <li><span class="n">主機、手把一般維修</span><span class="p ask">檢測後報價</span></li>
+          <li><span class="n">PS4 自動退片<small>約 1–3 個工作天</small></span><span class="p">800</span></li>
+          <li><span class="n">Joy-Con 原廠類比搖桿更換</span><span class="p">400</span></li>
+          <li><span class="n">Joy-Con 原廠側邊 SL／SR 排線更換</span><span class="p">400</span></li>
+          <li><span class="n">硬碟加大或更換</span><span class="p tbd">待確認</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">維修價格依實際狀況，以門市檢測報價為準。</p>
+  </div>
+</section>
+
+<section id="ask" data-ch="詢價預訂">
+  <div class="wrap askwrap">
+    <div>
+      <p class="ch"><i>05</i>詢價・預訂</p>
+      <h2>想找哪一片，<br>先問一聲。</h2>
+      <p class="lead">買之前先確認有沒有現貨；新遊戲可以先預購，到貨當天通知你。</p>
+      <div class="ways3">
+        <a class="way" href="tel:0424227167"><i>☏</i><span><b>打電話</b>04-2422-7167</span><em>撥打 ›</em></a>
+        <a class="way" href="https://www.facebook.com/people/%E5%8F%B0%E4%B8%AD%E5%A4%A7%E7%9C%BE%E9%9B%BB%E7%8E%A9%E5%A4%A7%E7%9C%BE%E7%8E%A9%E5%85%B7%E5%BA%97/100057253339604/" target="_blank" rel="noopener"><i>f</i><span><b>Facebook 私訊</b>台中大眾電玩／大眾玩具店</span><em>開啟 ›</em></a>
+        <a class="way" href="https://www.ruten.com.tw/store/afd533/" target="_blank" rel="noopener"><i>@</i><span><b>網路賣場</b>露天、Yahoo 拍賣、蝦皮搜尋「台中大眾電玩」</span><em>逛逛 ›</em></a>
+      </div>
+    </div>
+    <div class="order" id="order">
+      <h3>詢價／預訂單</h3>
+      <form id="orderForm">
+        <div class="two">
+          <label>想做什麼<select name="what" required>
+            <option value="">請選擇</option>
+            <option>問現貨與價格</option><option>預購新遊戲</option><option>主機／手把送修</option><option>二手主機收購詢問</option>
+          </select></label>
+          <label>平台<select name="pf"><option>Switch 2</option><option>Switch</option><option>PS5</option><option>PS4</option><option>Xbox</option><option>其他</option></select></label>
+        </div>
+        <label>商品名稱或機型<input name="item" required placeholder="例：瑪利歐賽車 世界 同捆組"></label>
+        <div class="two">
+          <label>新品／二手<select name="cond"><option>都可以</option><option>全新</option><option>二手</option></select></label>
+          <label>數量<input name="qty" inputmode="numeric" value="1"></label>
+        </div>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label>想補充的<textarea name="note" rows="2" placeholder="例：週六下午想來店取貨"></textarea></label>
+        <button class="btn red" type="submit">送出詢價</button>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="消息">
+  <div class="wrap">
+    <p class="ch"><i>06</i>最新消息</p>
+    <h2>新品到貨囉</h2>
+    <div class="news">
+      <article><time datetime="2026-12-10">2026<b>12/10</b></time><div><h3>Switch 2 棒球殺手 League Man</h3><p>雷頓教授與蒸氣新世界、世界桌遊與遊戲合輯 60+ 也到貨了。</p></div></article>
+      <article><time datetime="2026-12-03">2026<b>12/3</b></time><div><h3>雷射超人：傳奇重述</h3><p>PS5、Switch 2 版到貨；勇者鬥惡龍 怪物仙境 4 三平台也到了。</p></div></article>
+      <article><time datetime="2026-11-27">2026<b>11/27</b></time><div><h3>窟窿騎士：絲之歌</h3><p>PS5、Switch 2 版到貨，空洞騎士 虛空之心版也有。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>評價</p>
+    <h2>來過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>老闆表現出超乎預期的親切與耐心，解說時語速慢慢的，對客戶提出的疑問都一一認真回答，讓人感覺非常放心。</q><cite>— 柯○奇</cite></blockquote>
+      <blockquote><q>很多二手跟新的 PS5／Switch 遊戲片可以買，價格上還不錯，值得來逛看看。</q><cite>— XZ XU</cite></blockquote>
+      <blockquote><q>店內很多遊戲片，有全新的也有二手的，價格標示清楚。</q><cite>— 西西里皇后</cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>4.6</b>Google 評分<br>（466 則）</div>
+      <div><b>6,537</b>露天優良評價<br>（差評 0）</div>
+      <div><b>99.9%</b>Yahoo 拍賣正評<br>（11,573 則）</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>08</i>常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>要怎麼確認有沒有現貨？</summary><p>購買前請先確認有沒有現貨：打 04-2422-7167，或到 Facebook 粉專私訊。</p></details>
+      <details><summary>來店買跟網路下標價格一樣嗎？</summary><p>不一定。主機分「門市價」和「網拍下標價」，來店購買用門市價。其他商品價格與庫存以門市為準。</p></details>
+      <details><summary>新遊戲可以預購嗎？</summary><p>可以。告訴我們商品名稱、留下聯絡方式就能預購，到貨當天通知你。預購特典限量時，依下訂順序分配。</p></details>
+      <details><summary>主機有保固嗎？</summary><p>全新主機是台灣公司貨，享一年保固（PS5 需上網註冊）。</p></details>
+      <details><summary>主機或手把壞了可以修嗎？</summary><p>可以。帶到門市檢測後報價，同意再修，約 2–10 個工作天。</p></details>
+      <details><summary>有收購二手主機嗎？</summary><p>收購的機種、條件與價格待確認，帶主機來之前請先打電話問。</p></details>
+      <details><summary>遊戲片拆封後可以退換嗎？</summary><p>遊戲軟體屬於著作權商品，拆封後就視同購買，無法退換貨。</p></details>
+      <details><summary>可以刷卡嗎？</summary><p>門市付款方式待確認，結帳前可以先打電話問。</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="pix" aria-hidden="true"></div>
+<section id="visit" data-ch="來店" style="padding-top:56px">
+  <div class="wrap">
+    <p class="ch"><i>09</i>來店</p>
+    <h2>怎麼來</h2>
+    <p class="lead">台中市北屯區昌平路二段 69 號，漢神洲際購物廣場附近。找寫著「電視遊樂器專賣」的黃色招牌。</p>
+    <div class="visit">
+      <div style="display:grid;gap:12px;align-content:start">
+        <div class="shop">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="1"><th>週一</th><td class="off">店休</td></tr>
+            <tr data-d="2"><th>週二</th><td class="off">店休</td></tr>
+            <tr data-d="3"><th>週三</th><td>12:00–22:00</td></tr>
+            <tr data-d="4"><th>週四</th><td>12:00–22:00</td></tr>
+            <tr data-d="5"><th>週五</th><td>12:00–22:00</td></tr>
+            <tr data-d="6"><th>週六</th><td>12:00–22:00</td></tr>
+            <tr data-d="0"><th>週日</th><td>12:00–22:00</td></tr>
+          </table>
+          <p class="src" style="margin-top:6px">實際以店家公告為準，國定假日請先來電確認。</p>
+        </div>
+        <ul class="ways">
+          <li><b>開車</b><span>導航「台中大眾電玩」</span></li>
+          <li><b>無障礙</b><span>有無障礙入口與無障礙停車位</span></li>
+          <li><b>電話</b><span><a href="tel:0424227167">04-2422-7167</a></span></li>
+        </ul>
+        <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%A4%A7%E7%9C%BE%E9%9B%BB%E7%8E%A9%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%BA%8C%E6%AE%B569%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="台中大眾電玩地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E5%8F%B0%E4%B8%AD%E5%A4%A7%E7%9C%BE%E9%9B%BB%E7%8E%A9%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%BA%8C%E6%AE%B569%E8%99%9F&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">大眾</span><span><b>台中大眾電玩</b><small>TV GAME · TOYS</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>台中市北屯區昌平路二段 69 號<br>週三～週日 12:00–22:00（週一、二店休）</div>
+      <div><h4>電話</h4><a href="tel:0424227167">04-2422-7167</a><br><h4 style="margin-top:12px">Facebook</h4><a href="https://www.facebook.com/people/%E5%8F%B0%E4%B8%AD%E5%A4%A7%E7%9C%BE%E9%9B%BB%E7%8E%A9%E5%A4%A7%E7%9C%BE%E7%8E%A9%E5%85%B7%E5%BA%97/100057253339604/" target="_blank" rel="noopener">台中大眾電玩／大眾玩具店</a></div>
+      <div><h4>網路賣場</h4><a href="https://www.ruten.com.tw/store/afd533/" target="_blank" rel="noopener">露天市集</a><br><a href="https://tw.bid.yahoo.com/booth/Y1287009618" target="_blank" rel="noopener">Yahoo 拍賣</a><br><a href="https://shopee.tw/afd24227167" target="_blank" rel="noopener">蝦皮購物</a></div>
+    </div>
+    <p class="credit">Nintendo Switch、PlayStation、Xbox 等名稱為各公司的商標。價格與庫存以門市為準。<br>
+    網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn ink" href="tel:0424227167">打電話</a>
+  <a class="btn sun" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E5%A4%A7%E7%9C%BE%E9%9B%BB%E7%8E%A9%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8C%97%E5%B1%AF%E5%8D%80%E6%98%8C%E5%B9%B3%E8%B7%AF%E4%BA%8C%E6%AE%B569%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// ── 詢價／預訂單：不會真的送出
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>要詢價請直接撥打 <a href="tel:0424227167">04-2422-7167</a>。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// ── 營業狀態（台灣時間）：週三～週日 12:00–22:00，週一、二店休
+const OPEN = [720, 1320], DAYS = [0, 3, 4, 5, 6], WD = ['週日','週一','週二','週三','週四','週五','週六'];
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), today = DAYS.includes(t.day), open = today && t.min >= OPEN[0] && t.min < OPEN[1];
+  let txt;
+  if (open) txt = '今天 22:00 打烊';
+  else if (today && t.min < OPEN[0]) txt = '今天 12:00 開門';
+  else { let d = 1; while (!DAYS.includes((t.day + d) % 7)) d++; txt = (d === 1 ? '明天' : WD[(t.day + d) % 7]) + ' 12:00 開門'; }
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', open); p.lastElementChild.textContent = open ? '營業時段' : '休息中'; });
+  document.getElementById('todayTxt').textContent = txt;
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+status(); setInterval(status, 60000);
+
+// ── 章節分頁列亮燈＋進度條＋商品分類亮燈
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+// ── 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+<!-- 電腦版：可左右滑的相簿加箭頭＋滑鼠拖曳（手機不受影響） -->
+<style>
+@media (hover:hover) and (pointer:fine){
+  .sx{position:relative}
+  .sx-b{position:absolute;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#222;box-shadow:0 2px 10px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;z-index:3}
+  .sx-b:focus-visible{outline:2px solid #222;outline-offset:2px}
+  .sx-b.l{left:8px}.sx-b.r{right:8px}
+  .sx-b[disabled]{opacity:0;pointer-events:none}
+  .sx>[aria-label]{cursor:grab}
+  .sx>.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+}
+</style>
+<script>
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.querySelectorAll('[aria-label*="左右滑"]:not(.slides)').forEach(function (s) {
+  var w = document.createElement('div'); w.className = 'sx'; s.parentNode.insertBefore(w, s); w.appendChild(s);
+  var mk = function (c, t, d) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sx-b ' + c; b.textContent = t; b.setAttribute('aria-label', d < 0 ? '往左看' : '往右看');
+    b.onclick = function () { s.scrollBy({ left: d * s.clientWidth * 0.8, behavior: 'smooth' }); }; w.appendChild(b); return b; };
+  var l = mk('l', '‹', -1), r = mk('r', '›', 1);
+  var upd = function () { var y = s.offsetTop + s.offsetHeight / 2 + 'px'; l.style.top = r.style.top = y;
+    l.disabled = s.scrollLeft < 4; r.disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; };
+  s.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); addEventListener('load', upd); upd();
+  var x0 = null, sl0 = 0, moved = false;
+  s.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button) return; x0 = e.clientX; sl0 = s.scrollLeft; moved = false; });
+  s.addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0;
+    if (!moved && Math.abs(d) > 5) { moved = true; s.classList.add('drag'); s.setPointerCapture(e.pointerId); } if (moved) s.scrollLeft = sl0 - d; });
+  var end = function () { if (x0 === null) return; x0 = null; if (moved) { var p = s.scrollLeft; s.classList.remove('drag'); s.scrollLeft = p; } };
+  s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
+  s.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  s.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  var h = w.nextElementSibling; if (h && h.classList.contains('hint')) h.textContent = h.textContent.replace('左右滑', '按箭頭或拖曳');
+});
+</script>
+</body>
+</html>

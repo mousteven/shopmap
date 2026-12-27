@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>露遊趣 Luyouqu｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="台中西屯的露營用品店。LUYOUQU 小木屋充氣帳、帳篷天幕、桌椅寢具、焚火料理、照明電力，也有裝備出租，可以先租再買。">
+<meta name="theme-color" content="#1D2B20">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+TC:wght@700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportingGoodsStore","name":"露遊趣 Luyouqu","telephone":"+886-4-2463-7060","url":"https://www.luyouqu.com.tw/","address":{"@type":"PostalAddress","streetAddress":"福雅路482巷138號","addressLocality":"西屯區","addressRegion":"台中市","addressCountry":"TW"},"openingHours":"Mo-Su 10:00-20:00"}</script>
+<style>
+:root{--ink:#1D2B20;--forest:#2E5137;--moss:#5D7A4E;--sun:#F2C230;--sun2:#FFD95A;--paper:#F3F0E6;--line:#DDD7C6;--mute:#6B6A60;--text:#25282A;--rust:#B4532A;
+  --head:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;--num:'Barlow Condensed','Noto Sans TC',sans-serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:900;line-height:1.3;letter-spacing:.02em}
+h2{font-size:clamp(28px,6.8vw,44px);color:var(--ink)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--num);font-weight:700;font-variant-numeric:lining-nums tabular-nums}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.src{font-size:12.5px;color:var(--mute);margin-top:10px}
+figure{position:relative}
+
+.demo{background:#101712;color:#e6e2d4;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.demo a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#000}
+.brand b{font:900 19px var(--head);letter-spacing:.08em}
+.brand small{display:block;font:700 11px var(--num);letter-spacing:.24em;color:var(--mute)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--text)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--sun);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(243,240,230,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#67685f;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--forest);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--forest);margin-bottom:12px;letter-spacing:.08em}
+.ch i{font:700 17px var(--num);font-style:normal;background:var(--sun);color:var(--ink);border-radius:6px;padding:0 8px}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.3}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#45474a}
+
+/* 山稜分隔 */
+.ridge{height:28px;background:var(--ink);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 28' preserveAspectRatio='none'%3E%3Cpath d='M0 28 L18 10 L30 20 L52 2 L72 22 L86 12 L104 24 L120 14 L120 28Z'/%3E%3C/svg%3E") 0 0/240px 28px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 28' preserveAspectRatio='none'%3E%3Cpath d='M0 28 L18 10 L30 20 L52 2 L72 22 L86 12 L104 24 L120 14 L120 28Z'/%3E%3C/svg%3E") 0 0/240px 28px repeat-x}
+
+/* 首屏輪播 */
+.hero{padding:0;background:var(--ink);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:48svh;min-height:300px;max-height:580px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(0,0,0,.5);padding:3px 10px;border-radius:99px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--sun)}
+.arrow{display:none}
+.heroText{padding:24px 0 34px}
+.heroText .k{font-size:14px;letter-spacing:.12em;color:var(--sun2)}
+.heroText h1{font-size:clamp(34px,9vw,68px);margin-top:6px;line-height:1.25}
+.heroText .sub{margin-top:12px;font-size:16px;opacity:.9;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.sun{background:var(--sun);color:var(--ink)}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.forest{background:var(--forest);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:#d3d0c6}
+
+/* 品牌 */
+.story{display:grid;gap:30px}
+.motto{font:900 clamp(21px,5vw,28px)/1.6 var(--head);margin-top:16px;color:var(--ink)}
+.motto small{display:block;font:500 14px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.pts{list-style:none;display:grid;gap:12px}
+.pts li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pts li>b{font:700 26px/44px var(--num);text-align:center;background:var(--ink);color:var(--sun);border-radius:10px}
+.pts h3{font-size:18px}
+.pts p{font-size:15px;color:#4d4f50}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 66%;scroll-snap-align:start;border-radius:14px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(0,0,0,.5);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 商品 */
+#shop{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#FFFFFF;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--paper);color:#4d4f50}
+.cats a.on{background:var(--ink);color:var(--sun)}
+.cat{padding-top:34px;scroll-margin-top:110px}
+.cat h3{font-size:24px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border-radius:14px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;background:#e9e5d8}
+.card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h4{font-size:15.5px;line-height:1.4}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price .num{font-size:27px;line-height:1;color:var(--forest)}
+.price .num::before{content:"$";font-size:.62em;margin-right:1px}
+.price s{font:600 14px var(--num);color:#8f8d84}
+.price s::before{content:"$"}
+.price em{font-style:normal;font-size:11px;font-weight:700;color:var(--rust);border:1px solid currentColor;border-radius:5px;padding:0 5px}
+.card p{font-size:13.5px;line-height:1.55;color:#56585a}
+.card.big{grid-column:span 2}
+.card.big img{aspect-ratio:16/10}
+.card.big h4{font-size:19px}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #D8D1BF;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13px}
+.rows .price .num{font-size:24px}
+.note{margin-top:22px;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
+.shopbtn{margin-top:16px}
+
+/* 出租 */
+#rent{background:var(--ink);color:#e7e4d8}
+#rent h2{color:#fff}
+#rent .lead{color:#c9c6b9}
+#rent .ch{color:var(--sun2)}
+#rent .card{background:#26372A}
+#rent .card h4{color:#fff}
+#rent .card p{color:#bdbaae}
+#rent .price .num{color:var(--sun)}
+#rent .price s{color:#8f938a}
+.steps{list-style:none;counter-reset:s;display:grid;gap:10px;margin-top:22px}
+.steps li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;font-size:15.5px}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--sun);color:var(--ink);font:700 17px/26px var(--num);text-align:center}
+.steps b{color:#fff}
+
+/* 詢問單 */
+#ask .bookwrap{display:grid;gap:22px}
+.ways3{display:grid;gap:10px;margin-top:24px}
+.way{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none}
+.way i{font:700 22px var(--num);font-style:normal;color:var(--forest);width:28px;text-align:center}
+.way b{display:block;color:var(--ink)}
+.way span{font-size:13.5px;color:var(--mute)}
+.way em{font-style:normal;font-size:14px;color:var(--forest);font-weight:700;white-space:nowrap}
+.order{background:#fff;border:1px solid var(--line);border-top:6px solid var(--sun);border-radius:18px;padding:22px}
+.order h3{font-size:22px;color:var(--ink)}
+.order form{display:grid;gap:12px;margin-top:14px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.order input,.order select,.order textarea{font:16px var(--sans);padding:11px 12px;border:1px solid #d3cbb7;border-radius:10px;background:#fff;width:100%;color:var(--text)}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .msg{display:none;background:#E6EEDD;border-radius:12px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time{font:600 15px/1.2 var(--num);color:#fff;background:var(--ink);border-radius:10px;padding:8px 10px;text-align:center;min-width:64px}
+.news time b{display:block;font-size:26px;color:var(--sun)}
+.news h3{font-size:18px}
+.news p{font-size:15px;color:#4d4f50;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:4px solid var(--sun);padding:2px 0 2px 16px}
+.say q{font:700 18px/1.65 var(--head);quotes:"「" "」";color:var(--ink)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.score b{display:block;font:700 38px/1.1 var(--num);color:var(--forest);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:700 28px var(--num);color:var(--forest);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4d4f50;font-size:16px}
+
+/* 來店 */
+#visit{background:var(--ink);color:#e7e4d8}
+#visit h2{color:#fff}
+#visit .lead{color:#c9c6b9}
+#visit .ch{color:var(--sun2)}
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:#fff;color:var(--text);border-radius:16px;padding:16px 18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--ink)}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#4d4f50}
+.shop td{font:600 20px var(--num);padding:4px 0}
+.shop tr.me th,.shop tr.me td{color:var(--forest)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:var(--ink);background:var(--sun);border-radius:5px;padding:0 5px;margin-left:6px}
+.map{border-radius:16px;overflow:hidden;background:#2a3a2d;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;color:var(--text);border-radius:16px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--forest)}
+
+footer{background:#111813;color:#a9a99f;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .brand small{color:#8d8c80}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#d6d3c6}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #29322b;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(243,240,230,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--ink);color:var(--sun);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(80svh,740px);max-height:none}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,43,32,.92) 0,rgba(29,43,32,.7) 40%,rgba(29,43,32,0) 70%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 72px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:440px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(80svh,740px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:30%}
+  .album{margin:30px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .card.big img{aspect-ratio:1}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  #rent .cards{grid-template-columns:repeat(3,1fr)}
+  .rentwrap{display:grid;grid-template-columns:1.5fr 1fr;gap:44px;align-items:start}
+  #ask .bookwrap{grid-template-columns:1fr 1.25fr;gap:48px;align-items:start}
+  .order{padding:30px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:repeat(3,1fr);gap:28px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="demo"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>露遊趣</b><small>LUYOUQU</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">品牌</a><a href="#shop">商品</a><a href="#rent">出租</a><a href="#ask">看貨詢問</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+    <figure class="slide"><img src="img/h_g6.jpg" alt="湖邊草地上的黑色六角充氣客廳帳，裡面擺著桌椅" style="object-position:50% 50%"><p>G6 充氣客廳帳</p></figure>
+    <figure class="slide"><img src="img/h_show.jpg" alt="鋪著人工草皮的門市展示區，擺滿露營椅與帳篷" loading="lazy"><p>門市展示區</p></figure>
+    <figure class="slide"><img src="img/h_front.jpg" alt="鐵皮廠房門市外觀，黃色大門" loading="lazy" style="object-position:30% 50%"><p>福雅路的黃色大門</p></figure>
+    <figure class="slide"><img src="img/h_tent.jpg" alt="店內搭好的帳篷下擺著桌椅" loading="lazy"><p>帳篷搭好給你看</p></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中西屯｜露營・車宿・戶外生活</p>
+    <h1>一頂帳篷，<br>多種生活。</h1>
+    <p class="sub">充氣帳、帳篷天幕、桌椅寢具、焚火料理、照明電力。裝備可以先租再買，門市現場看、現場教你搭收。</p>
+    <div class="cta">
+      <a class="btn sun" href="https://www.luyouqu.com.tw/" target="_blank" rel="noopener">線上購物</a>
+      <a class="btn ghost" href="#ask">預約到店看貨</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">每天 10:00–20:00</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="story" data-ch="品牌">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>品牌</p>
+      <h2>幾個喜愛大自然的朋友，<br>開了一間露營店。</h2>
+      <p class="motto">「露營不只是一次旅行，而是一種生活態度，是與最親愛的人一同創造回憶的機會。」<small>— 露遊趣</small></p>
+      <p class="lead">我們希望把對露營與生活的熱愛，傳遞給每一位喜歡親近自然的朋友。</p>
+    </div>
+    <ol class="pts">
+      <li><b>01</b><div><h3>先租再買</h3><p>不用為了一次露營買下整套昂貴裝備。帳篷、桌椅、寢具都能先租回去用一次，再決定要不要買。</p></div></li>
+      <li><b>02</b><div><h3>現場體驗・搭收教學</h3><p>門市把帳篷搭好擺著，進來走一圈、坐一坐，搭帳收帳當場教。</p></div></li>
+      <li><b>03</b><div><h3>自有品牌小木屋充氣帳</h3><p>LUYOUQU 小木屋充氣帳是模組化設計：主帳、車宿、一房一廳、客廳、雙主帳，一路往外拼。</p></div></li>
+      <li><b>04</b><div><h3>100 台車宿實測</h3><p>你的車能不能車宿？從電動車、SUV、MPV 到小車，一台一台實測，找出適合你的搭法。</p></div></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="相簿，可以左右滑">
+      <figure><img src="img/a_sign.jpg" alt="露遊趣綠色招牌" loading="lazy"><p>招牌</p></figure>
+      <figure><img src="img/a_door.jpg" alt="黃色貨櫃門上印著露遊趣標誌" loading="lazy"><p>黃色大門</p></figure>
+      <figure><img src="img/a_hall.jpg" alt="店內桌椅與投影布幕" loading="lazy"><p>店內</p></figure>
+      <figure><img src="img/a_corner.jpg" alt="展示區的天幕與露營椅" loading="lazy"><p>展示區</p></figure>
+      <figure><img src="img/a_table.jpg" alt="蛋捲桌與露營椅" loading="lazy"><p>桌椅區</p></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="shop" data-ch="商品">
+  <div class="wrap">
+    <p class="ch"><i>03</i>商品</p>
+    <h2>門市看得到的裝備</h2>
+    <p class="lead">各分類的代表商品。完整品項、規格與下單，請到官網。</p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c0">帳篷天幕</a><a href="#c1">桌椅睡眠</a><a href="#c2">焚火料理</a><a href="#c3">照明電力</a></nav></div>
+
+    <div class="cat" id="c0">
+      <h3>帳篷・天幕<small>充氣帳／快開帳／客廳帳</small></h3>
+      <div class="cards">
+        <article class="card big"><img src="img/p335.jpg" alt="LUYOUQU 小木屋充氣帳 主帳模式" loading="lazy">
+          <div class="b"><h4>【01主帳模式】LUYOUQU 小木屋充氣帳</h4><p class="price"><span class="num">18,800</span></p><p>五分鐘快速搭設，輕量好收納，露營新手也能上手。含主帳、可拆式防水地布、電動無線充吸氣機。</p></div></article>
+        <article class="card"><img src="img/p338.jpg" alt="小木屋充氣帳 車宿模式" loading="lazy">
+          <div class="b"><h4>【02車宿模式】小木屋充氣帳</h4><p class="price"><span class="num">21,800</span><s>22,780</s></p><p>主帳＋全包式車尾罩＋防水地布，車尾直接變客廳。</p></div></article>
+        <article class="card"><img src="img/p160.jpg" alt="GT23 屋脊帳" loading="lazy">
+          <div class="b"><h4>【GT23】屋脊帳 快開帳</h4><p class="price"><span class="num">4,600</span></p><p>屋脊造型，五分鐘快速開帳。</p></div></article>
+        <article class="card"><img src="img/p37.jpg" alt="黑膠客廳帳" loading="lazy">
+          <div class="b"><h4>黑膠客廳帳</h4><p class="price"><span class="num">3,990</span><s>5,600</s></p><p>黑膠塗層阻隔 98% 陽光，防水 5000mm，展開 308×308cm。</p></div></article>
+        <article class="card"><img src="img/p331.jpg" alt="8角快速帳" loading="lazy">
+          <div class="b"><h4>8角快速帳 野餐帳</h4><p class="price"><span class="num">2,580</span><s>3,280</s></p><p>約 4kg 輕量快搭，野餐、露營一頂搞定。</p></div></article>
+      </div>
+    </div>
+
+    <div class="cat" id="c1">
+      <h3>桌椅・睡眠<small>露營桌／月亮椅／行軍床／床墊</small></h3>
+      <div class="cards">
+        <article class="card"><img src="img/p409.jpg" alt="慢活椅 360度高背月亮椅" loading="lazy">
+          <div class="b"><h4>慢活椅 360度高背月亮椅</h4><p class="price"><span class="num">2,680</span><s>2,980</s><em>預購價</em></p><p>360 度旋轉、鋁合金支架，附杯架與收納袋。</p></div></article>
+        <article class="card"><img src="img/p411.jpg" alt="戶外露營蛋捲桌" loading="lazy">
+          <div class="b"><h4>【小編嚴選】蛋捲桌</h4><p class="price"><span class="num">1,788</span><s>2,180</s></p><p>輕量鋁合金、120kg 高承重，收合後 71cm。</p></div></article>
+        <article class="card"><img src="img/p416.jpg" alt="自動油壓折疊戰術桌" loading="lazy">
+          <div class="b"><h4>自動油壓折疊戰術桌</h4><p class="price"><span class="num">1,299</span><s>1,499</s></p><p>3 秒快速展開收合，高度六段可調（45–60cm）。</p></div></article>
+        <article class="card"><img src="img/p371.jpg" alt="加寬行軍床" loading="lazy">
+          <div class="b"><h4>行軍床</h4><p class="price"><span class="num">2,380</span><s>2,980</s></p><p>190×80cm 加寬床面，高低床兩用，承重 120kg。</p></div></article>
+        <article class="card"><img src="img/p395.jpg" alt="車宿充氣床墊" loading="lazy">
+          <div class="b"><h4>車宿充氣床墊</h4><p class="price"><span class="num">3,580</span><s>3,788</s></p><p>一面法蘭絨、一面涼感布，兩面都能睡，整件可機洗。</p></div></article>
+      </div>
+    </div>
+
+    <div class="cat" id="c2">
+      <h3>焚火・料理・保暖<small>焚火台／荷蘭鍋／暖爐／爐具</small></h3>
+      <div class="cards">
+        <article class="card"><img src="img/p311.jpg" alt="全鋼板焚火台" loading="lazy">
+          <div class="b"><h4>焚火台 柴火爐</h4><p class="price"><span class="num">5,580</span></p><p>全鋼板打造，多孔設計進氣順暢、火力強。</p></div></article>
+        <article class="card"><img src="img/p362.jpg" alt="BELMONT 8吋不鏽鋼荷蘭鍋" loading="lazy">
+          <div class="b"><h4>【BELMONT】8吋不鏽鋼荷蘭鍋3件組</h4><p class="price"><span class="num">3,490</span><s>5,980</s></p><p>日本製不鏽鋼，不需開鍋養鍋；約 2.87L，6～8 人份。</p></div></article>
+        <article class="card"><img src="img/p90.jpg" alt="煤油暖爐" loading="lazy">
+          <div class="b"><h4>煤油暖爐</h4><p class="price"><span class="num">2,580</span></p><p>發熱量 2310 大卡，供暖約 4～9 坪。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">黑旋風飛碟折疊爐<small>分體式爐頭，防風猛火</small></span><span class="price"><span class="num">533</span><s>699</s></span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c3">
+      <h3>照明・電力<small>燈串／露營燈／行動電源</small></h3>
+      <div class="cards">
+        <article class="card"><img src="img/p31.jpg" alt="G40 燈串" loading="lazy">
+          <div class="b"><h4>g40 燈串</h4><p class="price"><span class="num">497</span><s>899</s></p><p>25 顆燈＋2 顆備用燈泡，總長約 7.6 公尺，IP44 防水。</p></div></article>
+        <article class="card"><img src="img/p39.jpg" alt="w891 多功能工作燈" loading="lazy">
+          <div class="b"><h4>w891 LED 燈</h4><p class="price"><span class="num">399</span><s>1,227</s></p><p>Type-C 快充，超過 100 顆燈珠，黃白光可調。</p></div></article>
+        <article class="card"><img src="img/p264.jpg" alt="BLUETTI EB3A 行動電源站" loading="lazy">
+          <div class="b"><h4>【BLUETTI】EB3A 行動電源站</h4><p class="price"><span class="num">9,900</span><s>12,800</s></p><p>268Wh／600W，磷酸鋰電池，機身約 4.6kg。</p></div></article>
+      </div>
+    </div>
+    <p class="note">價格與庫存以官網及門市為準。</p>
+    <a class="btn forest shopbtn" href="https://www.luyouqu.com.tw/" target="_blank" rel="noopener">到官網看全部商品 ›</a>
+  </div>
+</section>
+
+<section id="rent" data-ch="出租">
+  <div class="wrap">
+    <p class="ch"><i>04</i>裝備出租</p>
+    <h2>先租回去用一次，<br>再決定要不要買。</h2>
+    <p class="lead">帳篷、車宿模組、桌椅寢具、照明娛樂都能租。每次三天，從取裝備那天開始算。</p>
+    <div class="rentwrap">
+      <div class="cards">
+        <article class="card"><img src="img/r49.jpg" alt="出租用小木屋充氣帳" loading="lazy">
+          <div class="b"><h4>小木屋充氣帳－客廳模式<small style="display:block;font-size:12.5px;color:#a9a69a;font-weight:400">三天兩夜</small></h4><p class="price"><span class="num">1,800</span><s>2,500</s></p><p>主帳、第一代延伸天幕（無紗網）、營柱 3 支、工具包、帳外防水地布。</p></div></article>
+        <article class="card"><img src="img/r347.jpg" alt="出租用 GT23 鈦黑膠快速帳篷" loading="lazy">
+          <div class="b"><h4>#GT23 鈦黑膠快速帳篷 家庭套裝<small style="display:block;font-size:12.5px;color:#a9a69a;font-weight:400">三天兩夜／次</small></h4><p class="price"><span class="num">1,700</span></p><p>一房一廳＋延伸天幕，防水係數 8000。</p></div></article>
+        <article class="card"><img src="img/r289.jpg" alt="出租用 091 雙人快速帳篷" loading="lazy">
+          <div class="b"><h4>#091 雙人套組帳篷套裝</h4><p class="price"><span class="num">1,200</span></p><p>雙人首選的快速帳篷套組。</p></div></article>
+      </div>
+      <ol class="steps">
+        <li><b>加官方 LINE @luyouqu</b>，私訊想租的日期，確認可以租就開預約單。</li>
+        <li>預約單開立後 <b>3 天內匯訂金</b>（含押金）50%，最低 NT$1,000，匯款後提供帳號後五碼對帳。</li>
+        <li>取裝備日 <b>七天前取消可全額退費</b>（手續費另計）；四到七天前退 50%；三天內恕不退費。</li>
+        <li>帳篷、睡墊、睡袋禁止寵物入內。完整規則請看 <a href="https://www.luyouqu.com.tw/rules.html" target="_blank" rel="noopener" style="color:var(--sun2)">租借規則</a>。</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="ask" data-ch="看貨詢問">
+  <div class="wrap bookwrap">
+    <div>
+      <p class="ch"><i>05</i>到店看貨</p>
+      <h2>帳篷實品，<br>搭好等你來看。</h2>
+      <p class="lead">想看哪一頂、想試車宿、想租裝備，先講一聲，到店就能直接看。</p>
+      <div class="ways3">
+        <a class="way" href="https://lin.ee/2wbzPDD" target="_blank" rel="noopener"><i>L</i><span><b>官方 LINE</b>ID：@luyouqu</span><em>加入 ›</em></a>
+        <a class="way" href="tel:0424637060"><i>☏</i><span><b>門市電話</b>04-2463-7060</span><em>撥打 ›</em></a>
+        <a class="way" href="https://www.luyouqu.com.tw/" target="_blank" rel="noopener"><i>W</i><span><b>官網線上購物</b>可選來店取貨</span><em>前往 ›</em></a>
+      </div>
+    </div>
+    <div class="order" id="order">
+      <h3>門市詢問／預約看貨單</h3>
+      <form id="orderForm">
+        <div class="two">
+          <label>想看什麼<select name="what" required>
+            <option value="">請選擇</option>
+            <option>小木屋充氣帳</option><option>G6 充氣客廳帳</option><option>快開帳／屋脊帳</option><option>天幕／客廳帳</option><option>車宿裝備（試車）</option><option>桌椅／寢具</option><option>焚火／料理／暖爐</option><option>照明／電力</option><option>裝備出租</option>
+          </select></label>
+          <label>人數<input name="qty" inputmode="numeric" value="2"></label>
+        </div>
+        <div class="two">
+          <label>來店日期<input name="date" type="date" required></label>
+          <label>時段<input name="time" placeholder="例：14:00" required></label>
+        </div>
+        <label>開什麼車（想試車宿的話）<input name="car" placeholder="例：RAV4、Model Y"></label>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label>想先問的<textarea name="note" rows="2" placeholder="例：一家四口第一次露營，想看一房一廳"></textarea></label>
+        <button class="btn ink" type="submit">送出看貨詢問</button>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="消息" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>06</i>最新消息</p>
+    <h2>店裡的近況</h2>
+    <div class="news">
+      <article><time datetime="2026-12-22">2026<b>12/22</b></time><div><h3>進來走一圈再決定</h3><p>帳篷實品都在門市，歡迎來逛。LINE 搜尋 @luyouqu。</p></div></article>
+      <article><time datetime="2026-12-22">2026<b>12/22</b></time><div><h3>一頂帳，很多種用法</h3><p>客廳、睡帳、電影院、瑜珈教室；做生意也能當擺攤、倉庫、咖啡廳。</p></div></article>
+      <article><time datetime="2026-12-20">2026<b>12/20</b></time><div><h3>G6 充氣客廳帳實品展示</h3><p>開放式、紗網通風、隱私模式都能切換。想看實品，歡迎到門市。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>評價</p>
+    <h2>來過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>已經租不止一次……裝備很新又很乾淨！不懂的闆娘會跟妳解釋到清楚</q><cite>— 那隻貓他媽</cite></blockquote>
+      <blockquote><q>到店的時候都已準備好要租借的帳篷，確認無誤簽名即可……帳篷操作上有疑問也能第一時間幫忙協助與說明</q><cite>— Vicky Hsu</cite></blockquote>
+      <blockquote><q>好幾次在這買過地板來貼了，最久的應該是1年多前貼的，到現在還是很美</q><cite>— joyillusion</cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>4.9</b>Google 評分<br>（1,407 則）</div>
+      <div><b>147</b>則評論提到<br>「親切」</div>
+      <div><b>74</b>則評論提到<br>「熱心」</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>08</i>常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>第一次露營，一定要買整套嗎？</summary><p>不用。帳篷、桌椅、寢具、照明都能先租，用過一次再決定要不要買。</p></details>
+      <details><summary>裝備怎麼租？</summary><p>先加官方 LINE @luyouqu，私訊想租的日期。確認可以租之後會開預約單，請在 3 天內匯訂金（含押金）50%，最低 NT$1,000。每次租期三天。</p></details>
+      <details><summary>取消租借可以退費嗎？</summary><p>取裝備日七天前取消可全額退費（手續費另計），四到七天前退 50%，三天內恕不退費。</p></details>
+      <details><summary>我的車能車宿嗎？</summary><p>可以帶車來門市實際試裝。電動車、SUV、MPV、小車、旅行車都有實測資料，來之前，先用上方的看貨單或 LINE 告訴我們車型。</p></details>
+      <details><summary>官網買的可以來店拿嗎？</summary><p>官網下單可以選「來店取貨」，請加 LINE，方便快速核對訂單。</p></details>
+      <details><summary>營業到幾點？</summary><p>門市每天 10:00–20:00。客服例假日休息，會在上班時間統一回覆。實際以店家公告為準。</p></details>
+      <details><summary>可以刷卡嗎？</summary><p>官網可用信用卡或 ATM 轉帳，部分商品可分 3 期、6 期。</p></details>
+      <details><summary>寵物可以進租的帳篷嗎？</summary><p>租借的帳篷、睡墊、睡袋禁止寵物入內。</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="ridge" aria-hidden="true"></div>
+<section id="visit" data-ch="來店" style="padding-top:56px">
+  <div class="wrap">
+    <p class="ch"><i>09</i>來店</p>
+    <h2>怎麼來</h2>
+    <p class="lead">台中市西屯區福雅路 482 巷 138 號。綠色招牌、黃色大門的鐵皮廠房。</p>
+    <div class="visit">
+      <div style="display:grid;gap:12px;align-content:start">
+        <div class="shop">
+          <h3>門市營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="1"><th>週一</th><td>10:00–20:00</td></tr>
+            <tr data-d="2"><th>週二</th><td>10:00–20:00</td></tr>
+            <tr data-d="3"><th>週三</th><td>10:00–20:00</td></tr>
+            <tr data-d="4"><th>週四</th><td>10:00–20:00</td></tr>
+            <tr data-d="5"><th>週五</th><td>10:00–20:00</td></tr>
+            <tr data-d="6"><th>週六</th><td>10:00–20:00</td></tr>
+            <tr data-d="0"><th>週日</th><td>10:00–20:00</td></tr>
+          </table>
+          <p class="src" style="margin-top:6px">國定假日營業時間可能不同。實際以店家公告為準。</p>
+        </div>
+        <ul class="ways">
+          <li><b>開車</b><span>導航「露遊趣 Luyouqu」</span></li>
+          <li><b>電話</b><span><a href="tel:0424637060">04-2463-7060</a>　<a href="tel:0981764006">0981-764-006</a></span></li>
+        </ul>
+        <a class="btn sun" href="https://www.google.com/maps/search/?api=1&query=%E9%9C%B2%E9%81%8A%E8%B6%A3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E9%9B%85%E8%B7%AF482%E5%B7%B7138%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="露遊趣地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E9%9C%B2%E9%81%8A%E8%B6%A3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E9%9B%85%E8%B7%AF482%E5%B7%B7138%E8%99%9F&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>露遊趣</b><small>LUYOUQU</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>台中市西屯區福雅路 482 巷 138 號<br>門市每天 10:00–20:00</div>
+      <div><h4>電話</h4><a href="tel:0424637060">04-2463-7060</a>　<a href="tel:0981764006">0981-764-006</a><br>官方 LINE：<a href="https://lin.ee/2wbzPDD" target="_blank" rel="noopener">@luyouqu</a></div>
+      <div><h4>社群</h4><a href="https://www.facebook.com/luyouqu.outdoors" target="_blank" rel="noopener">Facebook 露遊趣</a><br><a href="https://www.instagram.com/luyouqu.outdoors/" target="_blank" rel="noopener">Instagram</a>　<a href="https://www.youtube.com/@luyouqu" target="_blank" rel="noopener">YouTube</a><br><a href="https://www.luyouqu.com.tw/" target="_blank" rel="noopener">官網 luyouqu.com.tw</a></div>
+    </div>
+    <p class="credit">網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn ink" href="tel:0424637060">打電話</a>
+  <a class="btn sun" href="https://www.google.com/maps/search/?api=1&query=%E9%9C%B2%E9%81%8A%E8%B6%A3%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E9%9B%85%E8%B7%AF482%E5%B7%B7138%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// ── 看貨詢問單：不送出資料
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>要預約看貨請打 <a href="tel:0424637060">04-2463-7060</a> 或加 LINE @luyouqu。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// ── 營業狀態（台灣時間）：每天 10:00–20:00
+const OPEN = [600, 1200];
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), open = t.min >= OPEN[0] && t.min < OPEN[1];
+  const label = open ? '營業時段' : '休息中';
+  const txt = open ? `今天 ${hm(OPEN[1])} 打烊・實際以店家公告為準` : t.min < OPEN[0] ? `今天 ${hm(OPEN[0])} 開門` : `明天 ${hm(OPEN[0])} 開門`;
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt;
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+status(); setInterval(status, 60000);
+
+// ── 章節分頁列亮燈＋進度條＋商品分類亮燈
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+// ── 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+<!-- 電腦版：可左右滑的相簿加箭頭＋滑鼠拖曳（手機不受影響） -->
+<style>
+@media (hover:hover) and (pointer:fine){
+  .sx{position:relative}
+  .sx-b{position:absolute;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#222;box-shadow:0 2px 10px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;z-index:3}
+  .sx-b:focus-visible{outline:2px solid #222;outline-offset:2px}
+  .sx-b.l{left:8px}.sx-b.r{right:8px}
+  .sx-b[disabled]{opacity:0;pointer-events:none}
+  .sx>[aria-label]{cursor:grab}
+  .sx>.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+}
+</style>
+<script>
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.querySelectorAll('[aria-label*="左右滑"]:not(.slides)').forEach(function (s) {
+  var w = document.createElement('div'); w.className = 'sx'; s.parentNode.insertBefore(w, s); w.appendChild(s);
+  var mk = function (c, t, d) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sx-b ' + c; b.textContent = t; b.setAttribute('aria-label', d < 0 ? '往左看' : '往右看');
+    b.onclick = function () { s.scrollBy({ left: d * s.clientWidth * 0.8, behavior: 'smooth' }); }; w.appendChild(b); return b; };
+  var l = mk('l', '‹', -1), r = mk('r', '›', 1);
+  var upd = function () { var y = s.offsetTop + s.offsetHeight / 2 + 'px'; l.style.top = r.style.top = y;
+    l.disabled = s.scrollLeft < 4; r.disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; };
+  s.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); addEventListener('load', upd); upd();
+  var x0 = null, sl0 = 0, moved = false;
+  s.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button) return; x0 = e.clientX; sl0 = s.scrollLeft; moved = false; });
+  s.addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0;
+    if (!moved && Math.abs(d) > 5) { moved = true; s.classList.add('drag'); s.setPointerCapture(e.pointerId); } if (moved) s.scrollLeft = sl0 - d; });
+  var end = function () { if (x0 === null) return; x0 = null; if (moved) { var p = s.scrollLeft; s.classList.remove('drag'); s.scrollLeft = p; } };
+  s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
+  s.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  s.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  var h = w.nextElementSibling; if (h && h.classList.contains('hint')) h.textContent = h.textContent.replace('左右滑', '按箭頭或拖曳');
+});
+</script>
+</body>
+</html>
