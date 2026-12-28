@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>我的悠閒時光下午茶｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="新竹天公壇公園旁的淺藍色小屋。自家烘焙手沖咖啡、台灣高山茶、法式鹹派與手作甜點，窗外就是一整片公園草地。">
+<meta name="theme-color" content="#2F8DC4">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"我的悠閒時光下午茶","telephone":"+886-3-527-7507","address":{"@type":"PostalAddress","streetAddress":"育英里育英路49巷1號","addressLocality":"北區","addressRegion":"新竹市","postalCode":"300","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":24.7977524,"longitude":120.9594799},"openingHours":"Tu-Su 10:00-19:00","sameAs":["https://www.facebook.com/100057126503302","https://www.instagram.com/qqeer0001/"]}</script>
+<style>
+:root{--sky:#2F8DC4;--skyl:#D9ECF7;--awn:#A2323D;--mint:#DCEBE0;--paper:#F8F6F0;--line:#E2E6DF;--ink:#24343E;--slate:#3E474C;--mute:#6C7A80;--text:#2E3A40;--wood:#B98454;
+  --serif:'Noto Serif TC','PingFang TC','Microsoft JhengHei',serif;--num:'Cormorant Garamond','Noto Serif TC',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:900;line-height:1.35;letter-spacing:.03em}
+h2{font-size:clamp(29px,7vw,44px);color:var(--ink)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+figure{position:relative}
+
+.plat{background:var(--ink);color:#d5e2e8;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.plat a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--slate);box-shadow:0 0 0 2px #fff,0 0 0 3px var(--line)}
+.brand b{font:900 19px var(--serif);letter-spacing:.1em;color:var(--ink)}
+.brand small{display:block;font:italic 500 13px/1.2 var(--num);letter-spacing:.12em;color:var(--awn)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--text)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--awn);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(248,246,240,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#6f7d83;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--awn);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--sans);color:var(--sky);margin-bottom:12px;letter-spacing:.16em}
+.ch i{font:italic 600 17px/1.3 var(--num);color:#fff;background:var(--sky);border-radius:99px;padding:0 10px}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#4d5b61}
+
+/* 遮雨棚花邊 */
+.awning{height:14px;background:radial-gradient(circle at 10px 0,var(--awn) 9.5px,transparent 10px) 0 0/20px 14px repeat-x}
+
+/* 首屏 */
+.hero{padding:0 0 40px;background:linear-gradient(180deg,var(--skyl) 0,var(--paper) 100%)}
+.heroMedia{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:48svh;min-height:300px;max-height:560px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:36px;font-size:13px;color:#fff;background:rgba(36,52,62,.62);padding:3px 11px;border-radius:99px}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.6);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:#fff}
+.arrow{display:none}
+.heroText{padding:26px 0 0}
+.heroText .k{font-size:14px;letter-spacing:.14em;color:var(--sky);font-weight:700}
+.heroText h1{font-size:clamp(33px,8.6vw,46px);margin-top:6px;color:var(--ink)}
+.heroText h1 em{font-style:normal;color:var(--awn)}
+.heroText .sub{margin-top:12px;font-size:16.5px;color:#4d5b61;max-width:30em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;list-style:none}
+.tags li{font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px 12px;color:var(--slate)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:99px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.awn{background:var(--awn);color:#fff}
+.btn.sky{background:var(--sky);color:#fff}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.soft{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.today{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:var(--mute)}
+
+/* 關於 */
+.story{display:grid;gap:30px}
+.motto{font:700 clamp(20px,5vw,26px)/1.65 var(--serif);margin-top:16px;color:var(--awn)}
+.motto small{display:block;font:500 14px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.facts{list-style:none;display:grid;gap:12px}
+.facts li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
+.facts b{font:italic 600 30px/1 var(--num);color:var(--sky);min-width:1.4em;text-align:center}
+.facts h3{font-size:19px;color:var(--ink)}
+.facts p{font-size:15.5px;color:#4d5b61}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 72%;scroll-snap-align:start;border-radius:18px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(36,52,62,.62);padding:2px 10px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 菜單 */
+#menu{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#fff;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 15px;border-radius:99px;background:var(--mint);color:#3e5550}
+.cats a.on{background:var(--awn);color:#fff}
+.cat{padding-top:34px;scroll-margin-top:110px}
+.cat h3{font-size:26px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;color:var(--ink)}
+.cat h3 .n0{font:italic 600 22px var(--num);color:var(--awn)}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.fit{margin-top:6px;font-size:15px;color:#4d5b61}
+.cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+.card{border-radius:18px;overflow:hidden;background:var(--paper);border:1px solid var(--line);display:grid;grid-template-columns:42% 1fr}
+.card img{width:100%;height:100%;min-height:170px;object-fit:cover}
+.card .b{padding:14px 16px;display:flex;flex-direction:column;gap:6px;justify-content:center}
+.card h4{font:900 19px/1.35 var(--serif);color:var(--ink)}
+.card p{font-size:14px;line-height:1.6;color:#4d5b61}
+.card em{font-style:normal;font-size:12px;font-weight:700;color:var(--awn);letter-spacing:.08em}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:12px 0;border-bottom:1px dashed #cfdad3;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13px;line-height:1.5}
+.care{margin-top:14px;background:var(--skyl);border-radius:16px;padding:14px 16px;font-size:14.5px;color:#3c4b52}
+.care b{color:var(--awn)}
+.askp{margin-top:10px;font-size:15px;color:var(--mute)}
+.askp a{white-space:nowrap;color:var(--ink);font-weight:700}
+
+/* 預約 */
+#order{background:var(--sky);color:#e8f4fb}
+#order h2{color:#fff}
+#order .ch{color:#fff}
+#order .ch i{background:#fff;color:var(--sky)}
+#order .lead{color:#e1f0f9}
+.ways3{display:grid;gap:10px;margin-top:24px}
+.way{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:14px 16px;text-decoration:none}
+.way i{font:italic 600 24px var(--num);color:#fff;width:28px;text-align:center}
+.way b{display:block;color:#fff}
+.way span{font-size:13.5px;color:#d8ecf8}
+.way em{font-style:normal;font-size:14px;color:#fff;white-space:nowrap}
+.rule{margin-top:16px;font-size:14px;color:#e1f0f9;border-left:3px solid #fff;padding-left:12px}
+.form{margin-top:22px;background:var(--paper);color:var(--text);border-radius:22px;padding:22px}
+.form h3{font-size:24px;color:var(--ink)}
+.form form{display:grid;gap:12px;margin-top:14px}
+.form label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.form input,.form select,.form textarea{font:16px var(--sans);padding:11px 12px;border:1px solid #cdd8d2;border-radius:12px;background:#fff;width:100%;color:var(--text)}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .msg{display:none;background:var(--mint);border-radius:12px;padding:14px;font-size:15px}
+.form .msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.news time{font:600 13px/1.2 var(--num);color:var(--sky);background:var(--skyl);border-radius:14px;padding:8px 10px;text-align:center;min-width:66px}
+.news time b{display:block;font:italic 600 25px var(--num);color:var(--sky)}
+.news h3{font-size:19px;color:var(--ink)}
+.news p{font-size:15px;color:#4d5b61;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:14px;margin-top:24px}
+.say blockquote{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 18px 16px;position:relative}
+.say blockquote::before{content:"“";position:absolute;right:16px;top:-8px;font:italic 600 66px/1 var(--num);color:var(--sky)}
+.say q{font:600 17px/1.75 var(--serif);quotes:"「" "」";color:var(--ink)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:6px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.score div{background:var(--mint);border-radius:16px;padding:14px 8px;text-align:center;font-size:12.5px;color:#4d5b61;line-height:1.4}
+.score b{display:block;font:italic 600 36px/1.1 var(--num);color:var(--awn);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:8px;font:500 30px var(--num);color:var(--awn);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4d5b61;font-size:16px}
+
+/* 來店 */
+#visit{background:#fff}
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.shop h3{font-size:20px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--ink)}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#4d5b61}
+.shop td{font:600 20px var(--num);padding:4px 0}
+.shop td.off{font:500 15px var(--sans);color:var(--mute)}
+.shop tr.me th,.shop tr.me td{color:var(--awn)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:#fff;background:var(--awn);border-radius:5px;padding:0 5px;margin-left:6px}
+.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--mint);aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--sky)}
+
+footer{background:var(--ink);color:#b9c8cf;font-size:14px;padding:44px 0 40px}
+footer .brand{margin-bottom:14px}
+footer .brand b{color:#fff}
+footer .brand small{color:#9fd0ec}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#e3eef3}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #3a4b55;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(248,246,240,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--awn);color:#fff;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{padding:48px 0 64px}
+  .heroGrid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+  .heroText{padding:0;order:-1}
+  .heroMedia{border-radius:24px;overflow:hidden;box-shadow:0 24px 60px -30px rgba(36,52,62,.55)}
+  .slide{height:min(72svh,640px);max-height:none}
+  .arrow{display:grid;place-items:center;position:absolute;bottom:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:22px;cursor:pointer;z-index:4}
+  .arrow.prev{right:66px}.arrow.next{right:16px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:32%}
+  .album{margin:30px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .catgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+  .orderwrap{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+  .form{margin-top:0;padding:30px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:1fr 1fr;gap:16px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.2fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>我的悠閒時光</b><small>Leisurely Afternoon Tea</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時段</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">關於小屋</a><a href="#menu">咖啡與點心</a><a href="#order">訂位・訂做</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="wrap heroGrid">
+    <div class="heroMedia">
+      <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+        <figure class="slide"><img src="img/house.jpg" alt="淺藍色外牆、紅色遮雨棚的兩層樓小屋"><p>天公壇公園旁的藍色小屋</p></figure>
+        <figure class="slide"><img src="img/window.jpg" alt="靠窗的木桌座位，窗外是公園草地與樹"><p>窗外就是公園</p></figure>
+        <figure class="slide"><img src="img/matcha_roll.jpg" alt="盤子上的抹茶冰淇淋捲與一杯抹茶飲" style="object-position:50% 60%"><p>抹茶冰淇淋捲捲</p></figure>
+        <figure class="slide"><img src="img/sofa.jpg" alt="窗邊的皮沙發與木桌"><p>沙發座</p></figure>
+        <figure class="slide"><img src="img/lemon.jpg" alt="淋上檸檬凝乳的檸檬生乳酪蛋糕" style="object-position:50% 55%"><p>檸檬生乳酪</p></figure>
+      </div>
+      <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+      <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button></div>
+    </div>
+    <div class="heroText">
+      <p class="k">新竹北區・天公壇公園旁・下午茶</p>
+      <h1>一杯咖啡，<br>一扇看得見<em>公園</em>的窗。</h1>
+      <p class="sub">巷子裡的淺藍色小屋。自家烘焙的手沖咖啡、台灣高山茶，配上法式鹹派和手作甜點，慢慢坐一個下午。</p>
+      <ul class="tags"><li>自家烘焙咖啡豆</li><li>手作甜點</li><li>法式鹹派</li><li>可預約座位</li></ul>
+      <div class="cta">
+        <a class="btn awn" href="tel:035277507">打電話訂位</a>
+        <a class="btn soft" href="#menu">看咖啡與點心</a>
+      </div>
+      <p class="today"><span class="pill" id="pill2"><i></i><span>營業時段</span></span><span id="todayTxt">週二至週日 10:00–19:00</span><a href="#visit">營業時間</a></p>
+    </div>
+  </div>
+</section>
+<div class="awning" aria-hidden="true"></div>
+
+<section id="story" data-ch="關於小屋">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>關於小屋</p>
+      <h2>給自己留一段<br>悠閒的下午茶時光。</h2>
+      <p class="motto">「提供高質感卻平易近人價位的莊園級精品咖啡、台灣高山茶及法式甜鹹。」<small>— 我的悠閒時光下午茶</small></p>
+      <p class="lead">2020 年在新竹北區育英路巷子裡開店。淺藍色外牆、酒紅色遮雨棚，屋裡是淡綠色的牆、木桌和吊燈。大片窗戶正對天公壇公園的草地，坐下來就能看見散步的人和樹影。</p>
+    </div>
+    <ul class="facts">
+      <li><b>i</b><div><h3>咖啡豆自家烘焙</h3><p>店裡的咖啡豆都是自己烘的，新鮮度與品質嚴格把關。手沖單品有多支淺焙到中焙的豆子可以挑。</p></div></li>
+      <li><b>ii</b><div><h3>甜點自家手做</h3><p>乳酪蛋糕、巴斯克、甜派和蛋塔都在店裡手作，口味跟著季節換。</p></div></li>
+      <li><b>iii</b><div><h3>瑞士 Mövenpick 冰淇淋</h3><p>店內販售瑞士莫凡彼冰淇淋，阿芙佳朵就是用它配上濃縮咖啡。</p></div></li>
+      <li><b>iv</b><div><h3>窗外一整片綠</h3><p>緊鄰天公壇公園，一樓靠窗、二樓也有座位，適合聊天、看書或安靜做事。</p></div></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="店內外相簿，可以左右滑">
+      <figure><img src="img/front.jpg" alt="藍色小屋正面與酒紅色遮雨棚" loading="lazy"><p>店門口</p></figure>
+      <figure><img src="img/door.jpg" alt="掛著「我的悠閒時光」招牌的店門" loading="lazy"><p>招牌下的門</p></figure>
+      <figure><img src="img/lattice.jpg" alt="外牆的木格柵與爬藤植物" loading="lazy"><p>外牆的木格柵</p></figure>
+      <figure><img src="img/counter.jpg" alt="淡綠色牆面的吧台與甜點櫃" loading="lazy"><p>吧台與甜點櫃</p></figure>
+      <figure><img src="img/seats.jpg" alt="靠窗的座位與編織吊燈" loading="lazy"><p>靠窗座位</p></figure>
+      <figure><img src="img/sign.jpg" alt="巷口的橢圓招牌" loading="lazy"><p>巷口的招牌</p></figure>
+      <figure><img src="img/night.jpg" alt="晚上亮燈的藍色小屋" loading="lazy"><p>傍晚的小屋</p></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="menu" data-ch="咖啡與點心">
+  <div class="wrap">
+    <p class="ch"><i>03</i>咖啡與點心</p>
+    <h2>咖啡、茶，<br>和一塊剛好的甜點。</h2>
+    <p class="lead">沒有正餐，想吃飽可以點鹹派或手拍披薩。店裡用實體菜單點餐，甜點以當天甜點櫃為準。</p>
+    <p class="askp">價格請洽店家：<a href="tel:035277507">03-527-7507</a></p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="菜單分類"><a href="#c0">咖啡</a><a href="#c1">茶・特調</a><a href="#c2">甜點</a><a href="#c3">鹹派・披薩</a><a href="#c4">外帶・訂做</a></nav></div>
+
+    <div class="catgrid">
+    <div class="cat" id="c0">
+      <h3><span class="n0">01</span>咖啡<small>自家烘焙</small></h3>
+      <p class="fit">手沖單品附兩片小餅乾，喝完還可以回沖。</p>
+      <ul class="rows">
+        <li><span class="n">手沖單品咖啡<small>淺焙到中焙多支豆子輪替，可以請老闆推薦</small></span></li>
+        <li><span class="n">格蕾娜藝妓<small>熱的、冰的都可以</small></span></li>
+        <li><span class="n">水風鈴<small>隨著溫度下降，風味一路變化</small></span></li>
+        <li><span class="n">曼特寧<small>喝起來很順口</small></span></li>
+        <li><span class="n">美式咖啡</span></li>
+        <li><span class="n">拿鐵<small>奶泡上一層炙燒糖</small></span></li>
+        <li><span class="n">黑芝麻拿鐵</span></li>
+        <li><span class="n">阿芙佳朵<small>莫凡彼冰淇淋和濃縮咖啡分開上，自己淋</small></span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c1">
+      <h3><span class="n0">02</span>茶・特調<small>台灣高山茶</small></h3>
+      <p class="fit">壺裝熱茶可以回沖，茶拿鐵可調甜度冰塊。</p>
+      <ul class="rows">
+        <li><span class="n">阿里山金萱<small>壺裝，茶葉另放，回沖請找櫃檯</small></span></li>
+        <li><span class="n">焙茶拿鐵<small>附兩片小餅乾</small></span></li>
+        <li><span class="n">蜂蜜桂花烏龍拿鐵</span></li>
+        <li><span class="n">茶拿鐵・奶茶</span></li>
+        <li><span class="n">花果茶<small>酸甜愛戀果粒茶等水果茶</small></span></li>
+        <li><span class="n">巧克力燉奶<small>冬季限定，高純度黑巧克力</small></span></li>
+        <li><span class="n">老闆特調</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c2">
+      <h3><span class="n0">03</span>甜點<small>店裡手作</small></h3>
+      <p class="fit">甜度收斂、份量實在，每天的甜點櫃不太一樣。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/basque.jpg" alt="一片蘭姆葡萄巴斯克乳酪蛋糕" loading="lazy"></figure>
+          <div class="b"><h4>蘭姆葡萄巴斯克</h4><p>店裡手作的巴斯克乳酪蛋糕，加入蘭姆葡萄。</p></div></article>
+        <article class="card"><figure><img src="img/lemon.jpg" alt="檸檬生乳酪蛋糕" loading="lazy"></figure>
+          <div class="b"><h4>檸檬生乳酪佐檸檬凝乳</h4><p>微酸微甜，底部酥脆，很適合夏天。</p></div></article>
+        <article class="card"><figure><img src="img/matcha_cheese.jpg" alt="三層的抹茶生乳酪蛋糕" loading="lazy"></figure>
+          <div class="b"><h4>抹茶生乳酪</h4><p>抹茶與乳酪一層一層疊起來。</p></div></article>
+        <article class="card"><figure><img src="img/mango.jpg" alt="芒果生乳酪與一杯熱咖啡" loading="lazy"></figure>
+          <div class="b"><em>夏季限定</em><h4>芒果生乳酪</h4><p>夏天才有的季節口味。</p></div></article>
+        <article class="card"><figure><img src="img/matcha_roll.jpg" alt="抹茶冰淇淋捲" loading="lazy"></figure>
+          <div class="b"><h4>抹茶冰淇淋捲捲</h4><p>北海道四葉鮮乳、四葉乳酪，加小山園抹茶做成。</p></div></article>
+        <article class="card"><figure><img src="img/tart.jpg" alt="烤盤上一排葡式蛋塔" loading="lazy"></figure>
+          <div class="b"><h4>葡式蛋塔</h4><p>塔皮蓬鬆酥脆，蛋香濃，冰的熱的都好吃。</p></div></article>
+        <article class="card"><figure><img src="img/tart_caramel.jpg" alt="淋上焦糖的蛋塔" loading="lazy"></figure>
+          <div class="b"><h4>海鹽焦糖蛋塔</h4><p>經典原味蛋塔淋上自製海鹽焦糖。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">核桃甜派<small>派皮酥脆、核桃香</small></span></li>
+        <li><span class="n">雙重乳酪甜派</span></li>
+        <li><span class="n">熔岩巧克力</span></li>
+        <li><span class="n">經典布丁</span></li>
+        <li><span class="n">抹茶瑪德蓮</span></li>
+        <li><span class="n">經典日式司康</span></li>
+        <li><span class="n">莫凡彼冰淇淋<small>香草等口味</small></span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c3">
+      <h3><span class="n0">04</span>鹹派・披薩<small>可以吃飽的</small></h3>
+      <p class="fit">一人份的大小，當午餐或下午茶都剛好。</p>
+      <ul class="rows">
+        <li><span class="n">鮭魚菠菜鹹派<small>鮭魚味足，搭菠菜很清爽</small></span></li>
+        <li><span class="n">田園野菇鹹派</span></li>
+        <li><span class="n">手拍披薩・經典夏威夷<small>餅皮有麥香和酵母香</small></span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c4">
+      <h3><span class="n0">05</span>外帶・訂做<small>帶回家、送人</small></h3>
+      <p class="fit">蛋塔、抹茶捲可以外帶，生日蛋糕可以訂做。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/tart_box.jpg" alt="紙盒裝的葡式蛋塔" loading="lazy"></figure>
+          <div class="b"><h4>葡式蛋塔外帶盒</h4><p>2 入、6 入盒裝，帶回家當點心。</p></div></article>
+        <article class="card"><figure><img src="img/giftbox.jpg" alt="放在窗邊木桌上的中秋咖啡禮盒" loading="lazy"></figure>
+          <div class="b"><em>節日限定</em><h4>中秋咖啡禮盒</h4><p>中秋前開放預購，有兩種咖啡豆組合，來店訂購。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">生日蛋糕訂做<small>6 吋、8 吋，請提前預訂</small></span></li>
+        <li><span class="n">抹茶冰淇淋捲<small>整條外帶</small></span></li>
+        <li><span class="n">自家烘焙咖啡豆<small>想帶豆子回家請先詢問</small></span></li>
+      </ul>
+      <p class="care"><b>內用低消</b>　每人一杯飲品。</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="order" data-ch="訂位・訂做">
+  <div class="wrap orderwrap">
+    <div>
+      <p class="ch"><i>04</i>訂位・訂做</p>
+      <h2>座位不多，<br>先打個電話最安心。</h2>
+      <p class="lead">一樓是沙發區和幾組四人桌，二樓也有座位。假日或多人來，先打電話訂位；訂生日蛋糕、外帶蛋塔也可以一起說。</p>
+      <div class="ways3">
+        <a class="way" href="tel:035277507"><i>T</i><span><b>電話訂位</b>03-527-7507</span><em>撥打 ›</em></a>
+        <a class="way" href="https://www.facebook.com/100057126503302" target="_blank" rel="noopener"><i>F</i><span><b>Facebook 私訊</b>我的悠閒時光下午茶</span><em>前往 ›</em></a>
+        <a class="way" href="https://www.instagram.com/qqeer0001/" target="_blank" rel="noopener"><i>I</i><span><b>Instagram</b>@qqeer0001</span><em>前往 ›</em></a>
+      </div>
+      <p class="rule">訂位時附上：日期、時間、人數；訂蛋糕請說尺寸（6 吋或 8 吋）、口味和取貨日期。</p>
+    </div>
+    <div class="form">
+      <h3>訂位・訂做詢問單</h3>
+      <form id="orderForm">
+        <div class="two">
+          <label>想要什麼<select name="what" required>
+            <option value="">請選擇</option>
+            <option>內用訂位</option><option>生日蛋糕訂做</option><option>葡式蛋塔外帶</option><option>抹茶冰淇淋捲外帶</option><option>咖啡豆・節日禮盒</option><option>其他</option>
+          </select></label>
+          <label>人數／數量<input name="qty" inputmode="numeric" value="2"></label>
+        </div>
+        <div class="two">
+          <label>日期<input name="date" type="date" required></label>
+          <label>時間<input name="time" type="time" min="10:00" max="19:00"></label>
+        </div>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label>備註<textarea name="note" rows="2" placeholder="例：想坐靠窗、蛋糕 6 吋檸檬口味"></textarea></label>
+        <div class="btns">
+          <button class="btn ink" type="submit">送出詢問</button>
+          <a class="btn awn" href="tel:035277507">直接打電話</a>
+        </div>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="消息">
+  <div class="wrap">
+    <p class="ch"><i>05</i>最新消息</p>
+    <h2>甜點櫃的新面孔</h2>
+    <div class="news">
+      <article><time datetime="2024-06-09">2024<b>6/9</b></time><div><h3>抹茶冰淇淋捲捲</h3><p>北海道四葉鮮乳、四葉乳酪，融入小山園頂級抹茶。可內用，也能整條外帶。</p></div></article>
+      <article><time datetime="2024-04-25">2024<b>4/25</b></time><div><h3>夏季風味：芒果生乳酪</h3><p>季節限定的芒果口味上架，賣完就等明年夏天。</p></div></article>
+      <article><time datetime="2023-11-01">2023<b>11/1</b></time><div><h3>葡式蛋塔開賣</h3><p>酥酥脆脆的葡式蛋塔，內用單個，也有 2 入、6 入外帶盒。配一杯手沖，一個人的下午茶。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>06</i>評價</p>
+    <h2>坐過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>放著輕盈爵士樂的小型的店內明朗乾淨，大片的落地窗能夠捕捉公園景色。咖啡皆是店內自己烘焙，每項咖啡的特色與個性都相當分明。</q><cite>— 謝○文</cite></blockquote>
+      <blockquote><q>一進門就會先幫你倒水、告訴你哪裡有插座、看到你水沒了也會趕快幫你補～很有家的感覺。</q><cite>— 薛狗</cite></blockquote>
+      <blockquote><q>適合假日前來坐在陽光灑落的窗邊，爬藤虎蔓延窗邊，十分浪漫，窗外就是公園綠地。</q><cite>— Hsu-Cheng Chung</cite></blockquote>
+      <blockquote><q>點了冰「格蕾娜藝妓手沖咖啡」，雖然一開始上了熱的（也好喝），老闆堅持重新做一杯冰的。鮭魚菠菜鹹派真的不錯吃。</q><cite>— Jeff HSU</cite></blockquote>
+      <blockquote><q>咖啡超好喝，甜點也超好吃而且份量很足，阿芙加朵爆炸好吃！</q><cite>— 胡○媛</cite></blockquote>
+      <blockquote><q>點了一杯水風鈴咖啡，經由老闆娘的解說，果真隨著溫度的下降所呈現出的口感，完全不一樣，真是一杯咖啡享受多種風味。</q><cite>— Sky Sky</cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>4.8</b>Google 評分<br>（98 則）</div>
+      <div><b>2020</b>開店至今</div>
+      <div><b>6・8</b>吋生日蛋糕<br>可以訂做</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>幾點開？哪天休息？</summary><p>週二至週日 10:00–19:00，週一公休。遇到節日可能調整，出門前可以先打 03-527-7507 確認。實際以店家公告為準。</p></details>
+      <details><summary>有低消嗎？</summary><p>內用每人低消一杯飲品。</p></details>
+      <details><summary>可以訂位嗎？</summary><p>可以。店裡座位不多，假日或多人來建議先打電話訂位。</p></details>
+      <details><summary>有正餐嗎？</summary><p>沒有正餐。想吃飽可以點法式鹹派或手拍披薩，份量一人剛好。</p></details>
+      <details><summary>價錢大概多少？</summary><p>飲品、甜點和鹹食的價格請直接打電話詢問。</p></details>
+      <details><summary>座位有插座嗎？</summary><p>每個座位下方都有插座，充電線和插頭請自備。</p></details>
+      <details><summary>可以訂生日蛋糕嗎？</summary><p>可以，有 6 吋和 8 吋。口味、取貨日期請提前電話詢問。</p></details>
+      <details><summary>怎麼停車？</summary><p>店在巷子裡，機車和汽車請停在育英路邊的停車格。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" data-ch="來店">
+  <div class="wrap">
+    <p class="ch"><i>08</i>來店</p>
+    <h2>怎麼來</h2>
+    <p class="lead">新竹市北區育英路 49 巷 1 號，天公壇公園對面的巷子裡。找淺藍色外牆、酒紅色遮雨棚的兩層樓小屋。</p>
+    <div class="visit">
+      <div style="display:grid;gap:12px;align-content:start">
+        <div class="shop">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="1"><th>週一</th><td class="off">公休</td></tr>
+            <tr data-d="2"><th>週二</th><td>10:00–19:00</td></tr>
+            <tr data-d="3"><th>週三</th><td>10:00–19:00</td></tr>
+            <tr data-d="4"><th>週四</th><td>10:00–19:00</td></tr>
+            <tr data-d="5"><th>週五</th><td>10:00–19:00</td></tr>
+            <tr data-d="6"><th>週六</th><td>10:00–19:00</td></tr>
+            <tr data-d="0"><th>週日</th><td>10:00–19:00</td></tr>
+          </table>
+          <p class="note" style="margin-top:6px">節日可能調整，出門前可先來電。實際以店家公告為準。</p>
+        </div>
+        <ul class="ways">
+          <li><b>電話</b><span><a href="tel:035277507">03-527-7507</a></span></li>
+          <li><b>火車</b><span>新竹火車站開車約 5–8 分鐘</span></li>
+          <li><b>停車</b><span>巷內不好停，機車、汽車請停育英路邊</span></li>
+          <li><b>旁邊</b><span>天公壇公園大草坪，坐久了可以出去走走</span></li>
+        </ul>
+        <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E6%88%91%E7%9A%84%E6%82%A0%E9%96%92%E6%99%82%E5%85%89%E4%B8%8B%E5%8D%88%E8%8C%B6&query_place_id=ChIJKWep4U81aDQR8aVVriK2--4" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="我的悠閒時光下午茶地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E6%88%91%E7%9A%84%E6%82%A0%E9%96%92%E6%99%82%E5%85%89%E4%B8%8B%E5%8D%88%E8%8C%B6%20%E6%96%B0%E7%AB%B9%E5%B8%82%E5%8C%97%E5%8D%80%E8%82%B2%E8%8B%B1%E8%B7%AF49%E5%B7%B71%E8%99%9F&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>我的悠閒時光下午茶</b><small>Leisurely Afternoon Tea</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>300 新竹市北區育英里育英路 49 巷 1 號<br>週二至週日 10:00–19:00・週一公休</div>
+      <div><h4>聯絡</h4>電話 <a href="tel:035277507">03-527-7507</a></div>
+      <div><h4>社群</h4><a href="https://www.facebook.com/100057126503302" target="_blank" rel="noopener">Facebook 我的悠閒時光下午茶</a><br><a href="https://www.instagram.com/qqeer0001/" target="_blank" rel="noopener">Instagram @qqeer0001</a></div>
+    </div>
+    <p class="credit">網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn awn" href="tel:035277507">打電話</a>
+  <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E6%88%91%E7%9A%84%E6%82%A0%E9%96%92%E6%99%82%E5%85%89%E4%B8%8B%E5%8D%88%E8%8C%B6&query_place_id=ChIJKWep4U81aDQR8aVVriK2--4" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// 詢問單：不送出任何資料
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>要訂位或訂蛋糕請打 <a href="tel:035277507">03-527-7507</a>。';
+  m.classList.add('on');
+});
+
+// 首屏輪播
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+
+// 營業狀態（台灣時間）：週二至週日 10:00–19:00，週一公休
+const OPEN = [600, 1140], OFF = 1;
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), work = t.day !== OFF, open = work && t.min >= OPEN[0] && t.min < OPEN[1];
+  const label = open ? '營業時段' : '休息中';
+  let txt;
+  if (open) txt = `今天 ${hm(OPEN[1])} 打烊`;
+  else if (work && t.min < OPEN[0]) txt = `今天 ${hm(OPEN[0])} 開`;
+  else txt = t.day === 0 ? `週二 ${hm(OPEN[0])} 開（週一公休）` : t.day === OFF ? `明天（週二）${hm(OPEN[0])} 開` : `明天 ${hm(OPEN[0])} 開`;
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt;
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+status(); setInterval(status, 60000);
+
+// 章節分頁列亮燈＋進度條＋分類亮燈
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+// 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+<!-- 電腦版：可左右滑的相簿加箭頭＋滑鼠拖曳（手機不受影響） -->
+<style>
+@media (hover:hover) and (pointer:fine){
+  .sx{position:relative}
+  .sx-b{position:absolute;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#222;box-shadow:0 2px 10px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;z-index:3}
+  .sx-b:focus-visible{outline:2px solid #222;outline-offset:2px}
+  .sx-b.l{left:8px}.sx-b.r{right:8px}
+  .sx-b[disabled]{opacity:0;pointer-events:none}
+  .sx>[aria-label]{cursor:grab}
+  .sx>.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+}
+</style>
+<script>
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.querySelectorAll('[aria-label*="左右滑"]:not(.slides)').forEach(function (s) {
+  var w = document.createElement('div'); w.className = 'sx'; s.parentNode.insertBefore(w, s); w.appendChild(s);
+  var mk = function (c, t, d) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sx-b ' + c; b.textContent = t; b.setAttribute('aria-label', d < 0 ? '往左看' : '往右看');
+    b.onclick = function () { s.scrollBy({ left: d * s.clientWidth * 0.8, behavior: 'smooth' }); }; w.appendChild(b); return b; };
+  var l = mk('l', '‹', -1), r = mk('r', '›', 1);
+  var upd = function () { var y = s.offsetTop + s.offsetHeight / 2 + 'px'; l.style.top = r.style.top = y;
+    l.disabled = s.scrollLeft < 4; r.disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; };
+  s.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); addEventListener('load', upd); upd();
+  var x0 = null, sl0 = 0, moved = false;
+  s.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button) return; x0 = e.clientX; sl0 = s.scrollLeft; moved = false; });
+  s.addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0;
+    if (!moved && Math.abs(d) > 5) { moved = true; s.classList.add('drag'); s.setPointerCapture(e.pointerId); } if (moved) s.scrollLeft = sl0 - d; });
+  var end = function () { if (x0 === null) return; x0 = null; if (moved) { var p = s.scrollLeft; s.classList.remove('drag'); s.scrollLeft = p; } };
+  s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
+  s.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  s.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  var h = w.nextElementSibling; if (h && h.classList.contains('hint')) h.textContent = h.textContent.replace('左右滑', '按箭頭或拖曳');
+});
+</script>
+</body>
+</html>

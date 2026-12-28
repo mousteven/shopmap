@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>丸文食品 光復店｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="1950 年從台中第一市場起家的旗魚鬆老店。光復店在台中車站旁，金黃色顆粒旗魚鬆、手工旗魚丸、每天早上現炸的天婦羅與年節禮盒都在這裡。">
+<meta name="theme-color" content="#14284B">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"丸文食品 光復店","telephone":"+886-4-3608-6789","address":{"@type":"PostalAddress","streetAddress":"光復路30-1號","addressLocality":"中區","addressRegion":"台中市","postalCode":"400","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":24.1404265,"longitude":120.6851062},"openingHours":"Mo-Su 08:00-21:00","url":"https://www.wan-wen.com.tw/","sameAs":["https://www.facebook.com/fish36086789/","https://www.instagram.com/wanwen.ig/"]}</script>
+<style>
+:root{--ink:#14284B;--navy:#1E3A6B;--gold:#C9A04A;--gold2:#E3C47E;--orange:#E07A2E;--paper:#FAF6EE;--cream:#F1E9D8;--line:#E3D7BF;--mute:#6E6A61;--text:#22252D;
+  --serif:'Noto Serif TC','PingFang TC','Microsoft JhengHei',serif;--num:'Cormorant Garamond','Noto Serif TC',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;font-variant-numeric:lining-nums!important}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:900;line-height:1.35;letter-spacing:.03em}
+h2{font-size:clamp(30px,7vw,46px);color:var(--ink)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+figure{position:relative}
+/* 青海波：只用 CSS 畫的波紋，呼應丸文包裝上的浪 */
+.wave{background-color:var(--ink);background-image:radial-gradient(circle at 50% 100%,transparent 9px,rgba(201,160,74,.22) 10px,transparent 11px,transparent 15px,rgba(201,160,74,.16) 16px,transparent 17px);background-size:40px 20px}
+
+.plat{background:#0B1830;color:#cdd3df;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.plat a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:40px;height:44px;object-fit:contain;background:#fff;border-radius:8px;padding:3px}
+.brand b{font:900 20px var(--serif);letter-spacing:.12em;color:var(--ink)}
+.brand small{display:block;font:600 10px var(--sans);letter-spacing:.22em;color:var(--gold)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--text)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(20,40,75,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#b9c3d6;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--gold);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:#fff}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--sans);color:var(--navy);margin-bottom:12px;letter-spacing:.14em}
+.ch i{font:italic 600 16px var(--num);color:var(--gold2);background:var(--ink);border-radius:6px;padding:0 8px}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#4a4d55}
+
+/* 首屏 */
+.hero{padding:0 0 40px;background:linear-gradient(180deg,var(--cream) 0,var(--paper) 100%)}
+.heroMedia{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:46svh;min-height:300px;max-height:560px;background:var(--ink)}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:36px;font-size:13px;color:#fff;background:rgba(20,40,75,.7);padding:3px 11px;border-radius:99px}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.6);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:#fff}
+.arrow{display:none}
+.heroText{padding:26px 0 0}
+.heroText .k{font-size:14px;letter-spacing:.14em;color:var(--navy);font-weight:700}
+.heroText h1{font-size:clamp(32px,8.6vw,54px);margin-top:6px;color:var(--ink)}
+.heroText h1 em{font-style:normal;color:var(--gold);text-shadow:0 1px 0 rgba(20,40,75,.15)}
+.heroText .sub{margin-top:12px;font-size:16.5px;color:#4a4d55;max-width:30em}
+.since{display:inline-flex;align-items:center;gap:12px;margin-top:16px;background:var(--ink);color:#e7ebf3;border-radius:14px;padding:9px 16px;font-size:14px;line-height:1.45}
+.since b{font:italic 600 30px/1 var(--num);color:var(--gold2)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:99px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.soft{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.today{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:var(--mute)}
+
+/* 故事 */
+#story{color:#e7ebf3}
+#story h2{color:#fff}
+#story .ch{color:var(--gold2)}
+#story .ch i{background:var(--gold);color:var(--ink)}
+#story .lead{color:#c8d0de}
+.story{display:grid;gap:30px}
+.motto{font:900 clamp(21px,5.2vw,28px)/1.6 var(--serif);margin-top:16px;color:var(--gold2)}
+.motto small{display:block;font:500 14px/1.6 var(--sans);color:#aeb8cb;margin-top:6px}
+.tl{list-style:none;position:relative;margin-top:8px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:rgba(227,196,126,.35)}
+.tl li{position:relative;padding:0 0 22px 32px}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--gold);border:4px solid var(--ink)}
+.tl li:last-child{padding-bottom:0}
+.tl b{display:block;font:italic 600 19px var(--num);color:var(--gold2)}
+.tl h3{font-size:20px;margin:2px 0 4px;color:#fff}
+.tl p{font-size:15.5px;color:#c8d0de}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 64%;scroll-snap-align:start;border-radius:18px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(20,40,75,.7);padding:2px 10px;border-radius:99px}
+.hint{font-size:13px;color:#aeb8cb;margin-top:8px}
+
+/* 商品 */
+#menu{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#fff;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 15px;border-radius:99px;background:var(--cream);color:#4a4d55}
+.cats a.on{background:var(--ink);color:#fff}
+.cat{padding-top:34px;scroll-margin-top:110px}
+.cat h3{font-size:26px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;color:var(--ink)}
+.cat h3 .n0{font:italic 600 22px var(--num);color:var(--gold)}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.fit{margin-top:6px;font-size:15px;color:#4a4d55}
+.cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+.card{border-radius:18px;overflow:hidden;background:var(--cream);display:grid;grid-template-columns:42% 1fr}
+.card img{width:100%;height:100%;min-height:170px;object-fit:cover}
+.card .b{padding:14px 16px;display:flex;flex-direction:column;gap:6px;justify-content:center}
+.card h4{font:900 19px/1.35 var(--serif);color:var(--ink)}
+.card p{font-size:14px;line-height:1.6;color:#4a4d55}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:12px 0;border-bottom:1px dashed #D9CBAE;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13px;line-height:1.5}
+.care{margin-top:14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14.5px;color:#4a4d55}
+.care b{color:var(--navy)}
+.askp{margin-top:10px;font-size:15px;color:var(--mute)}
+.askp a{white-space:nowrap;color:var(--ink);font-weight:700}
+
+/* 訂購 */
+#order{color:#e7ebf3}
+#order h2{color:#fff}
+#order .ch{color:var(--gold2)}
+#order .ch i{background:var(--gold);color:var(--ink)}
+#order .lead{color:#c8d0de}
+.ways3{display:grid;gap:10px;margin-top:24px}
+.way{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 16px;text-decoration:none}
+.way i{font:italic 600 24px var(--num);color:var(--gold2);width:28px;text-align:center}
+.way b{display:block;color:#fff}
+.way span{font-size:13.5px;color:#b9c3d6}
+.way em{font-style:normal;font-size:14px;color:var(--gold2);white-space:nowrap}
+.rule{margin-top:16px;font-size:14px;color:#b9c3d6;border-left:3px solid var(--gold);padding-left:12px}
+.form{margin-top:22px;background:var(--paper);color:var(--text);border-radius:22px;padding:22px}
+.form h3{font-size:24px;color:var(--ink)}
+.form form{display:grid;gap:12px;margin-top:14px}
+.form label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.form input,.form select,.form textarea{font:16px var(--sans);padding:11px 12px;border:1px solid #D6C7A8;border-radius:12px;background:#fff;width:100%;color:var(--text)}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .msg{display:none;background:var(--cream);border-radius:12px;padding:14px;font-size:15px}
+.form .msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.news time{font:600 13px/1.2 var(--num);color:var(--navy);background:var(--cream);border-radius:14px;padding:8px 10px;text-align:center;min-width:66px}
+.news time b{display:block;font:italic 600 25px var(--num);color:var(--ink)}
+.news h3{font-size:19px;color:var(--ink)}
+.news p{font-size:15px;color:#4a4d55;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:14px;margin-top:24px}
+.say blockquote{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 18px 16px;position:relative}
+.say blockquote::before{content:"“";position:absolute;right:16px;top:-8px;font:italic 600 66px/1 var(--num);color:var(--gold)}
+.say q{font:600 17.5px/1.7 var(--serif);quotes:"「" "」";color:var(--ink)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:6px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.score div{background:var(--ink);border-radius:16px;padding:14px 8px;text-align:center;font-size:12.5px;color:#b9c3d6;line-height:1.4}
+.score b{display:block;font:italic 600 36px/1.1 var(--num);color:var(--gold2);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:8px;font:600 30px var(--num);color:var(--gold);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4a4d55;font-size:16px}
+
+/* 來店 */
+#visit{background:#fff}
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.shop h3{font-size:20px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--ink)}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#4a4d55}
+.shop td{font:600 20px var(--num);padding:4px 0}
+.shop tr.me th,.shop tr.me td{color:var(--navy)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:#fff;background:var(--navy);border-radius:5px;padding:0 5px;margin-left:6px}
+.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--cream);aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--navy)}
+
+footer{color:#b9c3d6;font-size:14px;padding:44px 0 40px}
+footer .brand{margin-bottom:14px}
+footer .brand b{color:#fff}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#e7ebf3}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #2c4470;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(250,246,238,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--gold);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{padding:48px 0 64px}
+  .heroGrid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+  .heroText{padding:0;order:-1}
+  .heroMedia{border-radius:24px;overflow:hidden;box-shadow:0 24px 60px -30px rgba(20,40,75,.6)}
+  .slide{height:min(72svh,640px);max-height:none}
+  .arrow{display:grid;place-items:center;position:absolute;bottom:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:22px;cursor:pointer;z-index:4}
+  .arrow.prev{right:66px}.arrow.next{right:16px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:24%}
+  .album{margin:30px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .catgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+  .orderwrap{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+  .form{margin-top:0;padding:30px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:1fr 1fr;gap:16px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.2fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>丸文食品</b><small>光復店・SINCE 1950</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">丸文故事</a><a href="#menu">魚鬆與魚丸</a><a href="#order">訂購</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="wrap heroGrid">
+    <div class="heroMedia">
+      <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+        <figure class="slide"><img src="img/bowl.jpg" alt="白飯上鋪滿金黃色顆粒旗魚鬆"><p>金黃色顆粒旗魚鬆</p></figure>
+        <figure class="slide"><img src="img/front.jpg" alt="藍底金字招牌的丸文食品光復店門口"><p>光復路 30-1 號</p></figure>
+        <figure class="slide"><img src="img/tempura.jpg" alt="鐵盤上剛炸好的花枝排與蝦捲"><p>每天早上現炸天婦羅</p></figure>
+        <figure class="slide"><img src="img/giftbox.jpg" alt="旗魚鬆、鮭魚鬆、鮪魚鬆三包裝禮盒"><p>年節禮盒</p></figure>
+        <figure class="slide"><img src="img/flatlay.jpg" alt="魚鬆、魚酥與丸文提袋、禮盒擺在木桌上"><p>魚鬆・魚酥・伴手禮</p></figure>
+      </div>
+      <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+      <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button></div>
+    </div>
+    <div class="heroText">
+      <p class="k">台中車站旁・光復路・第一市場老店</p>
+      <h1>一包旗魚鬆，<br>台中吃了<em>七十六年</em>。</h1>
+      <p class="sub">從台中第一市場的小攤子開始，選大白旗魚做出金黃色、一顆一顆的旗魚鬆。光復店每天早上現炸天婦羅，手工魚丸、火鍋料、伴手禮也都在這裡。</p>
+      <p class="since"><b>1950</b><span>台中第一市場起家<br>傳到第三代</span></p>
+      <div class="cta">
+        <a class="btn gold" href="tel:0436086789">打電話到光復店</a>
+        <a class="btn soft" href="#menu">看魚鬆與魚丸</a>
+      </div>
+      <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">每天 08:00–21:00</span><a href="#visit">營業時間</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="wave" data-ch="丸文故事">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>丸文故事</p>
+      <h2>自己敢吃，員工敢買，<br>才能賣給客人。</h2>
+      <p class="motto">「使家家戶戶都有一包丸文的旗魚鬆。」<small>— 丸文食品</small></p>
+      <p class="lead">創辦人梁火村先生定下的規矩傳了三代：用最上等的旗魚肉，不靠人工調味料取巧，天還沒亮就開始做，讓一早上門的客人買到最新鮮的。第一市場走入歷史後，丸文搬到綠川西街一帶，就是現在的光復店。</p>
+    </div>
+    <ol class="tl">
+      <li><b>1950</b><h3>第一市場的丸文商號</h3><p>梁家兄弟姐妹在台中第一市場設攤，賣天婦羅、魚鬆和魚丸。</p></li>
+      <li><b>1978</b><h3>從市場到綠川西街</h3><p>第一市場在 1978 年大火後走入歷史，丸文遷到綠川西街（舊稱二頂厝）一帶，繼續做老客人的生意。</p></li>
+      <li><b>2007</b><h3>金黃色顆粒旗魚鬆</h3><p>招牌的金黃色顆粒旗魚鬆獲台灣精緻農業金牌獎。第二代接棒後，在大里工業區蓋了現代化廠房。</p></li>
+      <li><b>2012</b><h3>台中十大伴手禮首獎</h3><p>之後陸續獲得 GSP 認證、台中好禮、台灣百大伴手禮與台灣優良老店。</p></li>
+      <li><b>2026</b><h3>魚你分享盒獲選 TCOD</h3><p>旗魚鬆餅禮盒「魚你分享盒」獲選 2026 TCOD 台中原創設計。</p></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="光復店相簿，可以左右滑">
+      <figure><img src="img/front2.jpg" alt="光復店門口與玻璃門" loading="lazy"><p>店門口</p></figure>
+      <figure><img src="img/counter.jpg" alt="深藍色牆面上的丸文標誌與結帳櫃台" loading="lazy"><p>櫃台</p></figure>
+      <figure><img src="img/inside.jpg" alt="店內的冷藏櫃與木作櫃台" loading="lazy"><p>店內</p></figure>
+      <figure><img src="img/showcase.jpg" alt="冷藏櫃裡一盤盤的魚丸與魚漿" loading="lazy"><p>魚丸冷藏櫃</p></figure>
+      <figure><img src="img/fridge.jpg" alt="丸文食品的冷凍櫃" loading="lazy"><p>冷凍火鍋料</p></figure>
+      <figure><img src="img/tempura2.jpg" alt="現炸的天婦羅擺在鐵盤上" loading="lazy"><p>現炸天婦羅</p></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="menu" data-ch="魚鬆與魚丸">
+  <div class="wrap">
+    <p class="ch"><i>03</i>魚鬆與魚丸</p>
+    <h2>旗魚做的，從飯桌到禮盒。</h2>
+    <p class="lead">店裡的魚鬆、魚丸、天婦羅都用旗魚做。旗魚鬆可以在店裡先嚐一口再挑；魚丸和天婦羅超過四十種，送禮、煮火鍋、帶便當都找得到。</p>
+    <p class="askp">價格請洽店家：<a href="tel:0436086789">04-3608-6789</a></p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c0">魚鬆・魚酥</a><a href="#c1">魚丸・天婦羅</a><a href="#c2">禮盒</a><a href="#c3">茶點・隨手包</a><a href="#c4">年菜</a></nav></div>
+
+    <div class="catgrid">
+    <div class="cat" id="c0">
+      <h3><span class="n0">01</span>魚鬆・魚酥<small>店裡的招牌</small></h3>
+      <p class="fit">大白旗魚做的魚鬆，一顆一顆有嚼勁，越嚼越香。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/floss.jpg" alt="一大盤金黃色顆粒旗魚鬆" loading="lazy" style="object-position:72% 55%"></figure>
+          <div class="b"><h4>金黃色顆粒旗魚鬆</h4><p>丸文獨有的顆粒口感，入口先是鬆香，越嚼越鮮。不加豌豆粉，用旗魚肉炒成。</p></div></article>
+        <article class="card"><figure><img src="img/floss_bag.jpg" alt="古早味旗魚鬆包裝" loading="lazy"></figure>
+          <div class="b"><h4>古早味旗魚鬆</h4><p>從小吃到大的味道，配白飯、稀飯、饅頭都對味。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">銀養旗魚鬆<small>大白旗魚做的另一款魚鬆</small></span></li>
+        <li><span class="n">旗魚酥・鮭魚酥・鮪魚酥・虱目魚酥<small>旗魚、鮭魚、鮪魚、虱目魚四種魚做的魚酥</small></span></li>
+        <li><span class="n">波霸魚鬆球<small>挑出來的大顆魚鬆珍珠</small></span></li>
+        <li><span class="n">肉鬆・肉乾・肉絲</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c1">
+      <h3><span class="n0">02</span>魚丸・天婦羅<small>超過四十種</small></h3>
+      <p class="fit">買進整條旗魚，去掉皮下的深色肉、挑好的部位做魚丸，所以魚丸裡外都是白的。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/tempura.jpg" alt="現炸的花枝排與蝦捲" loading="lazy"></figure>
+          <div class="b"><h4>現炸天婦羅</h4><p>光復店每天早上現炸，花枝排、蝦捲剛起鍋。</p></div></article>
+        <article class="card"><figure><img src="img/crispball.jpg" alt="一盤旗魚脆丸" loading="lazy"></figure>
+          <div class="b"><h4>手工旗魚丸</h4><p>用旗魚漿做的手工丸子，旗魚脆丸、旗魚貢丸都有。</p></div></article>
+        <article class="card"><figure><img src="img/squidball.jpg" alt="串起來的花枝丸" loading="lazy"></figure>
+          <div class="b"><h4>手工花枝丸</h4><p>旗魚漿裡包進花枝，咬得到塊。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">爆漿福州丸</span></li>
+        <li><span class="n">香菇丸・三絲丸・起司丸・冠肉丸</span></li>
+        <li><span class="n">蝦捲・花枝排・大肉捲<small>旗魚漿加青豆仁、花枝、瘦肉</small></span></li>
+        <li><span class="n">野菜天婦羅・牛蒡天婦羅<small>旗魚漿加時令蔬菜</small></span></li>
+        <li><span class="n">上等旗魚漿<small>回家自己包、自己炸</small></span></li>
+        <li><span class="n">冬季火鍋料<small>蝦餃、魚餃與各式丸子</small></span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c2">
+      <h3><span class="n0">03</span>禮盒<small>過年・中秋・端午</small></h3>
+      <p class="fit">台中人送禮的老選擇，盒子有提袋，送長輩、送客戶都體面。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/giftbox.jpg" alt="鮭、旗、鮪三款魚鬆禮盒" loading="lazy"></figure>
+          <div class="b"><h4>極饌魚鬆職人禮盒</h4><p>銀養旗魚鬆加上旗魚酥、鮭魚酥、鮪魚酥、虱目魚酥，一盒五種。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">招牌魚鬆酥大禮盒<small>魚鬆加四種魚酥</small></span></li>
+        <li><span class="n">魚你分享盒<small>旗魚鬆餅禮盒，2026 TCOD 獲選</small></span></li>
+        <li><span class="n">時光之味旗魚鬆餅三層分享盒<small>丸文 × 鐵鹿聯名，旗魚鬆餅、魚鬆與鮭魚酥隨手包</small></span></li>
+        <li><span class="n">三口餅禮盒<small>古早味旗魚鬆加三口餅</small></span></li>
+        <li><span class="n">麵麵俱到魚多多禮盒<small>古早味旗魚鬆加魚寶麵</small></span></li>
+        <li><span class="n">經典肉多多大禮盒</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c3">
+      <h3><span class="n0">04</span>茶點・隨手包<small>泡茶、上班、出門</small></h3>
+      <p class="fit">小包裝好帶，辦公室團購、招待客人都方便。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/snackpack.jpg" alt="魚鬆與魚酥隨手包" loading="lazy"></figure>
+          <div class="b"><h4>魚鬆・魚酥隨手包</h4><p>一小包一餐，撕開撒在飯上就好。</p></div></article>
+        <article class="card"><figure><img src="img/yubao.jpg" alt="魚寶麵與魚寶醬" loading="lazy"></figure>
+          <div class="b"><h4>魚寶麵・魚寶醬</h4><p>麵條裡揉進旗魚肉，還有旗魚做的 XO 醬。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">顆粒旗魚鬆餅<small>綠豆沙餡拌旗魚鬆，外皮酥鬆，鹹甜鹹甜</small></span></li>
+        <li><span class="n">風華茶點<small>鮪魚糖、鮭魚丁角、麻辣與塔香鱈魚切片、波霸鱈魚條</small></span></li>
+        <li><span class="n">沖泡杯湯</span></li>
+        <li><span class="n">素食系列</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c4">
+      <h3><span class="n0">05</span>年菜<small>2027 旗羊開泰</small></h3>
+      <p class="fit">八道旗魚年菜，約 6–8 人份，解凍加熱就上桌。</p>
+      <ul class="rows">
+        <li><span class="n">旗聚龍盛佛跳牆<small>1600g 大份量，料多湯濃</small></span></li>
+        <li><span class="n">旗魚腹照燒米糕<small>米粒吸飽照燒醬汁，鋪上旗魚腹肉</small></span></li>
+        <li><span class="n">旗魚龍躍紅獅頭</span></li>
+        <li><span class="n">金玉滿堂旗魚排</span></li>
+        <li><span class="n">旗魚龍舞高麗卷</span></li>
+        <li><span class="n">其他年菜<small>三杯魚、菊花豬、蓮子湯等，整組可宅配</small></span></li>
+      </ul>
+      <p class="care"><b>年菜宅配</b>　1 月 15 日前下單可指定出貨日。早鳥組合請洽光復店或官網。</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="order" class="wave" data-ch="訂購">
+  <div class="wrap orderwrap">
+    <div>
+      <p class="ch"><i>04</i>訂購</p>
+      <h2>要送禮、要訂量，<br>先打一通電話。</h2>
+      <p class="lead">禮盒、年菜、公司團購，或想在光復店先留貨，打電話最快。也可以在官網或 LINE 下單宅配。</p>
+      <div class="ways3">
+        <a class="way" href="tel:0436086789"><i>T</i><span><b>光復店電話</b>04-3608-6789</span><em>撥打 ›</em></a>
+        <a class="way" href="https://page.line.me/bkn3781u" target="_blank" rel="noopener"><i>L</i><span><b>LINE 官方帳號</b>丸文食品-旗聚一堂</span><em>前往 ›</em></a>
+        <a class="way" href="https://www.wan-wen.com.tw/" target="_blank" rel="noopener"><i>W</i><span><b>丸文官網</b>線上購物・宅配</span><em>前往 ›</em></a>
+      </div>
+      <p class="rule">詢問時附上：要什麼品項、數量、自取或宅配、需要的日期。企業送禮與旗魚鬆、手工魚丸代工也可以談。</p>
+    </div>
+    <div class="form">
+      <h3>訂購詢問單</h3>
+      <form id="orderForm">
+        <div class="two">
+          <label>想要什麼<select name="what" required>
+            <option value="">請選擇</option>
+            <option>旗魚鬆・魚酥</option><option>魚丸・天婦羅</option><option>禮盒</option><option>茶點・隨手包</option><option>2027 年菜</option><option>企業送禮</option><option>代工</option>
+          </select></label>
+          <label>數量<input name="qty" inputmode="numeric" value="1"></label>
+        </div>
+        <div class="two">
+          <label>怎麼拿<select name="how"><option>光復店自取</option><option>宅配</option><option>還不確定</option></select></label>
+          <label>需要的日期<input name="date" type="date" required></label>
+        </div>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label>備註<textarea name="note" rows="2" placeholder="例：送長輩，要附提袋"></textarea></label>
+        <div class="btns">
+          <button class="btn gold" type="submit">送出詢問</button>
+          <a class="btn ink" href="tel:0436086789">直接打電話</a>
+        </div>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="消息">
+  <div class="wrap">
+    <p class="ch"><i>05</i>最新消息</p>
+    <h2>店裡最近的事</h2>
+    <div class="news">
+      <article><time datetime="2026-12-24">2026<b>12/24</b></time><div><h3>2027 旗羊開泰年菜</h3><p>8 道旗魚年菜加 2 道，約 6–8 人份，解凍加熱就上桌。早鳥優惠中，1/15 前下單可指定出貨日。</p></div></article>
+      <article><time datetime="2026-12-22">2026<b>12/22</b></time><div><h3>新品旗肌珍饌禮盒</h3><p>2027 新品旗肌飲，搭配旗魚鬆隨手包一起送。銀箔禮盒、深藍提把。伴手禮專區有早鳥優惠。</p></div></article>
+      <article><time datetime="2026-10-06">2026<b>10/6</b></time><div><h3>魚你分享盒獲選 TCOD</h3><p>旗魚鬆餅禮盒「魚你分享盒」獲選 2026 TCOD 台中原創設計。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>06</i>評價</p>
+    <h2>吃過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>好喜歡吃你們家的銀養魚鬆還有爆漿福州丸，吃了你們家後，別家都吃不習慣。真的是真材實料！重點是服務態度超棒的～</q><cite>— 陳○婷</cite></blockquote>
+      <blockquote><q>旗魚鬆從小吃到大，配粥白飯饅頭都很讚，絕佳飯友。禮盒包裝精緻，日本朋友帶回去，全家都很喜歡！</q><cite>— Gemma Ke-Jing Lai</cite></blockquote>
+      <blockquote><q>魚鬆、魚丸、甜不辣好吃，服務親切。</q><cite>— owl wei</cite></blockquote>
+      <blockquote><q>門市採光明亮，服務人員很親切，禮盒多款可選，從食材選擇及製程上，就可以看到很用心！</q><cite>— vickey wei</cite></blockquote>
+      <blockquote><q>魚丸超紮實，真材實料，大推薦～</q><cite>— 張○尼</cite></blockquote>
+      <blockquote><q>新鮮的食材就是好吃，魚鬆魚丸都好吃。</q><cite>— lo p</cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>4.8</b>Google 評分<br>（470 則，2026/12）</div>
+      <div><b>1950</b>第一市場<br>起家</div>
+      <div><b>40+</b>種魚丸<br>與天婦羅</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>光復店幾點開？</summary><p>每天 08:00–21:00。實際以店家公告為準，過年前後可先打 04-3608-6789 確認。</p></details>
+      <details><summary>價錢大概多少？</summary><p>各品項與禮盒的價格請直接打電話到光復店詢問，或上丸文官網查看。</p></details>
+      <details><summary>可以先試吃嗎？</summary><p>招牌金黃色顆粒旗魚鬆，來店裡可以先嚐一口再挑。</p></details>
+      <details><summary>天婦羅什麼時候去最新鮮？</summary><p>光復店每天早上現炸，花枝排、蝦捲早上剛起鍋。</p></details>
+      <details><summary>魚丸怎麼帶回家？</summary><p>魚丸、天婦羅、火鍋料是冷藏與冷凍品，遠一點的路程建議帶保冷袋，回家盡快冰起來。</p></details>
+      <details><summary>可以宅配嗎？</summary><p>可以。丸文官網、LINE 官方帳號都能下單宅配，年菜 1/15 前下單可指定出貨日。</p></details>
+      <details><summary>公司要大量送禮？</summary><p>有企業訂購，也接旗魚鬆與手工魚丸代工。打電話說明品項、數量和日期。</p></details>
+      <details><summary>怎麼來？好停車嗎？</summary><p>就在台中車站旁，步行約 6 分鐘。附近停車請先問店家，搭火車或公車來最方便。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" data-ch="來店">
+  <div class="wrap">
+    <p class="ch"><i>08</i>來店</p>
+    <h2>怎麼來</h2>
+    <p class="lead">台中市中區光復路 30-1 號，綠川旁。找藍底金字的「丸文食品」招牌。</p>
+    <div class="visit">
+      <div style="display:grid;gap:12px;align-content:start">
+        <div class="shop">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="1"><th>週一</th><td>08:00–21:00</td></tr>
+            <tr data-d="2"><th>週二</th><td>08:00–21:00</td></tr>
+            <tr data-d="3"><th>週三</th><td>08:00–21:00</td></tr>
+            <tr data-d="4"><th>週四</th><td>08:00–21:00</td></tr>
+            <tr data-d="5"><th>週五</th><td>08:00–21:00</td></tr>
+            <tr data-d="6"><th>週六</th><td>08:00–21:00</td></tr>
+            <tr data-d="0"><th>週日</th><td>08:00–21:00</td></tr>
+          </table>
+          <p class="note" style="margin-top:6px">實際以店家公告為準。</p>
+        </div>
+        <ul class="ways">
+          <li><b>電話</b><span><a href="tel:0436086789">04-3608-6789</a></span></li>
+          <li><b>火車</b><span>台中車站下車，往綠川方向步行約 6 分鐘</span></li>
+          <li><b>停車</b><span>附近停車請先問店家</span></li>
+        </ul>
+        <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E6%96%87%E9%A3%9F%E5%93%81%E5%85%89%E5%BE%A9%E5%BA%97&query_place_id=ChIJscPhyBQ9aTQRyMwhRkyzJ3A" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="丸文食品光復店地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E4%B8%B8%E6%96%87%E9%A3%9F%E5%93%81%E5%85%89%E5%BE%A9%E5%BA%97%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80%E5%85%89%E5%BE%A9%E8%B7%AF30-1%E8%99%9F&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wave">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>丸文食品</b><small>光復店・SINCE 1950</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>400 台中市中區光復路 30-1 號<br>每天 08:00–21:00</div>
+      <div><h4>聯絡</h4>電話 <a href="tel:0436086789">04-3608-6789</a><br>官網 <a href="https://www.wan-wen.com.tw/" target="_blank" rel="noopener">wan-wen.com.tw</a><br>LINE <a href="https://page.line.me/bkn3781u" target="_blank" rel="noopener">丸文食品-旗聚一堂</a></div>
+      <div><h4>社群</h4><a href="https://www.facebook.com/fish36086789/" target="_blank" rel="noopener">Facebook 丸文食品-傳承一甲子的旗魚鬆</a><br><a href="https://www.instagram.com/wanwen.ig/" target="_blank" rel="noopener">Instagram @wanwen.ig</a></div>
+    </div>
+    <p class="credit">網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn gold" href="tel:0436086789">打電話</a>
+  <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E6%96%87%E9%A3%9F%E5%93%81%E5%85%89%E5%BE%A9%E5%BA%97&query_place_id=ChIJscPhyBQ9aTQRyMwhRkyzJ3A" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// 訂購詢問單：不送出任何資料
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>要訂購請打 <a href="tel:0436086789">04-3608-6789</a>。';
+  m.classList.add('on');
+});
+
+// 首屏輪播
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+
+// 營業狀態（台灣時間）：每天 08:00–21:00
+const OPEN = [480, 1260];
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), open = t.min >= OPEN[0] && t.min < OPEN[1];
+  const label = open ? '營業時段' : '休息中';
+  const txt = open ? `今天 ${hm(OPEN[1])} 打烊` : t.min < OPEN[0] ? `今天 ${hm(OPEN[0])} 開` : `明天 ${hm(OPEN[0])} 開`;
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt;
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+status(); setInterval(status, 60000);
+
+// 章節分頁列亮燈＋進度條＋分類亮燈
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+// 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+<!-- 電腦版：可左右滑的相簿加箭頭＋滑鼠拖曳（手機不受影響） -->
+<style>
+@media (hover:hover) and (pointer:fine){
+  .sx{position:relative}
+  .sx-b{position:absolute;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#222;box-shadow:0 2px 10px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;z-index:3}
+  .sx-b:focus-visible{outline:2px solid #222;outline-offset:2px}
+  .sx-b.l{left:8px}.sx-b.r{right:8px}
+  .sx-b[disabled]{opacity:0;pointer-events:none}
+  .sx>[aria-label]{cursor:grab}
+  .sx>.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+}
+</style>
+<script>
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.querySelectorAll('[aria-label*="左右滑"]:not(.slides)').forEach(function (s) {
+  var w = document.createElement('div'); w.className = 'sx'; s.parentNode.insertBefore(w, s); w.appendChild(s);
+  var mk = function (c, t, d) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sx-b ' + c; b.textContent = t; b.setAttribute('aria-label', d < 0 ? '往左看' : '往右看');
+    b.onclick = function () { s.scrollBy({ left: d * s.clientWidth * 0.8, behavior: 'smooth' }); }; w.appendChild(b); return b; };
+  var l = mk('l', '‹', -1), r = mk('r', '›', 1);
+  var upd = function () { var y = s.offsetTop + s.offsetHeight / 2 + 'px'; l.style.top = r.style.top = y;
+    l.disabled = s.scrollLeft < 4; r.disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; };
+  s.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); addEventListener('load', upd); upd();
+  var x0 = null, sl0 = 0, moved = false;
+  s.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button) return; x0 = e.clientX; sl0 = s.scrollLeft; moved = false; });
+  s.addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0;
+    if (!moved && Math.abs(d) > 5) { moved = true; s.classList.add('drag'); s.setPointerCapture(e.pointerId); } if (moved) s.scrollLeft = sl0 - d; });
+  var end = function () { if (x0 === null) return; x0 = null; if (moved) { var p = s.scrollLeft; s.classList.remove('drag'); s.scrollLeft = p; } };
+  s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
+  s.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  s.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  var h = w.nextElementSibling; if (h && h.classList.contains('hint')) h.textContent = h.textContent.replace('左右滑', '按箭頭或拖曳');
+});
+</script>
+</body>
+</html>
