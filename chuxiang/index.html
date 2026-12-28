@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>初享甜品店｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="台中西區模範街巷子裡的一人甜品小店。脆皮熊熊雞蛋糕一份四隻現點現做，還有巴斯克乳酪蛋糕、檸檬生乳酪、生乳酪冰塔與手工巧克力布朗尼餅乾。">
+<meta name="theme-color" content="#B9814F">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"初享甜品店","alternateName":"初享甜品屋（脆皮熊熊雞蛋糕）","address":{"@type":"PostalAddress","streetAddress":"雙龍里模範街29號","addressLocality":"西區","addressRegion":"臺中市","postalCode":"403","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":24.1495679,"longitude":120.666342},"openingHours":"Mo-Sa 11:00-20:00","sameAs":["https://www.instagram.com/o_i_e12138/","https://www.facebook.com/61578881631444","https://www.threads.com/@o_i_e12138","https://line.me/R/ti/p/@253bdkfr"]}</script>
+<style>
+:root{--kraft:#B9814F;--kraftl:#F3E2CD;--cocoa:#4B2E22;--coral:#E0683B;--peach:#F7DCCB;--cream:#FFF8EF;--line:#EADBC8;--text:#4A3A31;--mute:#8A7566;--chalk:#2F3B34;--lime:#9DBA4A;
+  --hand:'LXGW WenKai TC','Kaiti TC','DFKai-SB','PingFang TC','Microsoft JhengHei',serif;--num:'Fredoka','LXGW WenKai TC',sans-serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--cream);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--hand);font-weight:700;line-height:1.35;letter-spacing:.02em}
+h2{font-size:clamp(30px,7.2vw,46px);color:var(--cocoa)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+figure{position:relative}
+
+.plat{background:var(--cocoa);color:#e9d6c4;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.plat a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav{background:var(--cream)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;background:#ddd;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--kraft)}
+.brand b{font:700 21px var(--hand);letter-spacing:.12em;color:var(--cocoa)}
+.brand small{display:block;font:600 12px/1.2 var(--num);letter-spacing:.22em;color:var(--kraft)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--text)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#a79b92}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--coral);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(255,248,239,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#9a8474;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--coral);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--cocoa)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--sans);color:var(--kraft);margin-bottom:12px;letter-spacing:.16em}
+.ch i{font:600 15px/1.5 var(--num);font-style:normal;color:#fff;background:var(--kraft);border-radius:10px 10px 10px 2px;padding:0 9px}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#6a564a}
+
+/* 牛皮紙車線 */
+.stitch{height:22px;background:var(--kraft);position:relative}
+.stitch::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed rgba(255,248,239,.75)}
+
+/* 首屏 */
+.hero{padding:0 0 40px;background:linear-gradient(180deg,var(--peach) 0,var(--cream) 100%)}
+.heroMedia{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:50svh;min-height:320px;max-height:560px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:36px;font-size:13px;color:#fff;background:rgba(75,46,34,.66);padding:3px 11px;border-radius:99px}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.6);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:#fff}
+.arrow{display:none}
+.heroText{padding:26px 0 0}
+.heroText .k{font-size:14px;letter-spacing:.12em;color:var(--kraft);font-weight:700}
+.heroText h1{font-size:clamp(36px,9.4vw,54px);margin-top:6px;color:var(--cocoa)}
+.heroText h1 em{font-style:normal;color:var(--coral)}
+.heroText .sub{margin-top:12px;font-size:16.5px;color:#6a564a;max-width:30em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;list-style:none}
+.tags li{font-size:13.5px;background:#fff;border:1px dashed var(--kraft);border-radius:99px;padding:3px 12px;color:var(--cocoa)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:99px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.line{background:#06C755;color:#fff}
+.btn.coral{background:var(--coral);color:#fff}
+.btn.cocoa{background:var(--cocoa);color:#fff}
+.btn.soft{background:#fff;color:var(--cocoa);border:1px solid var(--line)}
+.today{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:20px;padding-top:16px;border-top:1px dashed var(--line);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:var(--mute)}
+
+/* 關於 */
+.story{display:grid;gap:30px}
+.motto{font:700 clamp(20px,5vw,25px)/1.7 var(--hand);margin-top:16px;color:var(--coral)}
+.motto small{display:block;font:500 14px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.facts{list-style:none;display:grid;gap:12px}
+.facts li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
+.facts b{font:600 26px/1 var(--num);color:#fff;background:var(--kraft);width:44px;height:44px;border-radius:50% 50% 46% 46%;display:grid;place-items:center;position:relative}
+.facts b::before,.facts b::after{content:"";position:absolute;top:-5px;width:15px;height:15px;border-radius:50%;background:var(--kraft)}
+.facts b::before{left:-2px}.facts b::after{right:-2px}
+.facts h3{font-size:20px;color:var(--cocoa)}
+.facts p{font-size:15.5px;color:#6a564a}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 72%;scroll-snap-align:start;border-radius:20px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(75,46,34,.66);padding:2px 10px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 菜單 */
+#menu{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#fff;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 15px;border-radius:99px;background:var(--kraftl);color:#7a5537}
+.cats a.on{background:var(--coral);color:#fff}
+.cat{padding-top:34px;scroll-margin-top:110px}
+.cat h3{font-size:27px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;color:var(--cocoa)}
+.cat h3 .n0{font:600 20px var(--num);color:var(--coral)}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.fit{margin-top:6px;font-size:15px;color:#6a564a}
+.cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+.card{border-radius:20px;overflow:hidden;background:var(--cream);border:1px solid var(--line);display:grid;grid-template-columns:42% 1fr}
+.card img{width:100%;height:100%;min-height:170px;object-fit:cover}
+.card .b{padding:14px 16px;display:flex;flex-direction:column;gap:6px;justify-content:center}
+.card h4{font:700 20px/1.35 var(--hand);color:var(--cocoa)}
+.card p{font-size:14px;line-height:1.6;color:#6a564a}
+.card em{font-style:normal;font-size:12px;font-weight:700;color:var(--coral);letter-spacing:.08em}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:12px 0;border-bottom:1px dashed #e2cfb9;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13px;line-height:1.5}
+.rows .star{color:var(--coral);font-size:13px;font-weight:700;white-space:nowrap}
+.care{margin-top:14px;background:var(--kraftl);border-radius:16px;padding:14px 16px;font-size:14.5px;color:#5d4535}
+.care b{color:var(--coral)}
+.askp{margin-top:10px;font-size:15px;color:var(--mute)}
+.askp a{white-space:nowrap;color:var(--cocoa);font-weight:700}
+
+/* 預訂（黑板） */
+#order{background:var(--chalk);color:#e6ece6}
+#order h2{color:#fff}
+#order .ch{color:#f3e7b7}
+#order .ch i{background:#f3e7b7;color:var(--chalk)}
+#order .lead{color:#d9e2db}
+.ways3{display:grid;gap:10px;margin-top:24px}
+.way{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:rgba(255,255,255,.07);border:1.5px dashed rgba(255,255,255,.35);border-radius:16px;padding:14px 16px;text-decoration:none}
+.way i{font:600 20px var(--num);font-style:normal;color:var(--chalk);background:#f3e7b7;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.way b{display:block;color:#fff}
+.way span{font-size:13.5px;color:#cbd6cd}
+.way em{font-style:normal;font-size:14px;color:#fff;white-space:nowrap}
+.rule{margin-top:16px;font-size:14px;color:#d9e2db;border-left:3px solid #f3e7b7;padding-left:12px}
+.form{margin-top:22px;background:var(--cream);color:var(--text);border-radius:22px;padding:22px}
+.form h3{font-size:25px;color:var(--cocoa)}
+.form form{display:grid;gap:12px;margin-top:14px}
+.form label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.form input,.form select,.form textarea{font:16px var(--sans);padding:11px 12px;border:1px solid #dcc8b2;border-radius:12px;background:#fff;width:100%;color:var(--text)}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .msg{display:none;background:var(--peach);border-radius:12px;padding:14px;font-size:15px}
+.form .msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 18px}
+.news time{font:600 13px/1.2 var(--num);color:var(--kraft);background:var(--kraftl);border-radius:14px;padding:8px 10px;text-align:center;min-width:66px}
+.news time b{display:block;font:600 23px var(--num);color:var(--cocoa)}
+.news h3{font-size:20px;color:var(--cocoa)}
+.news p{font-size:15px;color:#6a564a;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:14px;margin-top:24px}
+.say blockquote{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 18px 16px;position:relative}
+.say blockquote::before{content:"“";position:absolute;right:16px;top:-6px;font:600 60px/1 var(--num);color:var(--kraft)}
+.say q{font:400 18px/1.75 var(--hand);quotes:"「" "」";color:var(--cocoa)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:6px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.score div{background:var(--kraftl);border-radius:16px;padding:14px 8px;text-align:center;font-size:12.5px;color:#6a564a;line-height:1.4}
+.score b{display:block;font:600 34px/1.1 var(--num);color:var(--coral);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:500 28px var(--num);color:var(--coral);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#6a564a;font-size:16px}
+
+/* 來店 */
+#visit{background:#fff}
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:16px 18px}
+.shop h3{font-size:21px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--cocoa)}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#6a564a}
+.shop td{font:600 19px var(--num);padding:4px 0;color:var(--cocoa)}
+.shop td.off{font:500 15px var(--sans);color:var(--mute)}
+.shop tr.me th,.shop tr.me td{color:var(--coral)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:#fff;background:var(--coral);border-radius:5px;padding:0 5px;margin-left:6px}
+.find{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:12px}
+.find img{width:120px;height:200px;object-fit:cover;border-radius:14px}
+.find b{font:700 19px var(--hand);color:var(--cocoa);display:block}
+.find p{font-size:14.5px;color:#6a564a;margin-top:4px}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--kraftl);aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px dashed var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--kraft)}
+
+footer{background:var(--cocoa);color:#dcc6b4;font-size:14px;padding:44px 0 40px}
+footer .brand{margin-bottom:14px}
+footer .brand b{color:#fff}
+footer .brand small{color:#f1c9a5}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#fbeee2}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #6a4a3a;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,248,239,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--coral);color:#fff;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{padding:48px 0 64px}
+  .heroGrid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+  .heroText{padding:0;order:-1}
+  .heroMedia{border-radius:28px;overflow:hidden;box-shadow:0 24px 60px -30px rgba(75,46,34,.6)}
+  .slide{height:min(72svh,640px);max-height:none}
+  .arrow{display:grid;place-items:center;position:absolute;bottom:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--cocoa);font-size:22px;cursor:pointer;z-index:4}
+  .arrow.prev{right:66px}.arrow.next{right:16px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:32%}
+  .album{margin:30px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .catgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+  .orderwrap{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+  .form{margin-top:0;padding:30px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:1fr 1fr;gap:16px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.2fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>初享甜品店</b><small>O.I.E</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時段</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">關於初享</a><a href="#menu">甜點菜單</a><a href="#order">預訂・宅配</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="wrap heroGrid">
+    <div class="heroMedia">
+      <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+        <figure class="slide"><img src="img/egg_plate.jpg" alt="白盤上四隻熊熊造型雞蛋糕"><p>熊熊雞蛋糕，一份四隻</p></figure>
+        <figure class="slide"><img src="img/board.jpg" alt="寫著「熊熊雞蛋糕 一份四隻」的小黑板與小熊擺飾" style="object-position:50% 40%"><p>現點現做</p></figure>
+        <figure class="slide"><img src="img/choco_basque.jpg" alt="切成六塊的巧克力巴斯克乳酪蛋糕"><p>巧克力巴斯克</p></figure>
+        <figure class="slide"><img src="img/lemon_cheese.jpg" alt="撒上檸檬皮的檸檬生乳酪蛋糕"><p>檸檬生乳酪</p></figure>
+        <figure class="slide"><img src="img/cookie.jpg" alt="烤盤上一排排印著小熊的布朗尼餅乾"><p>手工巧克力布朗尼餅乾</p></figure>
+      </div>
+      <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+      <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button></div>
+    </div>
+    <div class="heroText">
+      <p class="k">台中西區・模範街 31 巷・手作甜品</p>
+      <h1>轉角遇見熊，<br>一份<em>四隻</em>剛出爐。</h1>
+      <p class="sub">勤美、草悟廣場附近巷子裡的一人甜品小店。脆皮熊熊雞蛋糕現點現做，還有巴斯克乳酪蛋糕、檸檬生乳酪、生乳酪冰塔和手工布朗尼餅乾。</p>
+      <ul class="tags"><li>現點現做</li><li>純手作甜品</li><li>LINE 預訂</li><li>可宅配</li></ul>
+      <div class="cta">
+        <a class="btn line" href="https://line.me/R/ti/p/@253bdkfr" target="_blank" rel="noopener">LINE 預訂</a>
+        <a class="btn soft" href="#menu">看甜點菜單</a>
+      </div>
+      <p class="today"><span class="pill" id="pill2"><i></i><span>營業時段</span></span><span id="todayTxt">週一至週六 11:00–20:00</span><a href="#visit">營業時間</a></p>
+    </div>
+  </div>
+</section>
+<div class="stitch" aria-hidden="true"></div>
+
+<section id="story" data-ch="關於初享">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>關於初享</p>
+      <h2>秉持著初衷，<br>一個人把甜品做好。</h2>
+      <p class="motto">「秉持著初衷，用最新鮮的材料食材，做出甜品呈現給顧客，不定時出新試做甜品。」<small>— 初享甜品店</small></p>
+      <p class="lead">2023 年 8 月在台中北區柳川旁開幕，從手工奶酪、巧克力慕斯和仙草甘茶開始；同年 9 月做出第一顆巴斯克乳酪蛋糕，之後加入熊熊雞蛋糕。2025 年 8 月過了兩週年，2026 年 8 月搬到西區模範街。備料、烘烤到包裝，一直都是老闆一個人。</p>
+    </div>
+    <ul class="facts">
+      <li><b>1</b><div><h3>一款甜品，試到滿意才上架</h3><p>芒果奶酪前前後後試做了十幾二十次，才做出想端給客人的味道。</p></div></li>
+      <li><b>2</b><div><h3>外脆內軟的熊熊雞蛋糕</h3><p>小熊造型，一份四隻，點了才開始烤。原味之外，還有起司、黑糖麻糬、巧克力、花生和卡士達系列。</p></div></li>
+      <li><b>3</b><div><h3>純鮮奶，不添加一滴水</h3><p>雞蛋糕麵糊用純鮮奶調製。檸檬生乳酪選用加州奶油乳酪和新鮮檸檬。</p></div></li>
+      <li><b>4</b><div><h3>一人作業，先訂免等</h3><p>店裡只有老闆一個人，想吃的口味可以先用 LINE 官方帳號預訂，到店直接取。</p></div></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="店裡的相簿，可以左右滑">
+      <figure><img src="img/stall2023.jpg" alt="2023 年掛著「初享 甜品屋」招牌的木造小攤"><p>2023 年開幕時的木造小攤</p></figure>
+      <figure><img src="img/mango.jpg" alt="上層是芒果果肉的芒果奶酪"><p>試做十幾次的芒果奶酪</p></figure>
+      <figure><img src="img/pannacotta.jpg" alt="木砧板上的手工奶酪與一瓶仙草甘茶"><p>手工奶酪配仙草甘茶</p></figure>
+      <figure><img src="img/egg_tray.jpg" alt="鐵網上剛出爐的熊熊雞蛋糕"><p>剛出爐的熊熊</p></figure>
+      <figure><img src="img/group.jpg" alt="桌上排滿印著小熊的牛皮紙袋"><p>團體訂購打包中</p></figure>
+      <figure><img src="img/shiba.jpg" alt="店裡的柴犬小擺飾與初享名片"><p>櫃台上的小擺飾</p></figure>
+      <figure><img src="img/bear_hang.jpg" alt="吊在店門口的小熊擺飾"><p>店門口的小熊</p></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="menu" data-ch="甜點菜單">
+  <div class="wrap">
+    <p class="ch"><i>03</i>甜點菜單</p>
+    <h2>雞蛋糕、巴斯克，<br>和一盒手工餅乾。</h2>
+    <p class="lead">雞蛋糕現點現做；巴斯克、生乳酪每日限量，賣完為止。整顆 6 吋、冰塔和餅乾禮盒請先預訂。</p>
+    <p class="askp">價格請洽店家 <a href="https://www.instagram.com/o_i_e12138/" target="_blank" rel="noopener">IG @o_i_e12138</a> 或 <a href="https://line.me/R/ti/p/@253bdkfr" target="_blank" rel="noopener">LINE 官方帳號</a></p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="菜單分類"><a href="#c0">熊熊雞蛋糕</a><a href="#c1">巴斯克</a><a href="#c2">生乳酪・冰塔</a><a href="#c3">餅乾・小點</a><a href="#c4">飲品</a></nav></div>
+
+    <div class="catgrid">
+    <div class="cat" id="c0">
+      <h3><span class="n0">01</span>熊熊雞蛋糕<small>一份四隻・現點現做</small></h3>
+      <p class="fit">外脆內軟，熱熱吃最好；起司口味趁熱會拉絲。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/egg_plate.jpg" alt="四隻原味熊熊雞蛋糕" loading="lazy"></figure>
+          <div class="b"><em>人氣款</em><h4>經典原味</h4><p>麵糊用純鮮奶調製，不添加一滴水。</p></div></article>
+        <article class="card"><figure><img src="img/egg_tray.jpg" alt="剛出爐、邊緣脆脆的熊熊雞蛋糕" loading="lazy"></figure>
+          <div class="b"><em>人氣款</em><h4>香濃起司</h4><p>牽絲起司內餡，趁熱咬開會拉得很長。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">黑糖麻糬</span><span class="star">人氣款</span></li>
+        <li><span class="n">濃郁巧克力</span></li>
+        <li><span class="n">草莓巧克力</span></li>
+        <li><span class="n">檸檬巧克力</span></li>
+        <li><span class="n">香濃花生</span></li>
+        <li><span class="n">原味卡士達<small>每日限量</small></span></li>
+        <li><span class="n">抹茶卡士達<small>每日限量</small></span></li>
+        <li><span class="n">巧克力卡士達<small>每日限量</small></span></li>
+      </ul>
+      <p class="care"><b>小提醒</b>　現點現做，一人作業需要等一下；想省時間可以先用 LINE 預訂。</p>
+    </div>
+
+    <div class="cat" id="c1">
+      <h3><span class="n0">02</span>巴斯克乳酪蛋糕<small>單片・6 吋整顆</small></h3>
+      <p class="fit">單片每日限量，整顆 6 吋請先預訂。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/basque.jpg" alt="一片經典原味巴斯克乳酪蛋糕" loading="lazy"></figure>
+          <div class="b"><h4>經典原味巴斯克</h4><p>2023 年 9 月第一顆巴斯克誕生，從那時做到現在。</p></div></article>
+        <article class="card"><figure><img src="img/choco_basque.jpg" alt="切開的巧克力巴斯克" loading="lazy"></figure>
+          <div class="b"><h4>巧克力巴斯克</h4><p>單片或 6 吋整顆。</p></div></article>
+        <article class="card"><figure><img src="img/basque_box.jpg" alt="印著小熊與 Just for you 的白色蛋糕盒" loading="lazy"></figure>
+          <div class="b"><em>需預訂</em><h4>6 吋整顆巴斯克</h4><p>原味、伯爵奶茶、巧克力、藍莓四種口味，裝進小熊蛋糕盒。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">伯爵奶茶巴斯克<small>單片・6 吋</small></span></li>
+        <li><span class="n">藍莓巴斯克<small>單片・6 吋</small></span></li>
+      </ul>
+      <p class="care"><b>保存</b>　巴斯克賞味期 4–5 天；6 吋整顆請提前 2–3 天預訂。</p>
+    </div>
+
+    <div class="cat" id="c2">
+      <h3><span class="n0">03</span>生乳酪・冰塔<small>冷藏・冷凍</small></h3>
+      <p class="fit">檸檬生乳酪清爽微酸；冰塔一盒 8 入，適合分送。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/lemon_cheese.jpg" alt="切成八塊的檸檬生乳酪蛋糕" loading="lazy"></figure>
+          <div class="b"><em>人氣款</em><h4>檸檬生乳酪</h4><p>選用加州奶油乳酪和新鮮檸檬，檸檬香和乳酪融在一起，口感綿密。單片或 6 吋。</p></div></article>
+        <article class="card"><figure><img src="img/icetart.jpg" alt="單顆包裝的原味生乳酪冰塔" loading="lazy"></figure>
+          <div class="b"><h4>生乳酪冰塔</h4><p>每盒 8 入，冷凍保存，購買附保冷袋。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">原味生乳酪冰塔</span></li>
+        <li><span class="n">藍莓生乳酪冰塔</span></li>
+        <li><span class="n">檸檬生乳酪冰塔</span></li>
+        <li><span class="n">鴛鴦奶茶生乳酪冰塔</span></li>
+        <li><span class="n">綜合生乳酪冰塔</span></li>
+      </ul>
+      <p class="care"><b>保存</b>　冰塔冷凍保存，最佳賞味期 4–5 天。</p>
+    </div>
+
+    <div class="cat" id="c3">
+      <h3><span class="n0">04</span>餅乾・小點<small>送禮・不定期出沒</small></h3>
+      <p class="fit">布朗尼餅乾是 2026 年的熱賣款，裝在小熊牛皮紙袋裡。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/cookie.jpg" alt="烤盤上印著小熊的布朗尼餅乾" loading="lazy"></figure>
+          <div class="b"><em>2026 熱賣</em><h4>手工巧克力布朗尼餅乾</h4><p>酥酥脆脆，內有濃郁巧克力，一盒 16 片。</p></div></article>
+        <article class="card"><figure><img src="img/cookie_bag.jpg" alt="印著小熊與初享的牛皮紙餅乾袋" loading="lazy"></figure>
+          <div class="b"><h4>小熊牛皮紙禮袋</h4><p>餅乾裝進小熊提袋，送禮剛好。</p></div></article>
+        <article class="card"><figure><img src="img/pannacotta.jpg" alt="手工原味奶酪" loading="lazy"></figure>
+          <div class="b"><em>不定期出沒</em><h4>手工原味奶酪</h4><p>2023 年開店時的第一批甜品。</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">茶凍<small>不定期出沒</small></span></li>
+      </ul>
+      <p class="care"><b>預訂</b>　餅乾一人手作，訂購請提早 2–3 天。</p>
+    </div>
+
+    <div class="cat" id="c4">
+      <h3><span class="n0">05</span>飲品<small>配雞蛋糕剛好</small></h3>
+      <ul class="rows">
+        <li><span class="n">仙草甘茶<small>2023 年開店就有</small></span></li>
+        <li><span class="n">熱奶茶／冰奶茶</span></li>
+        <li><span class="n">熱可可</span></li>
+        <li><span class="n">阿薩姆紅茶</span></li>
+        <li><span class="n">茉莉綠茶</span></li>
+      </ul>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="order" data-ch="預訂・宅配">
+  <div class="wrap orderwrap">
+    <div>
+      <p class="ch"><i>04</i>預訂・宅配</p>
+      <h2>一個人的店，<br>先訂就不用等。</h2>
+      <p class="lead">雞蛋糕可以先訂好時間到店取；整顆 6 吋巴斯克、生乳酪冰塔、布朗尼餅乾請提前 2–3 天預訂。巴斯克、冰塔和餅乾也能宅配（店到超商、店到宅），四盒以上免運。</p>
+      <div class="ways3">
+        <a class="way" href="https://line.me/R/ti/p/@253bdkfr" target="_blank" rel="noopener"><i>L</i><span><b>LINE 官方帳號</b>@253bdkfr・預訂最快</span><em>加入 ›</em></a>
+        <a class="way" href="https://www.instagram.com/o_i_e12138/" target="_blank" rel="noopener"><i>I</i><span><b>Instagram</b>@o_i_e12138</span><em>前往 ›</em></a>
+        <a class="way" href="https://www.facebook.com/61578881631444" target="_blank" rel="noopener"><i>F</i><span><b>Facebook</b>初享甜品</span><em>前往 ›</em></a>
+      </div>
+      <p class="rule">預訂時附上：品項和口味、數量、取貨日期與時間；宅配請說收件方式（超商或到府）。</p>
+    </div>
+    <div class="form">
+      <h3>預訂詢問單</h3>
+      <form id="orderForm">
+        <div class="two">
+          <label>想訂什麼<select name="what" required>
+            <option value="">請選擇</option>
+            <option>熊熊雞蛋糕</option><option>巴斯克 6 吋</option><option>檸檬生乳酪 6 吋</option><option>生乳酪冰塔</option><option>巧克力布朗尼餅乾</option><option>團體訂購</option><option>宅配</option><option>其他</option>
+          </select></label>
+          <label>數量<input name="qty" inputmode="numeric" value="1"></label>
+        </div>
+        <div class="two">
+          <label>取貨日期<input name="date" type="date" required></label>
+          <label>時間<input name="time" type="time" min="11:00" max="20:00"></label>
+        </div>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label>備註<textarea name="note" rows="2" placeholder="例：雞蛋糕起司兩份、原味一份，下午三點拿"></textarea></label>
+        <div class="btns">
+          <button class="btn cocoa" type="submit">送出詢問</button>
+          <a class="btn line" href="https://line.me/R/ti/p/@253bdkfr" target="_blank" rel="noopener">直接 LINE</a>
+        </div>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="消息">
+  <div class="wrap">
+    <p class="ch"><i>05</i>最新消息</p>
+    <h2>小店最近的事</h2>
+    <div class="news">
+      <article><time datetime="2026-12-08">2026<b>12/8</b></time><div><h3>布朗尼餅乾送禮季</h3><p>手工巧克力布朗尼餅乾一盒 16 入，香濃酥脆。現場一人作業，歡迎 LINE 官方帳號提前預訂。</p></div></article>
+      <article><time datetime="2026-09-30">2026<b>9/30</b></time><div><h3>新家在模範街 31 巷</h3><p>搬到西區勤美、誠品、草悟廣場附近，地址是模範街 29 號（31 巷內）。工作之餘，下午來點甜。</p></div></article>
+      <article><time datetime="2026-08-19">2026<b>8/19</b></time><div><h3>新菜單上桌</h3><p>雞蛋糕加入每日限量的原味、抹茶、巧克力卡士達；飲品新增阿薩姆紅茶、茉莉綠茶。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-ch="評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>06</i>評價</p>
+    <h2>吃過的人怎麼說</h2>
+    <div class="say">
+      <blockquote><q>雞蛋糕本體綿密紮實，外層還帶著微微的脆度，口感非常好，甜度也很適當。現點現做，熱熱的吃口感很好。已經回訪三次，每次的品質都很穩定。</q><cite>— 秉○蔡</cite></blockquote>
+      <blockquote><q>巧克力布朗手工餅乾，一吃就愛上，不會太甜，薄脆美味。巧克力、藍莓跟伯爵巴斯克都不會很甜，十分好吃。特別推拉絲雞蛋糕，起司不會鹹又拉絲。</q><cite>— 林○貞</cite></blockquote>
+      <blockquote><q>雞蛋糕屬於紮實口感，內餡也很夠，新鮮剛烤好邊邊脆脆的好吃！一份四顆是有飽足感的！奶茶好喝不會太甜，配著吃剛剛好。</q><cite>— 吳○班</cite></blockquote>
+      <blockquote><q>內餡很濃，邊邊脆脆的，趁熱吃很好吃。最喜歡的是伯爵奶茶巴斯克，每個品項都能感覺到用心。</q><cite>— YUNCHEN HSU</cite></blockquote>
+      <blockquote><q>鴛鴦奶茶冰塔，很好吃耶！如果有 6 顆星我會給 6 顆。花生熊熊雞蛋糕，味道濃郁，好喜歡。</q><cite>— 余○潔</cite></blockquote>
+      <blockquote><q>一定要點起司！熱熱吃的時候起司會牽那～～摸長！</q><cite>— Eileen Oo</cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>4.8</b>Google 評分<br>（66 則）</div>
+      <div><b>2023</b>開店至今</div>
+      <div><b>4</b>隻小熊<br>一份</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="問答" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>常見問題</p>
+    <h2>來之前先看</h2>
+    <div class="faq">
+      <details><summary>幾點開？哪天休息？</summary><p>週一至週六 11:00–20:00，週日公休。遇到節日可能調整，實際以店家公告為準。</p></details>
+      <details><summary>店在哪裡？</summary><p>台中市西區模範街 29 號，在模範街 31 巷內，勤美誠品、草悟廣場附近。找寫著「初享 甜品屋」的木頭攤車。</p></details>
+      <details><summary>雞蛋糕要等很久嗎？</summary><p>現點現做，店裡一人作業，人多時需要等一下。先用 LINE 官方帳號預訂，到店就能直接拿。</p></details>
+      <details><summary>6 吋巴斯克、冰塔怎麼訂？</summary><p>請用 LINE 官方帳號提前 2–3 天預訂，說好口味和取貨日期。</p></details>
+      <details><summary>可以宅配嗎？</summary><p>巴斯克 6 吋、生乳酪冰塔和布朗尼餅乾可以宅配，店到超商或店到宅，四盒以上免運。細節請 LINE 詢問。</p></details>
+      <details><summary>價錢大概多少？</summary><p>雞蛋糕、蛋糕與飲品的價格請透過 IG 或 LINE 官方帳號詢問。</p></details>
+      <details><summary>雞蛋糕怎麼吃最好吃？</summary><p>拿到趁熱吃，外皮最脆；起司口味熱的時候會拉絲。</p></details>
+      <details><summary>可以內用嗎？</summary><p>店裡有小小的內用空間，也可以外帶。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" data-ch="來店">
+  <div class="wrap">
+    <p class="ch"><i>08</i>來店</p>
+    <h2>怎麼來</h2>
+    <p class="lead">台中市西區雙龍里模範街 29 號，模範街 31 巷內。從勤美誠品、草悟廣場走過來，找掛著「初享 甜品屋」燈箱的木頭攤車。</p>
+    <div class="visit">
+      <div style="display:grid;gap:12px;align-content:start">
+        <div class="shop">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="1"><th>週一</th><td>11:00–20:00</td></tr>
+            <tr data-d="2"><th>週二</th><td>11:00–20:00</td></tr>
+            <tr data-d="3"><th>週三</th><td>11:00–20:00</td></tr>
+            <tr data-d="4"><th>週四</th><td>11:00–20:00</td></tr>
+            <tr data-d="5"><th>週五</th><td>11:00–20:00</td></tr>
+            <tr data-d="6"><th>週六</th><td>11:00–20:00</td></tr>
+            <tr data-d="0"><th>週日</th><td class="off">公休</td></tr>
+          </table>
+          <p class="note" style="margin-top:6px">節日可能調整，出門前可先看 IG 或 LINE。實際以店家公告為準。</p>
+        </div>
+        <div class="find"><img src="img/stall.jpg" alt="店門口掛著「初享 甜品屋」燈箱的木頭攤車" loading="lazy"><div><b>找這台木頭攤車</b><p>暖黃色燈箱寫著「初享 甜品屋」，攤車正面是「初享 O.I.E」。</p></div></div>
+        <ul class="ways">
+          <li><b>LINE</b><span><a href="https://line.me/R/ti/p/@253bdkfr" target="_blank" rel="noopener">@253bdkfr</a>（預訂、詢問）</span></li>
+          <li><b>附近</b><span>勤美誠品、草悟廣場附近</span></li>
+          <li><b>巷口</b><span>模範街 31 巷內</span></li>
+        </ul>
+        <a class="btn cocoa" href="https://www.google.com/maps/search/?api=1&query=%E5%88%9D%E4%BA%AB%E7%94%9C%E5%93%81%E5%B1%8B&query_place_id=ChIJyViMdQA9aTQRjmrZV5jnLhs" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="初享甜品店地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E5%88%9D%E4%BA%AB%E7%94%9C%E5%93%81%E5%B1%8B%20%E8%87%BA%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E6%A8%A1%E7%AF%84%E8%A1%9729%E8%99%9F&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>初享甜品店</b><small>O.I.E</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>403 臺中市西區雙龍里模範街 29 號（31 巷內）<br>週一至週六 11:00–20:00・週日公休</div>
+      <div><h4>聯絡・預訂</h4>LINE 官方帳號 <a href="https://line.me/R/ti/p/@253bdkfr" target="_blank" rel="noopener">@253bdkfr</a></div>
+      <div><h4>社群</h4><a href="https://www.instagram.com/o_i_e12138/" target="_blank" rel="noopener">Instagram @o_i_e12138</a><br><a href="https://www.facebook.com/61578881631444" target="_blank" rel="noopener">Facebook 初享甜品</a><br><a href="https://www.threads.com/@o_i_e12138" target="_blank" rel="noopener">Threads @o_i_e12138</a></div>
+    </div>
+    <p class="credit">網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn line" href="https://line.me/R/ti/p/@253bdkfr" target="_blank" rel="noopener">LINE 預訂</a>
+  <a class="btn cocoa" href="https://www.google.com/maps/search/?api=1&query=%E5%88%9D%E4%BA%AB%E7%94%9C%E5%93%81%E5%B1%8B&query_place_id=ChIJyViMdQA9aTQRjmrZV5jnLhs" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// 詢問單：不送出任何資料
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>要預訂請用 LINE 官方帳號 <a href="https://line.me/R/ti/p/@253bdkfr" target="_blank" rel="noopener">@253bdkfr</a>。';
+  m.classList.add('on');
+});
+
+// 首屏輪播
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+
+// 營業狀態（台灣時間）：週一至週六 11:00–20:00，週日公休
+const OPEN = [660, 1200], OFF = 0;
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), work = t.day !== OFF, open = work && t.min >= OPEN[0] && t.min < OPEN[1];
+  const label = open ? '營業時段' : '休息中';
+  let txt;
+  if (open) txt = `今天 ${hm(OPEN[1])} 打烊`;
+  else if (work && t.min < OPEN[0]) txt = `今天 ${hm(OPEN[0])} 開`;
+  else txt = t.day === 6 ? `週一 ${hm(OPEN[0])} 開（週日公休）` : t.day === OFF ? `明天（週一）${hm(OPEN[0])} 開` : `明天 ${hm(OPEN[0])} 開`;
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt;
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+status(); setInterval(status, 60000);
+
+// 章節分頁列亮燈＋進度條＋分類亮燈
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+// 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+<!-- 電腦版：可左右滑的相簿加箭頭＋滑鼠拖曳（手機不受影響） -->
+<style>
+@media (hover:hover) and (pointer:fine){
+  .sx{position:relative}
+  .sx-b{position:absolute;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#222;box-shadow:0 2px 10px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;z-index:3}
+  .sx-b:focus-visible{outline:2px solid #222;outline-offset:2px}
+  .sx-b.l{left:8px}.sx-b.r{right:8px}
+  .sx-b[disabled]{opacity:0;pointer-events:none}
+  .sx>[aria-label]{cursor:grab}
+  .sx>.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+}
+</style>
+<script>
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.querySelectorAll('[aria-label*="左右滑"]:not(.slides)').forEach(function (s) {
+  var w = document.createElement('div'); w.className = 'sx'; s.parentNode.insertBefore(w, s); w.appendChild(s);
+  var mk = function (c, t, d) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sx-b ' + c; b.textContent = t; b.setAttribute('aria-label', d < 0 ? '往左看' : '往右看');
+    b.onclick = function () { s.scrollBy({ left: d * s.clientWidth * 0.8, behavior: 'smooth' }); }; w.appendChild(b); return b; };
+  var l = mk('l', '‹', -1), r = mk('r', '›', 1);
+  var upd = function () { var y = s.offsetTop + s.offsetHeight / 2 + 'px'; l.style.top = r.style.top = y;
+    l.disabled = s.scrollLeft < 4; r.disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; };
+  s.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); addEventListener('load', upd); upd();
+  var x0 = null, sl0 = 0, moved = false;
+  s.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button) return; x0 = e.clientX; sl0 = s.scrollLeft; moved = false; });
+  s.addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0;
+    if (!moved && Math.abs(d) > 5) { moved = true; s.classList.add('drag'); s.setPointerCapture(e.pointerId); } if (moved) s.scrollLeft = sl0 - d; });
+  var end = function () { if (x0 === null) return; x0 = null; if (moved) { var p = s.scrollLeft; s.classList.remove('drag'); s.scrollLeft = p; } };
+  s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
+  s.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  s.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  var h = w.nextElementSibling; if (h && h.classList.contains('hint')) h.textContent = h.textContent.replace('左右滑', '按箭頭或拖曳');
+});
+</script>
+</body>
+</html>
