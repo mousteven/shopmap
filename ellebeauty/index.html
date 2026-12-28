@@ -250,9 +250,13 @@ footer a{color:#f0dde2}
   .album{margin:30px 0 0;padding:0}
   .catbar{margin:26px 0 0}
   .cats{padding:10px 0}
-  .catgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+  .catgrid{columns:2;column-gap:56px}
+  .catgrid .cat{break-inside:avoid}
   .cards{grid-template-columns:1fr}
-  .works{grid-template-columns:1.1fr 1fr;align-items:start}
+  .works{grid-template-columns:1.1fr 1fr;align-items:stretch}
+  .yt{grid-template-columns:minmax(0,46%) 1fr;align-items:stretch}
+  .yt figure{height:100%}.yt img{height:100%;aspect-ratio:auto}
+  .yt>span{align-self:center}
   .bookwrap{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
   .order{margin-top:0;padding:30px}
   .news{grid-template-columns:repeat(3,1fr)}
