@@ -282,7 +282,34 @@ footer a{color:#e5d7c6}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}}
 .pnote{font-size:14px;color:var(--mute);margin-top:8px}.pnote a{color:inherit;font-weight:700}
 </style>
-</head>
+<!--dsk--><style id="dsk">
+.dsk,.dskopen{display:none}
+@media(min-width:1024px){
+section{padding-top:40px;padding-bottom:40px}
+
+.slide{height:min(64svh,580px)}
+html:not(.dskoff) .dsk{display:flex;flex-direction:column;gap:14px;position:fixed;top:0;left:0;bottom:0;width:280px;padding:22px 20px;background:#1b1310;color:#efe4d4;overflow:auto;z-index:45}
+html:not(.dskoff) :is(.plat,main,body>footer){margin-left:280px}
+html:not(.dskoff) :is(.nav,.tabbar){display:none}
+html:not(.dskoff) .bar{left:280px}
+html:not(.dskoff) .catbar{top:0px}
+.dsk .bn{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.dsk .bn img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid #fff;flex:none}
+.dsk .bn b{font-size:20px;line-height:1.3;color:#fff;display:block}
+.dsk .bn img.w{width:auto;height:40px;border-radius:6px;border:0;background:#fff;padding:3px}
+.dsk .bn small{font-size:11px;letter-spacing:.16em;opacity:.75}
+.dsk p{font-size:14.5px;line-height:1.6;margin:0}
+.dsk .go{display:flex;align-items:center;justify-content:center;height:44px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none}
+.dsk .go.l{background:#06C755;color:#fff}.dsk .go.t{background:#fff;color:#222}
+.dsk dl{display:grid;grid-template-columns:3em 1fr;gap:6px 8px;font-size:14px;margin:0;border-top:1px solid rgba(255,255,255,.18);padding-top:12px}
+.dsk dt{opacity:.7}.dsk dd{margin:0}
+.dsk nav{display:grid;gap:2px;border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
+.dsk nav a{color:inherit;text-decoration:none;padding:6px 10px;border-radius:8px;font-size:15px}
+.dsk nav a:hover,.dsk nav a.on{background:rgba(255,255,255,.12);color:#fff}
+.dsk .x{align-self:flex-end;margin-top:auto;background:none;border:1px solid rgba(255,255,255,.3);color:inherit;border-radius:99px;padding:6px 14px;font-size:13px;cursor:pointer}
+html.dskoff .dskopen{display:block;position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:45;writing-mode:vertical-rl;background:#1b1310;color:#fff;border:0;border-radius:0 12px 12px 0;padding:16px 9px;font-size:14px;font-weight:700;letter-spacing:.2em;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+}
+</style><!--/dsk--></head>
 <body>
 <div class="bar" id="bar"></div>
 <div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
@@ -298,6 +325,18 @@ footer a{color:#e5d7c6}
   <button class="more" id="more" aria-label="看更多章節">›</button>
 </div>
 
+<!--dsk-->
+<aside class="dsk" aria-label="店家資訊">
+<a class="bn" href="#top"><span><b>噴水貢丸</b><small>赤肉羹專賣・水湳市場</small></span></a>
+<p>台中西屯水湳市場的手工噴水貢丸與赤肉羹。</p>
+<a class="go t" href="tel:0933467069">打電話 0933-467-069</a>
+<dl><dt>時間</dt><dd>週二～週日 07:00–12:45</dd><dt>地址</dt><dd>台中市西屯區長安路二段323號</dd></dl>
+<nav><a href="#top">首頁</a><a href="#story">故事</a><a href="#menu">品項</a><a href="#craft">做法</a><a href="#news">消息</a><a href="#reviews">評價</a><a href="#faq">問答</a><a href="#visit">來店</a></nav>
+<button class="x" type="button" data-dsk>‹ 收起</button>
+</aside>
+<button class="dskopen" type="button" data-dsk>店家資訊</button>
+<script>(()=>{const h=document.documentElement,k='dskoff';try{localStorage[k]&&h.classList.add(k)}catch(e){}document.querySelectorAll('[data-dsk]').forEach(b=>b.onclick=()=>{h.classList.toggle(k);try{localStorage[k]=h.classList.contains(k)?1:''}catch(e){}});const n=[...document.querySelectorAll('.dsk nav a')];addEventListener('scroll',()=>{let c=n[0];for(const a of n){const s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<120)c=a}n.forEach(a=>a.classList.toggle('on',a===c))},{passive:true})})()</script>
+<!--/dsk-->
 <main>
 <section class="hero" id="top" data-ch="首頁">
   <div class="slides" id="slides" aria-roledescription="輪播" aria-label="攤位照片，可以左右滑">
