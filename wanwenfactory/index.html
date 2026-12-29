@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>丸文觀光工廠｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="來丸文觀光工廠，製作人生第一顆魚丸！台中大里的魚鬆魚丸觀光工廠，跟著導覽認識旗魚鬆和魚丸的製作過程，再和家人一起動手做。">
+<meta name="theme-color" content="#0D5FA6">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"丸文魚鬆魚丸觀光工廠","telephone":"+886-4-2495-3600","address":{"@type":"PostalAddress","streetAddress":"工業十一路156號","addressLocality":"大里區","addressRegion":"台中市","postalCode":"412","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":24.1009996,"longitude":120.7152742},"openingHours":["Mo-Fr 08:00-12:00","Mo-Fr 13:00-17:00","Sa-Su 10:00-16:00"],"url":"https://www.wan-wen.com.tw/edcontent.php?lang=tw&tb=5","sameAs":["https://www.facebook.com/Touristfactory/"]}</script>
+<style>
+:root{--sea:#0D5FA6;--deep:#0B2E55;--coral:#F0652F;--coral2:#D9501C;--sun:#FFC83D;--foam:#EAF3FA;--foam2:#D6E8F5;--ink:#18283A;--mute:#5B6B7C;--line:#D3E2EE;
+  --round:'Huninn','PingFang TC','Microsoft JhengHei',sans-serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.8 var(--sans);color:var(--ink);background:#fff;padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--round);font-weight:400;line-height:1.35}
+h2{font-size:clamp(30px,7.4vw,44px);color:var(--deep);letter-spacing:.02em}
+.wrap{width:min(1160px,calc(100% - 40px));margin:0 auto}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.lead{max-width:36em;margin-top:10px;color:#3E5064}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+
+.plat{background:var(--deep);color:#cfe0f0;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.plat a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:42px;height:42px;object-fit:contain;background:#fff;border-radius:50%;border:2px solid var(--foam2);padding:3px}
+.brand b{display:block;font:400 20px/1.2 var(--round);color:var(--deep)}
+.brand small{display:block;font-size:12px;line-height:1.3;color:var(--mute)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:3px 11px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--ink);line-height:1.6}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9aa6b2}
+.pill.on i{background:#1FB45A;box-shadow:0 0 0 3px rgba(31,180,90,.2)}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(13,95,166,.97);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:26px;font-size:15px;font-weight:600;color:#cfe3f5;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--sun);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:#fff}
+.tabs a.on::after{transform:none}
+
+section{padding:76px 0}
+.sec-h{max-width:40em}
+
+/* 首屏 */
+.hero{padding:0 0 44px;background:linear-gradient(180deg,#fff 0,var(--foam) 100%)}
+.heroMedia{position:relative;overflow:hidden;background:var(--deep)}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;height:min(64svh,560px);min-height:380px}
+.slide picture{display:block;height:100%}
+.slide img{width:100%;height:100%;object-fit:cover}
+.heroMedia::after{content:"";position:absolute;inset:auto 0 0 0;height:62%;background:linear-gradient(180deg,rgba(11,46,85,0) 0,rgba(11,46,85,.55) 45%,rgba(11,46,85,.88) 100%);pointer-events:none}
+.heroCap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 20px 44px;pointer-events:none}
+.heroCap p{display:inline-block;font-size:14px;font-weight:700;color:var(--deep);background:var(--sun);border-radius:99px;padding:2px 12px;margin-bottom:12px}
+.heroCap h1{font-size:clamp(31px,8.4vw,60px);line-height:1.28;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.25);max-width:11em}
+.dots{position:absolute;left:20px;bottom:18px;display:flex;gap:7px;z-index:3}
+.dots button{width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.55);cursor:pointer;transition:width .25s,background .25s;padding:0}
+.dots button[aria-current=true]{width:24px;background:#fff}
+.arrow{display:none}
+.heroText{padding-top:26px}
+.heroText .intro{font-size:18px;line-height:1.9;color:#2A3D52;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 24px;border-radius:99px;font-weight:700;font-size:16.5px;text-decoration:none;border:0;cursor:pointer;line-height:1.3;text-align:center}
+.btn.coral{background:var(--coral);color:#fff;box-shadow:0 8px 20px -10px rgba(240,101,47,.9)}
+.btn.coral:hover{background:var(--coral2)}
+.btn.sea{background:var(--sea);color:#fff}
+.btn.line{background:#fff;color:var(--sea);border:2px solid var(--sea)}
+.btn small{font-weight:500;opacity:.85;font-size:14px}
+.today{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:#3E5064}
+.today a{margin-left:auto;font-size:14px;color:var(--sea)}
+
+/* 預約 DIY */
+#diy{background:#fff}
+.steps{list-style:none;display:grid;gap:22px;margin-top:30px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44% 1fr;gap:16px;align-items:center}
+.steps figure{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--foam)}
+.steps picture{display:block;height:100%}
+.steps img{width:100%;height:100%;object-fit:cover}
+.steps figure::before{counter-increment:s;content:counter(s);position:absolute;left:10px;top:10px;width:38px;height:38px;border-radius:50%;background:var(--sun);color:var(--deep);font:400 22px/38px var(--round);text-align:center;z-index:1}
+.steps h3{font-size:22px;color:var(--deep)}
+.steps p{font-size:15.5px;line-height:1.75;color:#3E5064;margin-top:4px}
+
+.pnote{font-size:15.5px;color:#3E5064;margin-top:40px}
+.plans{display:grid;gap:14px;margin-top:14px}
+.ticket{position:relative;display:grid;grid-template-columns:1fr auto;background:var(--foam);border-radius:20px;
+  -webkit-mask:radial-gradient(circle 11px at calc(100% - 118px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at calc(100% - 118px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat;
+  mask:radial-gradient(circle 11px at calc(100% - 118px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at calc(100% - 118px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+.ticket .t{padding:18px 18px 18px 20px}
+.ticket .t b{font:400 26px/1 var(--round);color:var(--sea);margin-right:8px}
+.ticket h3{display:inline;font-size:20px;color:var(--deep)}
+.ticket .t p{font-size:14.5px;line-height:1.65;color:#3E5064;margin-top:6px}
+.ticket .p{width:118px;border-left:2px dashed #A9C7E0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px 6px}
+.ticket .p strong{font:400 32px/1.1 var(--round);color:var(--deep)}
+.ticket .p small{font-size:12.5px;line-height:1.4;color:var(--mute);margin-top:4px}
+.ticket.hot{background:#FFF1E8}
+.ticket.hot .t b{color:var(--coral)}
+.ticket.hot .p{border-left-color:#F5B796}
+.tag{display:inline-block;vertical-align:3px;margin-left:6px;font:700 12px/1.6 var(--sans);color:#fff;background:var(--coral);border-radius:6px;padding:0 7px}
+.facts{list-style:none;display:grid;gap:0;margin-top:18px;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:4.6em 1fr;gap:10px;padding:12px 2px;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.65}
+.facts b{color:var(--sea)}
+
+.form{margin-top:34px;background:var(--deep);color:#e6eef7;border-radius:26px;padding:24px 20px}
+.form h3{font-size:26px;color:#fff}
+.form .sub{font-size:14.5px;color:#b9cde2;margin-top:4px}
+.form form{display:grid;gap:12px;margin-top:16px}
+.form label{display:grid;gap:4px;font-size:14px;font-weight:600;color:#d7e4f1}
+.form input,.form select,.form textarea{font:16px var(--sans);padding:11px 12px;border:1px solid transparent;border-radius:12px;background:#fff;width:100%;color:var(--ink)}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
+.form .btn.line{background:transparent;color:#fff;border-color:#fff}
+.form .msg{display:none;background:var(--sun);color:var(--deep);border-radius:12px;padding:14px;font-size:15px;line-height:1.7}
+.form .msg.on{display:block}
+.form .msg a{font-weight:700}
+
+/* 關於 */
+#about{background:var(--foam)}
+.about{display:grid;gap:28px}
+.story p{font-size:17.5px;line-height:1.95;color:#2A3D52;margin-top:14px;max-width:32em}
+.tl{list-style:none;display:grid;gap:0;margin-top:26px}
+.tl li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--foam2)}
+.tl b{font:400 22px/1.3 var(--round);color:var(--coral)}
+.tl span{font-size:15.5px;line-height:1.7;color:#3E5064}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
+.pics figure{border-radius:20px;overflow:hidden;background:#fff}
+.pics figure:first-child{grid-column:1/-1}
+.pics img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.pics figcaption{font-size:13.5px;color:var(--mute);padding:8px 12px 10px;background:#fff}
+
+/* 商品 */
+#products{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:rgba(255,255,255,.97);margin:22px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:6px 15px;border-radius:99px;background:var(--foam);color:#3E5064}
+.cats a.on{background:var(--sea);color:#fff}
+.goods{display:grid;gap:18px;margin-top:26px}
+.good{scroll-margin-top:110px;border-radius:24px;overflow:hidden;background:var(--foam);display:flex;flex-direction:column}
+.good figure{aspect-ratio:4/3;overflow:hidden;background:#fff}
+.good img{width:100%;height:100%;object-fit:cover}
+.good .b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.good .k{font-size:13.5px;font-weight:700;color:var(--coral)}
+.good h3{font-size:22px;color:var(--deep)}
+.good p{font-size:15.5px;line-height:1.75;color:#3E5064}
+.good .pr{margin-top:auto;padding-top:10px;display:flex;align-items:baseline;gap:8px;border-top:1px solid var(--foam2)}
+.good .pr strong{font:400 26px/1.2 var(--round);color:var(--deep)}
+.good .pr span{font-size:14px;color:var(--mute)}
+
+/* 消息 */
+#news{background:var(--foam)}
+.news{display:grid;gap:12px;margin-top:26px}
+.news article{background:#fff;border-radius:20px;padding:18px 20px}
+.news time{display:inline-block;font:400 15px/1.5 var(--round);color:#fff;background:var(--sea);border-radius:8px;padding:1px 9px}
+.news h3{font-size:20px;color:var(--deep);margin-top:8px}
+.news p{font-size:15.5px;line-height:1.75;color:#3E5064;margin-top:4px}
+
+/* 評價 */
+.rate{display:flex;align-items:center;gap:14px;margin-top:20px}
+.rate strong{font:400 56px/1 var(--round);color:var(--deep)}
+.rate .st{color:#F5A800;font-size:20px;letter-spacing:2px;line-height:1.2}
+.rate span{display:block;font-size:14.5px;color:var(--mute)}
+.say{display:grid;gap:14px;margin-top:24px}
+.say blockquote{background:var(--foam);border-radius:22px;padding:20px 20px 16px}
+.say q{font-size:16.5px;line-height:1.85;quotes:"「" "」";color:#22364B}
+.say cite{display:block;font-style:normal;font-size:14px;font-weight:700;color:var(--sea);margin-top:8px}
+
+/* 問答 */
+#faq{background:var(--foam)}
+.faq{margin-top:22px;display:grid;gap:10px}
+.faq details{background:#fff;border-radius:16px}
+.faq summary{list-style:none;cursor:pointer;padding:16px 48px 16px 18px;font-weight:700;font-size:16.5px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:16px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--foam);color:var(--sea);font:400 22px/26px var(--round);text-align:center;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 18px 18px;color:#3E5064;font-size:15.5px;line-height:1.8}
+
+/* 來店 */
+.visit{display:grid;gap:14px;margin-top:26px}
+.shop{background:var(--foam);border-radius:22px;padding:18px 20px}
+.shop h3{font-size:22px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--deep)}
+.shop h3 .pill{font-family:var(--sans)}
+.shop .addr{font-size:15.5px;color:#3E5064;margin-top:2px}
+.shop table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:5px 14px 5px 0;width:1%;color:#3E5064}
+.shop td{padding:5px 0;font-variant-numeric:tabular-nums}
+.shop tr.me th,.shop tr.me td{color:var(--sea);font-weight:700}
+.shop tr.me th::after{content:"今天";font-size:11px;color:#fff;background:var(--sea);border-radius:5px;padding:0 5px;margin-left:6px}
+.ways{list-style:none;margin-top:12px;border-top:1px solid var(--foam2)}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:11px 0;border-bottom:1px solid var(--foam2);font-size:15px;line-height:1.7}
+.ways li:last-child{border-bottom:0}
+.ways b{color:var(--sea)}
+.map{border-radius:22px;overflow:hidden;background:var(--foam);aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.others{display:grid;gap:12px}
+.other{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 18px;text-decoration:none}
+.other b{font:400 19px var(--round);color:var(--deep)}
+.other span{display:block;font-size:14.5px;line-height:1.7;color:#3E5064}
+.other em{font-style:normal;font-size:14px;font-weight:700;color:var(--sea)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+
+footer{background:var(--deep);color:#b9cde2;font-size:14.5px;padding:44px 0 40px}
+footer .brand{margin-bottom:16px}
+footer .brand b{color:#fff}
+footer .brand small{color:#9fb6cf}
+footer .cols{display:grid;gap:18px}
+footer h4{font-family:var(--sans);font-weight:700;color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#e6eef7}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #23466F;font-size:12.5px}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{min-height:52px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--sun);color:var(--deep);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.25);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+  .cta .btn{flex:1 1 100%}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  section{padding:96px 0}
+  .hero{padding:28px 0 72px}
+  .heroMedia{border-radius:32px;width:min(1160px,calc(100% - 40px));margin:0 auto}
+  .slide{height:min(58svh,540px)}
+  .heroCap{padding:0 48px 56px}
+  .dots{left:48px;bottom:26px}
+  .arrow{display:grid;place-items:center;position:absolute;bottom:20px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:var(--deep);font-size:24px;cursor:pointer;z-index:4}
+  .arrow.prev{right:76px}.arrow.next{right:22px}
+  .heroText{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:start;padding-top:40px}
+  .heroText .cta{margin-top:0;flex-direction:column}
+  .heroText .cta .btn{width:100%}
+  .heroText .today{grid-column:1/-1;margin-top:8px}
+  .steps{grid-template-columns:repeat(3,1fr);gap:28px}
+  .steps li{grid-template-columns:1fr;align-items:start}
+  .steps figure{aspect-ratio:4/3}
+  .diyGrid{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:start;margin-top:56px}
+  .pnote{margin-top:0}
+  .form{margin-top:0;padding:32px}
+  .about{grid-template-columns:1fr 1.05fr;gap:64px}
+  .catbar{margin:22px 0 0}
+  .cats{padding:10px 0}
+  .goods{grid-template-columns:repeat(6,1fr);gap:20px}
+  .good{grid-column:span 2}
+  .good:nth-child(-n+2){grid-column:span 3}
+  .good:nth-child(-n+2) figure{aspect-ratio:16/10}
+  .news{grid-template-columns:repeat(3,1fr);gap:16px}
+  .say{grid-template-columns:1fr 1fr;gap:16px}
+  .revHead{display:flex;justify-content:space-between;align-items:end;gap:30px}
+  .faq{grid-template-columns:1fr 1fr;align-items:start;gap:12px 16px}
+  .visit{grid-template-columns:1fr 1.1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:480px}
+  .others{grid-template-columns:1fr 1fr;grid-column:1/-1}
+  footer .cols{grid-template-columns:1.3fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after,.dots button,.faq summary::after{transition:none}.more{animation:none}}
+</style>
+<!--dsk--><style id="dsk">
+.dsk,.dskopen{display:none}
+@media(min-width:1024px){
+section{padding-top:40px;padding-bottom:40px}
+.hero{padding-top:14px;padding-bottom:22px}
+.slide{height:min(64svh,580px)}
+html:not(.dskoff) .dsk{display:flex;flex-direction:column;gap:14px;position:fixed;top:0;left:0;bottom:0;width:280px;padding:22px 20px;background:var(--deep);color:#cfe0f0;overflow:auto;z-index:45}
+html:not(.dskoff) :is(.plat,main,body>footer){margin-left:280px}
+html:not(.dskoff) :is(.nav,.tabbar){display:none}
+html:not(.dskoff) .bar{left:280px}
+html:not(.dskoff) .catbar{top:0px}
+.dsk .bn{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.dsk .bn img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid #fff;flex:none}
+.dsk .bn b{font-size:20px;line-height:1.3;color:#fff;display:block}
+.dsk .bn img.w{width:auto;height:40px;border-radius:6px;border:0;background:#fff;padding:3px}
+.dsk .bn small{font-size:11px;letter-spacing:.16em;opacity:.75}
+.dsk p{font-size:14.5px;line-height:1.6;margin:0}
+.dsk .go{display:flex;align-items:center;justify-content:center;height:44px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none}
+.dsk .go.l{background:#06C755;color:#fff}.dsk .go.t{background:#fff;color:#222}
+.dsk dl{display:grid;grid-template-columns:3em 1fr;gap:6px 8px;font-size:14px;margin:0;border-top:1px solid rgba(255,255,255,.18);padding-top:12px}
+.dsk dt{opacity:.7}.dsk dd{margin:0}
+.dsk nav{display:grid;gap:2px;border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
+.dsk nav a{color:inherit;text-decoration:none;padding:6px 10px;border-radius:8px;font-size:15px}
+.dsk nav a:hover,.dsk nav a.on{background:rgba(255,255,255,.12);color:#fff}
+.dsk .x{align-self:flex-end;margin-top:auto;background:none;border:1px solid rgba(255,255,255,.3);color:inherit;border-radius:99px;padding:6px 14px;font-size:13px;cursor:pointer}
+html.dskoff .dskopen{display:block;position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:45;writing-mode:vertical-rl;background:var(--deep);color:#fff;border:0;border-radius:0 12px 12px 0;padding:16px 9px;font-size:14px;font-weight:700;letter-spacing:.2em;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+}
+</style><!--/dsk--></head>
+<body>
+<div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>丸文觀光工廠</b><small>台中大里 魚鬆魚丸觀光工廠</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#diy">預約 DIY</a><a href="#about">關於丸文</a><a href="#products">招牌商品</a><a href="#news">最新消息</a><a href="#reviews">顧客評價</a><a href="#faq">常見問題</a><a href="#visit">來店資訊</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<!--dsk-->
+<aside class="dsk" aria-label="店家資訊">
+<a class="bn" href="#top"><img src="img/logo.jpg" alt=""><span><b>丸文觀光工廠</b><small>台中大里 魚鬆魚丸觀光工廠</small></span></a>
+<p>來丸文觀光工廠，製作人生第一顆魚丸！台中大里的魚鬆魚丸觀光工廠，跟著導覽認識旗魚鬆和魚丸的製作過程，再和家人一起動手做。</p>
+<a class="go t" href="tel:0424953600">打電話 預約專線 04-2495-3600</a>
+<dl><dt>時間</dt><dd>導覽與 DIY：週三至週日 11:00、14:00</dd><dt>地址</dt><dd>台中市大里區工業十一路156號</dd></dl>
+<nav><a href="#top">首頁</a><a href="#diy">預約 DIY</a><a href="#about">關於丸文</a><a href="#products">招牌商品</a><a href="#news">最新消息</a><a href="#reviews">顧客評價</a><a href="#faq">常見問題</a><a href="#visit">來店資訊</a></nav>
+<button class="x" type="button" data-dsk>‹ 收起</button>
+</aside>
+<button class="dskopen" type="button" data-dsk>店家資訊</button>
+<script>(()=>{const h=document.documentElement,k='dskoff';try{localStorage[k]&&h.classList.add(k)}catch(e){}document.querySelectorAll('[data-dsk]').forEach(b=>b.onclick=()=>{h.classList.toggle(k);try{localStorage[k]=h.classList.contains(k)?1:''}catch(e){}});const n=[...document.querySelectorAll('.dsk nav a')];addEventListener('scroll',()=>{let c=n[0];for(const a of n){const s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<120)c=a}n.forEach(a=>a.classList.toggle('on',a===c))},{passive:true})})()</script>
+<!--/dsk-->
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="heroMedia">
+    <div class="slides" id="slides" aria-roledescription="輪播" aria-label="觀光工廠的照片，可以左右滑">
+      <figure class="slide"><picture><source media="(max-width:859px)" srcset="img/step_squeeze.jpg"><img src="img/hero_diy.jpg" alt="親手把魚漿捏成一顆魚丸" style="object-position:50% 45%"></picture></figure>
+      <figure class="slide"><img src="img/hero_balls.jpg" alt="藍白瓷盤上剛捏好的魚丸，旁邊一碗已經煮熟" style="object-position:50% 60%" loading="lazy"></figure>
+      <figure class="slide"><img src="img/hero_machine.jpg" alt="觀光工廠裡的絞肉機與擂潰機展示，背後是橘色牆面" loading="lazy"></figure>
+      <figure class="slide"><img src="img/hero_class.jpg" alt="丸文學堂 DIY 教室，桌上擺著魚丸 DIY 用具" loading="lazy"></figure>
+      <figure class="slide"><img src="img/hero_shop.jpg" alt="觀光工廠的販售區，架上擺滿魚鬆與禮盒" loading="lazy"></figure>
+    </div>
+    <div class="heroCap"><p>台中大里 魚鬆魚丸觀光工廠</p><h1>來丸文觀光工廠，<br>製作人生第一顆魚丸！</h1></div>
+    <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+    <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button></div>
+  </div>
+  <div class="wrap heroText">
+    <p class="intro">把魚漿握在掌心，從虎口輕輕擠出一顆圓滾滾的魚丸。第一次捏得不夠圓也沒關係，這一顆就是你的拿手菜！來台中大里，跟著導覽認識旗魚鬆和魚丸的製作過程，再和家人一起動手做。</p>
+    <div class="cta">
+      <a class="btn coral" href="https://www.wan-wen.com.tw/edcontent.php?lang=tw&amp;tb=5" target="_blank" rel="noopener">預約魚丸 DIY</a>
+      <a class="btn line" href="tel:0424953600">預約專線 <small>04-2495-3600</small></a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">導覽與 DIY：週三至週日 11:00、14:00</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="diy" data-ch="預約 DIY">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>預約 DIY</h2>
+      <p class="lead">先跟著導覽認識旗魚，再進教室動手捏魚丸。捏好的魚丸現場煮熟，配一份現炸天婦羅和鮮魚高湯，當場就能吃。</p>
+    </div>
+    <ol class="steps">
+      <li><figure><img src="img/step_tour.jpg" alt="導覽員在丸文歷史照片牆前解說" loading="lazy"></figure>
+        <div><h3>跟著導覽走一圈</h3><p>從台中第一市場的老照片開始，認識旗魚鬆早期怎麼做、魚丸怎麼從一條大白旗魚變成一顆顆丸子。</p></div></li>
+      <li><figure><picture><source media="(max-width:859px)" srcset="img/hero_diy.jpg"><img src="img/step_squeeze.jpg" alt="親手捏魚丸的樣子" loading="lazy"></picture></figure>
+        <div><h3>親手捏魚丸</h3><p>師傅一步步教，魚漿握在掌心，從虎口擠出圓圓的一顆，放進水裡定型。</p></div></li>
+      <li><figure><img src="img/step_eat.jpg" alt="藍白瓷盤裡煮熟的魚丸，用筷子夾起" loading="lazy"></figure>
+        <div><h3>煮熟現吃</h3><p>自己捏的魚丸煮好端上桌，搭配現炸天婦羅和鮮魚高湯。逛完販售區，魚鬆、魚酥可以先嚐再挑。</p></div></li>
+    </ol>
+
+    <div class="diyGrid">
+      <div>
+        <p class="pnote">三種方案都附天婦羅一份和鮮魚高湯，每張可折抵消費 $50。</p>
+        <div class="plans">
+          <article class="ticket"><div class="t"><b>A</b><h3>導覽參觀</h3><p>文化參觀與導覽，大約 60 分鐘。</p></div><div class="p"><strong>$150</strong><small>可折抵消費 $50</small></div></article>
+          <article class="ticket hot"><div class="t"><b>B</b><h3>導覽＋手作魚丸</h3><span class="tag">捏魚丸</span><p>導覽後動手做手工小卷和魚丸，大約 90–120 分鐘。</p></div><div class="p"><strong>$250</strong><small>可折抵消費 $50</small></div></article>
+          <article class="ticket"><div class="t"><b>C</b><h3>導覽＋高麗菜捲</h3><p>導覽後做高麗菜捲和小卷燒，大約 90–120 分鐘，需提前 3 天預約。</p></div><div class="p"><strong>$350</strong><small>可折抵消費 $50</small></div></article>
+        </div>
+        <ul class="facts">
+          <li><b>場次</b><span>週三至週日 11:00、14:00，一天兩場</span></li>
+          <li><b>成團</b><span>平日須滿 10 人成團，人數不夠請先打電話問</span></li>
+          <li><b>優惠</b><span>3 歲以下、65 歲以上、持身心障礙手冊，費用減 $50（請出示證件）</span></li>
+          <li><b>預約</b><span>線上預約或打 <a href="tel:0424953600">04-2495-3600</a>；實際開放情形以廠方回覆為準</span></li>
+        </ul>
+      </div>
+
+      <div class="form">
+        <h3>DIY 預約詢問</h3>
+        <p class="sub">填好想來的日期和人數，我們再跟你確認場次。</p>
+        <form id="diyForm">
+          <label>方案<select name="plan" required>
+            <option value="">請選擇</option><option>A 導覽參觀 $150</option><option>B 導覽＋手作魚丸 $250</option><option>C 導覽＋高麗菜捲 $350</option><option>團體／學校參訪</option>
+          </select></label>
+          <div class="two">
+            <label>日期<input name="date" type="date" required></label>
+            <label>場次<select name="time"><option>11:00</option><option>14:00</option></select></label>
+          </div>
+          <div class="two">
+            <label>大人<input name="adult" type="number" min="0" inputmode="numeric" value="2"></label>
+            <label>小孩<input name="kid" type="number" min="0" inputmode="numeric" value="1"></label>
+          </div>
+          <div class="two">
+            <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+            <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+          </div>
+          <label>備註<textarea name="note" rows="2" placeholder="例：小朋友 5 歲、需要停車位"></textarea></label>
+          <div class="btns">
+            <button class="btn coral" type="submit">送出詢問</button>
+            <a class="btn line" href="tel:0424953600">直接打電話</a>
+          </div>
+          <p class="msg" id="diyMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" data-ch="關於丸文">
+  <div class="wrap about">
+    <div class="story">
+      <h2>關於丸文</h2>
+      <p>1950 年，丸文從台中第一市場起家。三代人把大白旗魚炒成金黃的顆粒旗魚鬆，也把魚漿做成一顆顆魚丸、一片片天婦羅。逛完觀光工廠，挑一份喜歡的台中味帶回家。</p>
+      <ol class="tl">
+        <li><b>1950</b><span>在台中第一市場設攤，賣魚鬆、魚丸和天婦羅。</span></li>
+        <li><b>1978</b><span>第一市場大火後，搬到綠川西街一帶，就是現在的光復店。</span></li>
+        <li><b>2021</b><span>大里工廠擴建成觀光工廠，1 月 1 日開幕，開始有魚丸 DIY。</span></li>
+        <li><b>2022</b><span>通過觀光工廠評鑑。</span></li>
+      </ol>
+    </div>
+    <div class="pics">
+      <figure><img src="img/story_lecture.jpg" alt="丸文學堂裡，導覽員用投影片介紹旗魚各部位" loading="lazy"><figcaption>丸文學堂：旗魚每個部位怎麼用</figcaption></figure>
+      <figure><img src="img/story_class.jpg" alt="小朋友在丸文學堂舉手回答問題" loading="lazy"><figcaption>小朋友搶著回答</figcaption></figure>
+      <figure><img src="img/story_play.jpg" alt="小朋友戴著海洋生物帽子抱著玩偶合照" loading="lazy"><figcaption>海洋互動區</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="products" data-ch="招牌商品">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>招牌商品</h2>
+      <p class="lead">觀光工廠的販售區買得到，也可以在官網下單宅配。價格以現場標示為準。</p>
+    </div>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#p1">顆粒旗魚鬆</a><a href="#p2">魚丸</a><a href="#p3">天婦羅</a><a href="#p4">膠原蛋白飲</a><a href="#p5">特色禮盒</a></nav></div>
+    <div class="goods">
+      <article class="good" id="p1"><figure><img src="img/floss.jpg" alt="一碗金黃色顆粒旗魚鬆" loading="lazy"></figure>
+        <div class="b"><span class="k">01 顆粒旗魚鬆</span><h3>大白旗魚古早味旗魚鬆</h3><p>金黃的旗魚鬆粒粒分明，舀一匙拌進熱粥，或夾進剛煎好的蛋餅。</p><p class="pr"><strong>NT$260</strong><span>220g／包</span></p></div></article>
+      <article class="good" id="p2"><figure><img src="img/fuzhou.jpg" alt="筷子夾起切開的福州丸，看得到豬肉內餡" loading="lazy"></figure>
+        <div class="b"><span class="k">02 魚丸</span><h3>爆漿福州丸</h3><p>旗魚漿包入台灣豬肉餡，煮一碗清湯，撒上芹菜末。趁熱吃，記得小心內餡的湯汁。</p><p class="pr"><strong>NT$130</strong><span>170g／包</span></p></div></article>
+      <article class="good" id="p3"><figure><img src="img/tempura.jpg" alt="煎得金黃的旗魚天婦羅" loading="lazy"></figure>
+        <div class="b"><span class="k">03 天婦羅</span><h3>旗魚天婦羅</h3><p>旗魚漿拌入洋蔥，煎到兩面金黃，切條上桌。也可以放進關東煮，吸飽湯汁再吃。</p><p class="pr"><strong>NT$130</strong><span>220g／包</span></p></div></article>
+      <article class="good" id="p4"><figure><img src="img/collagen.jpg" alt="旗肌飲包裝與一杯倒好的飲品" loading="lazy"></figure>
+        <div class="b"><span class="k">04 膠原蛋白飲</span><h3>膠原蛋白旗肌飲</h3><p>選用旗魚魚皮與魚鱗製成水解膠原蛋白，以當歸、黃耆和紅棗調味。每包 60 毫升，方便攜帶。</p><p class="pr"><strong>NT$1,599</strong><span>12 包禮盒</span></p></div></article>
+      <article class="good" id="p5"><figure><img src="img/giftbox.jpg" alt="紅色禮盒裡五包魚鬆與魚酥" loading="lazy"></figure>
+        <div class="b"><span class="k">05 特色禮盒</span><h3>極饌魚鬆職人禮盒</h3><p>一盒收進銀養旗魚鬆、旗魚酥、鮭魚酥、鮪魚酥和虱目魚酥。帶回家和親友一起嚐嚐五種海味。</p><p class="pr"><strong>NT$1,300</strong><span>五包入，附提袋</span></p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="最新消息">
+  <div class="wrap">
+    <h2>最新消息</h2>
+    <div class="news">
+      <article><time datetime="2026-12-24">2026/12/24</time><h3>來做人生第一顆魚丸</h3><p>邀請大朋友、小朋友來觀光工廠親手捏魚丸。導覽與 DIY 週三至週日 11:00、14:00，請先預約。</p></article>
+      <article><time datetime="2026-12-22">2026/12/22</time><h3>新春伴手禮早鳥</h3><p>伴手禮專區滿 $3,300 現折 $300，可累計。2027 旗羊開泰年菜同步開放預購。</p></article>
+      <article><time datetime="2026-12-22">2026/12/22</time><h3>2027 新品：膠原蛋白旗肌飲</h3><p>旗魚魚皮與魚鱗做的旗肌飲，有海韻旗福、旗肌珍饌兩款禮盒，每盒 12 包。</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-ch="顧客評價">
+  <div class="wrap">
+    <div class="revHead">
+      <h2>顧客評價</h2>
+      <div class="rate"><strong>4.9</strong><div><div class="st" aria-hidden="true">★★★★★</div><span>Google 評分 4.9（2,329 則）</span></div></div>
+    </div>
+    <div class="say">
+      <blockquote><q>這裡可親手製作魚丸與天婦羅，現做現吃超美味！現場有提供免費鮮魚高湯，魚鬆、魚酥也能免費試吃！還有專人導覽旗魚相關知識。</q><cite>— Nana</cite></blockquote>
+      <blockquote><q>導覽解說淺顯易懂，讓孩子可以學到關於大白旗魚知識。魚丸 DIY 有趣，成品可以現吃，還有一盤天婦羅＋無限續湯，很值得來一趟～</q><cite>— 瑄</cite></blockquote>
+      <blockquote><q>我們一家四口是外國人，預約時說明無法匯款，接洽的梁先生非常親切地說當天到場給付就行。手作魚丸前的簡介和導覽也非常清楚。</q><cite>— SL Tay</cite></blockquote>
+      <blockquote><q>超高 CP 值！很棒的導覽、DIY 體驗，環境寬敞舒適。產品也天然好吃。</q><cite>— Jerry Wang</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="常見問題">
+  <div class="wrap">
+    <h2>常見問題</h2>
+    <div class="faq">
+      <details><summary>一定要預約嗎？</summary><p>來販售區買東西不用預約。導覽和 DIY 要先預約，可以線上預約或打 04-2495-3600。C 方案（高麗菜捲＋小卷燒）要提前 3 天。</p></details>
+      <details><summary>DIY 費用多少？</summary><p>A 導覽參觀 $150、B 導覽＋手作魚丸 $250、C 導覽＋高麗菜捲 $350，三種都附天婦羅一份和鮮魚高湯，每張都可以折抵消費 $50。</p></details>
+      <details><summary>場次是幾點？</summary><p>週三至週日 11:00、14:00，一天兩場。平日須滿 10 人成團，人數不夠請先打電話確認。</p></details>
+      <details><summary>要待多久？</summary><p>A 方案大約 60 分鐘，B、C 方案大約 90–120 分鐘。</p></details>
+      <details><summary>小朋友、長輩有優惠嗎？</summary><p>3 歲以下、65 歲以上，以及持身心障礙手冊的朋友，費用減 $50，現場請出示證件。</p></details>
+      <details><summary>捏好的魚丸怎麼處理？</summary><p>現場煮熟給你吃，搭配現炸天婦羅和鮮魚高湯。</p></details>
+      <details><summary>不方便匯款怎麼辦？</summary><p>線上預約表單需要填匯款資料。不方便匯款的話，打 04-2495-3600 說明，跟廠方確認付款方式。</p></details>
+      <details><summary>好停車嗎？</summary><p>園區內可以停車，工業 11 路、工業 20 路兩側也能停。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" data-ch="來店資訊">
+  <div class="wrap">
+    <h2>來店資訊</h2>
+    <div class="visit">
+      <div class="shop">
+        <h3>大里觀光工廠 <span class="pill" id="pill3"><i></i><span>營業時間</span></span></h3>
+        <p class="addr">台中市大里區工業11路156號</p>
+        <table id="hours" aria-label="營業時間">
+          <tr data-d="1"><th>週一</th><td>08:00–12:00、13:00–17:00</td></tr>
+          <tr data-d="2"><th>週二</th><td>08:00–12:00、13:00–17:00</td></tr>
+          <tr data-d="3"><th>週三</th><td>08:00–12:00、13:00–17:00</td></tr>
+          <tr data-d="4"><th>週四</th><td>08:00–12:00、13:00–17:00</td></tr>
+          <tr data-d="5"><th>週五</th><td>08:00–12:00、13:00–17:00</td></tr>
+          <tr data-d="6"><th>週六</th><td>10:00–16:00</td></tr>
+          <tr data-d="0"><th>週日</th><td>10:00–16:00</td></tr>
+        </table>
+        <ul class="ways">
+          <li><b>導覽</b><span>導覽與 DIY 另有場次，週三至週日 11:00、14:00，平日須滿 10 人成團。請先預約，實際開放情形以廠方回覆為準。</span></li>
+          <li><b>電話</b><span><a href="tel:0424953600">04-2495-3600</a></span></li>
+          <li><b>停車</b><span>園區內，或工業 11 路、工業 20 路兩側</span></li>
+        </ul>
+        <p class="note">營業時間實際以店家公告為準，連假前後建議先打電話確認。</p>
+        <div class="links" style="margin-top:14px">
+          <a class="btn sea" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%B8%E6%96%87%E9%AD%9A%E9%AC%86%E9%AD%9A%E4%B8%B8%E8%A7%80%E5%85%89%E5%B7%A5%E5%BB%A0%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E5%B7%A5%E6%A5%AD%E5%8D%81%E4%B8%80%E8%B7%AF156%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+          <a class="btn line" href="tel:0424953600">打電話</a>
+        </div>
+      </div>
+      <div class="map"><iframe title="丸文觀光工廠地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E4%B8%B8%E6%96%87%E9%AD%9A%E9%AC%86%E9%AD%9A%E4%B8%B8%E8%A7%80%E5%85%89%E5%B7%A5%E5%BB%A0%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E5%B7%A5%E6%A5%AD%E5%8D%81%E4%B8%80%E8%B7%AF156%E8%99%9F&amp;z=16&amp;output=embed"></iframe></div>
+      <div class="others">
+        <a class="other" href="/wanwen/"><b>光復店（總店）</b><span>台中市中區光復路30-1號<br>04-3608-6789，每天 08:00–21:00</span><em>看光復店</em></a>
+        <div class="other"><b>向上店</b><span>台中市西區向上路一段200號<br><a href="tel:0423052156">04-2305-2156</a>，08:00–21:00</span></div>
+      </div>
+    </div>
+    <div class="links" style="margin-top:16px">
+      <a class="btn line" href="https://www.wan-wen.com.tw/" target="_blank" rel="noopener">丸文官網</a>
+      <a class="btn line" href="https://www.facebook.com/Touristfactory/" target="_blank" rel="noopener">觀光工廠 Facebook</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>丸文觀光工廠</b><small>丸文魚鬆魚丸觀光工廠</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>412 台中市大里區工業11路156號<br>導覽與 DIY：週三至週日 11:00、14:00</div>
+      <div><h4>聯絡</h4>預約專線 <a href="tel:0424953600">04-2495-3600</a><br>官網 <a href="https://www.wan-wen.com.tw/" target="_blank" rel="noopener">wan-wen.com.tw</a></div>
+      <div><h4>社群</h4><a href="https://www.facebook.com/Touristfactory/" target="_blank" rel="noopener">Facebook 丸文食品觀光工廠</a></div>
+    </div>
+    <p class="credit">網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn coral" href="tel:0424953600">打電話</a>
+  <a class="btn sea" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%B8%E6%96%87%E9%AD%9A%E9%AC%86%E9%AD%9A%E4%B8%B8%E8%A7%80%E5%85%89%E5%B7%A5%E5%BB%A0%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%A7%E9%87%8C%E5%8D%80%E5%B7%A5%E6%A5%AD%E5%8D%81%E4%B8%80%E8%B7%AF156%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+// DIY 預約詢問：不送出任何資料
+document.getElementById('diyForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('diyMsg');
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>要預約請打 <a href="tel:0424953600">04-2495-3600</a>。';
+  m.classList.add('on');
+});
+
+// 首屏輪播
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+
+// 營業狀態（台灣時間）：平日 08:00–12:00、13:00–17:00；週六日 10:00–16:00
+const WEEK = [[480, 720], [780, 1020]], WKND = [[600, 960]];
+const spans = d => (d === 0 || d === 6) ? WKND : WEEK;
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), today = spans(t.day), cur = today.find(([a, b]) => t.min >= a && t.min < b), next = today.find(([a]) => t.min < a);
+  const label = cur ? '營業時段' : '休息中';
+  const txt = cur ? `今天 ${hm(cur[1])} 休息` : next ? `今天 ${hm(next[0])} 開門` : `明天 ${hm(spans((t.day + 1) % 7)[0][0])} 開門`;
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', !!cur); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt + '｜導覽與 DIY 週三至週日 11:00、14:00';
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+status(); setInterval(status, 60000);
+
+// 章節分頁列亮燈＋分類亮燈
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const cats = document.getElementById('cats'), catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 180) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+// 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>
