@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>艾琪瑞絲工作室｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="台中東區大公街的假髮專賣店。頭頂遮白髮髮片、全頂與半頂假髮手工訂製，也做假髮代工、修理與清洗。">
+<meta name="theme-color" content="#2B211D">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"艾琪瑞絲工作室","telephone":"+886-4-2225-6767","address":{"@type":"PostalAddress","streetAddress":"大公街10號","addressLocality":"東區","addressRegion":"臺中市","postalCode":"40150","addressCountry":"TW"},"openingHours":"We-Su 10:00-19:00"}</script>
+<style>
+:root{--ink:#2B211D;--rose:#9E5B45;--rose2:#E7C3B3;--paper:#F8F2EC;--sage:#5F6F5A;--line:#EADDD3;--mute:#75685F;--text:#332925;
+  --serif:'Noto Serif TC',serif;--num:'Cormorant Garamond','Noto Serif TC',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;font-variant-numeric:lining-nums}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:900;line-height:1.3;letter-spacing:.03em}
+h2{font-size:clamp(28px,6.8vw,44px);color:var(--ink)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.src{font-size:12.5px;color:var(--mute);margin-top:10px}
+figure{position:relative}
+
+.plat{background:#1b1412;color:#eadfd6;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.plat a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--ink);color:var(--rose2);font:900 18px var(--serif);box-shadow:inset 0 0 0 2px var(--ink),inset 0 0 0 3.5px var(--rose2)}
+.brand b{font:900 19px var(--serif);letter-spacing:.1em}
+.brand small{display:block;font:500 11px var(--sans);letter-spacing:.2em;color:var(--mute)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--text)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--rose);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(248,242,236,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#6f645d;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--rose);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--rose);margin-bottom:12px;letter-spacing:.08em}
+.ch i{font:600 17px var(--num);font-style:normal;border:1.5px solid currentColor;border-radius:99px;padding:0 9px}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#4d433e}
+
+/* 分隔：一縷髮絲 */
+.strand{display:block;width:min(1120px,calc(100% - 40px));height:22px;margin:0 auto;color:var(--rose)}
+
+/* 首屏輪播 */
+.hero{padding:0;background:var(--ink);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:52svh;min-height:320px;max-height:600px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(0,0,0,.5);padding:3px 10px;border-radius:99px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--rose2)}
+.arrow{display:none}
+.heroText{padding:24px 0 34px}
+.heroText .k{font-size:14px;letter-spacing:.12em;color:var(--rose2)}
+.heroText h1{font-size:clamp(30px,8vw,60px);margin-top:6px;line-height:1.35}
+.heroText .sub{margin-top:12px;font-size:16px;opacity:.9;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.rose{background:var(--rose);color:#fff}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:#dacfc7}
+
+/* 關於 */
+.story{display:grid;gap:30px}
+.three{list-style:none;display:grid;gap:12px}
+.three li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
+.three b{font:600 30px/1 var(--num);color:var(--rose);min-width:30px}
+.three h3{font-size:19px}
+.three p{font-size:15px;color:#5a4f49;margin-top:2px}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 66%;scroll-snap-align:start;border-radius:14px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(0,0,0,.5);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 服務項目 */
+#services{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#FFFFFF;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--paper);color:#544943}
+.cats a.on{background:var(--ink);color:#fff}
+.cat{padding-top:34px;scroll-margin-top:110px}
+.cat h3{font-size:24px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.fit{margin-top:6px;font-size:15px;color:#544943}
+.fit b{display:inline-block;font-size:12px;font-weight:700;color:var(--sage);border:1px solid currentColor;border-radius:6px;padding:0 6px;margin-right:6px;vertical-align:1px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border-radius:14px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h4{font-size:16px;line-height:1.35}
+.card .pr{font-size:13px;font-weight:700;color:var(--rose)}
+.card p{font-size:13.5px;line-height:1.55;color:#5e534d}
+.card.big{grid-column:span 2}
+.card.big img{aspect-ratio:16/10}
+.card.big h4{font-size:20px}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #E0D2C7;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13.5px}
+.rows .p{font-size:14px;font-weight:700;color:var(--rose);white-space:nowrap}
+.askp{margin-top:10px;font-size:15px;color:var(--mute)}
+.askp a{white-space:nowrap;color:var(--ink);font-weight:700}
+
+/* 預約 */
+#booking{background:var(--ink);color:#ece2da}
+#booking h2{color:#fff}
+#booking .lead{color:#d5c9c0}
+.ways3{display:grid;gap:10px;margin-top:24px}
+.way{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;text-decoration:none}
+.way i{font:600 24px var(--num);font-style:normal;color:var(--rose2);width:28px;text-align:center}
+.way b{display:block;color:#fff}
+.way span{font-size:13.5px;color:#c4b7ad}
+.way em{font-style:normal;font-size:14px;color:var(--rose2);white-space:nowrap}
+.order{margin-top:22px;background:var(--paper);color:var(--text);border-radius:18px;padding:22px}
+.order h3{font-size:22px;color:var(--ink)}
+.order form{display:grid;gap:12px;margin-top:14px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.order input,.order select,.order textarea{font:16px var(--sans);padding:11px 12px;border:1px solid #dacbbf;border-radius:10px;background:#fff;width:100%;color:var(--text)}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .msg{display:none;background:#EEE8E0;border-radius:12px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time,.news .tg{font:600 15px/1.2 var(--num);color:#fff;background:var(--ink);border-radius:10px;padding:8px 10px;text-align:center;min-width:64px}
+.news time b{display:block;font-size:24px;color:var(--rose2)}
+.news .tg{font:700 14px/1.4 var(--sans);color:var(--rose2)}
+.news h3{font-size:18px}
+.news p{font-size:15px;color:#544943;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:3px solid var(--rose);padding:2px 0 2px 16px}
+.say q{font:700 19px/1.6 var(--serif);quotes:"「" "」";color:var(--ink)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.score{display:flex;align-items:center;gap:16px;margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;max-width:420px}
+.score b{font:600 46px/1 var(--num);color:var(--ink)}
+.score span{font-size:14px;color:var(--mute);line-height:1.5}
+.score .st{color:var(--rose);letter-spacing:2px;font-size:16px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:8px;font:500 30px var(--num);color:var(--rose);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#544943;font-size:16px}
+
+/* 來店 */
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#544943}
+.shop td{font:600 17px var(--sans);padding:4px 0}
+.shop td.off{font:500 15px var(--sans);color:var(--mute)}
+.shop tr.me th,.shop tr.me td{color:var(--rose)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:#fff;background:var(--rose);border-radius:5px;padding:0 5px;margin-left:6px}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#eee5dc;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--sage)}
+
+footer{background:#1b1412;color:#b3a69d;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .brand small{color:#988b82}
+footer .mark{box-shadow:inset 0 0 0 2px #1b1412,inset 0 0 0 3.5px var(--rose2)}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#ddd2ca}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #33282490;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(248,242,236,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--ink);color:var(--rose2);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(80svh,740px);max-height:none}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(43,33,29,.9) 0,rgba(43,33,29,.6) 38%,rgba(43,33,29,0) 66%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 72px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:440px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(80svh,740px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:30%}
+  .album{margin:30px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .card.big img{aspect-ratio:2/1}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .bookwrap{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:start}
+  .order{margin-top:0;padding:30px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time,.news .tg{justify-self:start}
+  .say{grid-template-columns:repeat(3,1fr);gap:28px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+<!--dsk--><style id="dsk">
+.dsk,.dskopen{display:none}
+@media(min-width:1024px){
+section{padding-top:40px;padding-bottom:40px}
+.slide{height:min(64svh,580px)}
+html:not(.dskoff) .dsk{display:flex;flex-direction:column;gap:14px;position:fixed;top:0;left:0;bottom:0;width:280px;padding:22px 20px;background:#1b1412;color:#eadfd6;overflow:auto;z-index:45}
+html:not(.dskoff) :is(.plat,main,body>footer){margin-left:280px}
+html:not(.dskoff) :is(.nav,.tabbar){display:none}
+html:not(.dskoff) .bar{left:280px}
+html:not(.dskoff) .catbar{top:0px}
+.dsk .bn{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.dsk .bn .mark{width:54px;height:54px;font-size:24px;box-shadow:inset 0 0 0 2px #1b1412,inset 0 0 0 4px var(--rose2)}
+.dsk .bn b{font-size:20px;line-height:1.3;color:#fff;display:block}
+.dsk .bn small{font-size:11px;letter-spacing:.16em;opacity:.75}
+.dsk p{font-size:14.5px;line-height:1.6;margin:0}
+.dsk .go{display:flex;align-items:center;justify-content:center;height:44px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none}
+.dsk .go.r{background:var(--rose);color:#fff}.dsk .go.t{background:#fff;color:#222}
+.dsk dl{display:grid;grid-template-columns:3em 1fr;gap:6px 8px;font-size:14px;margin:0;border-top:1px solid rgba(255,255,255,.18);padding-top:12px}
+.dsk dt{opacity:.7}.dsk dd{margin:0}
+.dsk nav{display:grid;gap:2px;border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
+.dsk nav a{color:inherit;text-decoration:none;padding:6px 10px;border-radius:8px;font-size:15px}
+.dsk nav a:hover,.dsk nav a.on{background:rgba(255,255,255,.12);color:#fff}
+.dsk .x{align-self:flex-end;margin-top:auto;background:none;border:1px solid rgba(255,255,255,.3);color:inherit;border-radius:99px;padding:6px 14px;font-size:13px;cursor:pointer}
+html.dskoff .dskopen{display:block;position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:45;writing-mode:vertical-rl;background:#1b1412;color:#fff;border:0;border-radius:0 12px 12px 0;padding:16px 9px;font-size:14px;font-weight:700;letter-spacing:.2em;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+}
+</style><!--/dsk--></head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">艾</span><span><b>艾琪瑞絲</b><small>假髮工作室</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時段</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">關於我們</a><a href="#services">服務項目</a><a href="#booking">預約</a><a href="#news">最新消息</a><a href="#reviews">顧客評價</a><a href="#faq">常見問題</a><a href="#visit">來店資訊</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<!--dsk-->
+<aside class="dsk" aria-label="店家資訊">
+<a class="bn" href="#top"><span class="mark" aria-hidden="true">艾</span><span><b>艾琪瑞絲工作室</b><small>假髮專賣・手工訂製</small></span></a>
+<p>台中東區大公街的假髮工作室。遮白髮髮片、全頂與半頂假髮手工訂製。</p>
+<a class="go r" href="tel:0422256767">打電話預約 04-2225-6767</a>
+<a class="go t" href="https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E7%90%AA%E7%91%9E%E7%B5%B2%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%85%AC%E8%A1%9710%E8%99%9F" target="_blank" rel="noopener">Google 地圖導航</a>
+<dl><dt>時間</dt><dd>週三至週日 10:00–19:00<br>週一、週二公休</dd><dt>地址</dt><dd>臺中市東區大公街10號</dd></dl>
+<nav><a href="#top">首頁</a><a href="#story">關於我們</a><a href="#services">服務項目</a><a href="#booking">預約</a><a href="#news">最新消息</a><a href="#reviews">顧客評價</a><a href="#faq">常見問題</a><a href="#visit">來店資訊</a></nav>
+<button class="x" type="button" data-dsk>‹ 收起</button>
+</aside>
+<button class="dskopen" type="button" data-dsk>店家資訊</button>
+<script>(()=>{const h=document.documentElement,k='dskoff';try{localStorage[k]&&h.classList.add(k)}catch(e){}document.querySelectorAll('[data-dsk]').forEach(b=>b.onclick=()=>{h.classList.toggle(k);try{localStorage[k]=h.classList.contains(k)?1:''}catch(e){}});const n=[...document.querySelectorAll('.dsk nav a')];addEventListener('scroll',()=>{let c=n[0];for(const a of n){const s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<120)c=a}n.forEach(a=>a.classList.toggle('on',a===c))},{passive:true})})()</script>
+<!--/dsk-->
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+    <figure class="slide"><img src="img/counter.jpg" alt="櫃台上的人頭模特兒，戴著一頂半頂髮片" style="object-position:50% 30%"><p>店裡的櫃台</p></figure>
+    <figure class="slide"><img src="img/curly.jpg" alt="一頂帶瀏海的短捲髮整頂假髮" loading="lazy" style="object-position:50% 25%"><p>整頂短捲髮</p></figure>
+    <figure class="slide"><img src="img/top.jpg" alt="頭頂髮片翻開的網底" loading="lazy"><p>頭頂遮白髮髮片</p></figure>
+    <figure class="slide"><img src="img/pieces.jpg" alt="牆上掛著三片長短不同的髮片" loading="lazy" style="object-position:50% 30%"><p>各式髮片</p></figure>
+    <figure class="slide"><img src="img/bangs.jpg" alt="架上的淺棕色瀏海髮片" loading="lazy"><p>瀏海髮片</p></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中東區・大公街　·　假髮專賣</p>
+    <h1>假髮手工訂製，<br>也做遮白髮髮片</h1>
+    <p class="sub">頭頂遮白髮、全頂與半頂假髮手工訂製；舊假髮的代工、修理、清洗也交給我們。</p>
+    <div class="cta">
+      <a class="btn rose" href="tel:0422256767">打電話預約</a>
+      <a class="btn ghost" href="#services">看服務項目</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時段</span></span><span id="todayTxt">週三至週日 10:00–19:00</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="story" data-ch="關於我們">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>關於我們</p>
+      <h2>關於我們</h2>
+      <p class="lead">艾琪瑞絲是台中東區大公街上的假髮專賣工作室。從頭頂一小片遮白髮的髮片，到整頂、半頂的手工訂製都做；買了之後需要清洗或修理，也可以拿回來處理。</p>
+    </div>
+    <ol class="three">
+      <li><b>1</b><div><h3>頭頂遮白髮</h3><p>頭頂白髮變多、髮量變少，用一片頭頂髮片蓋住，自己的頭髮照樣留著。</p></div></li>
+      <li><b>2</b><div><h3>全頂・半頂手工訂製</h3><p>依頭型和想要的樣子訂製，整頂或半頂都可以做。</p></div></li>
+      <li><b>3</b><div><h3>代工・修理・清洗</h3><p>假髮戴久了需要整理，修理、清洗都能交給店裡。</p></div></li>
+    </ol>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="相簿，可以左右滑">
+      <figure><img src="img/counter.jpg" alt="櫃台與店名立體字" loading="lazy"><p>櫃台</p></figure>
+      <figure><img src="img/curly.jpg" alt="整頂短捲髮" loading="lazy"><p>整頂假髮</p></figure>
+      <figure><img src="img/clip.jpg" alt="頭頂髮片底部的固定夾" loading="lazy"><p>髮片固定夾</p></figure>
+      <figure><img src="img/pieces.jpg" alt="牆上的長短髮片" loading="lazy"><p>髮片</p></figure>
+      <figure><img src="img/strand.jpg" alt="一束直髮髮片" loading="lazy"><p>直髮髮片</p></figure>
+      <figure><img src="img/bangs.jpg" alt="瀏海髮片" loading="lazy"><p>瀏海髮片</p></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="services" data-ch="服務項目">
+  <div class="wrap">
+    <p class="ch"><i>03</i>服務項目</p>
+    <h2>服務項目</h2>
+    <p class="lead">價格依款式、大小與髮量而定，歡迎先打電話說明需要，再約時間來店看實品、當面討論。</p>
+    <p class="askp">價格請來電洽詢：<a href="tel:0422256767">04-2225-6767</a></p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="服務分類"><a href="#c0">頭頂遮白髮</a><a href="#c1">手工訂製</a><a href="#c2">各式髮片</a><a href="#c3">代工・修理・清洗</a><a href="#c4">保養用品</a></nav></div>
+
+    <div class="cat" id="c0">
+      <h3>頭頂遮白髮<small>頭頂髮片・瀏海髮片</small></h3>
+      <p class="fit"><b>適合</b>頭頂白髮變多、分線處髮量變少，想快速整理好出門的人。</p>
+      <div class="cards">
+        <article class="card big"><figure><img src="img/top.jpg" alt="頭頂髮片的網底" loading="lazy" style="object-position:50% 40%"></figure>
+          <div class="b"><h4>頭頂遮白髮髮片</h4><span class="pr">來電洽詢</span><p>蓋在頭頂分線處，和自己的頭髮一起梳理。</p></div></article>
+        <article class="card"><figure><img src="img/clip.jpg" alt="頭頂髮片底部的固定夾" loading="lazy"></figure>
+          <div class="b"><h4>夾式頭頂髮片</h4><span class="pr">來電洽詢</span><p>底部有固定夾，夾上就能戴，取下也方便。</p></div></article>
+        <article class="card"><figure><img src="img/bangs.jpg" alt="淺棕色瀏海髮片" loading="lazy"></figure>
+          <div class="b"><h4>瀏海髮片</h4><span class="pr">來電洽詢</span><p>補上瀏海和頭頂的蓬鬆感，有不同髮色可以挑。</p></div></article>
+      </div>
+    </div>
+
+    <div class="cat" id="c1">
+      <h3>手工訂製<small>全頂・半頂</small></h3>
+      <p class="fit"><b>適合</b>需要整頂假髮，或想換一個髮型又不想剪自己頭髮的人。</p>
+      <div class="cards">
+        <article class="card big"><figure><img src="img/curly.jpg" alt="帶瀏海的短捲髮整頂假髮" loading="lazy" style="object-position:50% 25%"></figure>
+          <div class="b"><h4>全頂手工訂製</h4><span class="pr">來電洽詢</span><p>整頂假髮依頭型訂製，長短、捲度、瀏海都可以討論。</p></div></article>
+        <article class="card"><figure><img src="img/counter.jpg" alt="人頭模特兒戴著半頂髮片" loading="lazy" style="object-position:50% 25%"></figure>
+          <div class="b"><h4>半頂手工訂製</h4><span class="pr">來電洽詢</span><p>只補需要的範圍，和自己的頭髮自然銜接。</p></div></article>
+      </div>
+    </div>
+
+    <div class="cat" id="c2">
+      <h3>各式髮片<small>長短・直髮</small></h3>
+      <p class="fit"><b>適合</b>想增加髮量、加一點長度，或做造型時用的人。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/pieces.jpg" alt="牆上三片長短不同的髮片" loading="lazy"></figure>
+          <div class="b"><h4>長短髮片</h4><span class="pr">來電洽詢</span><p>不同長度可以選，補在需要的位置增加髮量。</p></div></article>
+        <article class="card"><figure><img src="img/strand.jpg" alt="一束直髮髮片" loading="lazy"></figure>
+          <div class="b"><h4>直髮髮片</h4><span class="pr">來電洽詢</span><p>一束直髮，可以搭配自己的髮型使用。</p></div></article>
+      </div>
+    </div>
+
+    <div class="cat" id="c3">
+      <h3>代工・修理・清洗</h3>
+      <p class="fit"><b>適合</b>手上已經有假髮或髮片，想整理、修補、洗乾淨的人。</p>
+      <ul class="rows">
+        <li><span class="n">假髮代工<small>依需求代為製作</small></span><span class="p">來電洽詢</span></li>
+        <li><span class="n">假髮修理<small>戴久了鬆脫、損壞，拿來店裡看看</small></span><span class="p">來電洽詢</span></li>
+        <li><span class="n">假髮清洗<small>交給店裡清洗整理</small></span><span class="p">來電洽詢</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c4">
+      <h3>保養用品</h3>
+      <p class="fit"><b>適合</b>想在家照顧假髮、讓髮絲維持柔順的人。</p>
+      <div class="cards">
+        <article class="card"><figure><img src="img/oil.jpg" alt="一瓶摩洛哥堅果油" loading="lazy"></figure>
+          <div class="b"><h4>摩洛哥堅果油</h4><span class="pr">來電洽詢</span><p>100ml，日常保養髮絲用。</p></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="booking" data-ch="預約">
+  <div class="wrap bookwrap">
+    <div>
+      <p class="ch"><i>04</i>預約</p>
+      <h2>預約</h2>
+      <p class="lead">建議先打電話預約，說一下想做什麼，到店時就能直接看實品、當面討論。</p>
+      <div class="ways3">
+        <a class="way" href="tel:0422256767"><i>☏</i><span><b>預約專線</b>04-2225-6767</span><em>撥打 ›</em></a>
+        <a class="way" href="https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E7%90%AA%E7%91%9E%E7%B5%B2%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%85%AC%E8%A1%9710%E8%99%9F" target="_blank" rel="noopener"><i>G</i><span><b>Google 地圖</b>臺中市東區大公街10號</span><em>開啟 ›</em></a>
+      </div>
+    </div>
+    <div class="order" id="order">
+      <h3>預約詢問單</h3>
+      <form id="orderForm">
+        <label>想詢問的項目<select name="what" required>
+          <option value="">請選擇</option>
+          <option>頭頂遮白髮髮片</option><option>瀏海髮片</option><option>全頂手工訂製</option><option>半頂手工訂製</option><option>各式髮片</option><option>假髮代工</option><option>假髮修理</option><option>假髮清洗</option><option>保養用品</option>
+        </select></label>
+        <div class="two">
+          <label>希望日期<input name="date" type="date" required></label>
+          <label>時段<input name="time" placeholder="例：14:00" required></label>
+        </div>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label>想先說明的<textarea name="note" rows="2" placeholder="例：頭頂分線處白髮比較多，想看看髮片"></textarea></label>
+        <button class="btn ink" type="submit">送出預約詢問</button>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="最新消息">
+  <div class="wrap">
+    <p class="ch"><i>05</i>最新消息</p>
+    <h2>最新消息</h2>
+    <div class="news">
+      <article><time datetime="2027-01-01">2027<b>1/1</b></time><div><h3>元旦營業時間</h3><p>元旦當天的營業時間可能調整，來店前請先來電確認。</p></div></article>
+      <article><span class="tg">公休</span><div><h3>每週一、週二公休</h3><p>週三至週日 10:00–19:00 營業。</p></div></article>
+      <article><span class="tg">服務</span><div><h3>假髮修理・清洗</h3><p>假髮戴久了鬆脫、需要整理，修理和清洗都可以來電詢問。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-ch="顧客評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>06</i>顧客評價</p>
+    <h2>顧客評價</h2>
+    <div class="say">
+      <blockquote><q>真的是很好的板娘，爲人真誠不計較，售價公道，售後服務極佳，進店像去到朋友家的感覺</q><cite>— 李○玲</cite></blockquote>
+      <blockquote><q>闆娘人超級無敵好</q><cite>— 林○姗</cite></blockquote>
+      <blockquote><q>只有五顆沒辦法再給更多了</q><cite>— 林○琪</cite></blockquote>
+    </div>
+    <div class="score"><b>5.0</b><span><span class="st" aria-hidden="true">★★★★★</span><br>Google 評分 5.0（6 則）</span></div>
+  </div>
+</section>
+
+<section id="faq" data-ch="常見問題" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>常見問題</p>
+    <h2>常見問題</h2>
+    <div class="faq">
+      <details><summary>需要先預約嗎？</summary><p>建議先打 04-2225-6767 預約，說一下想做的項目，到店就能直接看實品、當面討論。</p></details>
+      <details><summary>價格大概多少？</summary><p>依款式、大小和髮量而不同，請來電洽詢，店裡會依你的需要說明。</p></details>
+      <details><summary>只是頭頂白髮比較多，也能做嗎？</summary><p>可以。頭頂遮白髮髮片蓋在分線處，自己的頭髮照樣留著，和髮片一起梳。</p></details>
+      <details><summary>需要整頂假髮可以嗎？</summary><p>可以，全頂、半頂都能手工訂製，長短、捲度、瀏海都可以討論。</p></details>
+      <details><summary>舊假髮可以拿去修理或清洗嗎？</summary><p>可以，店裡提供假髮代工、修理與清洗，歡迎先來電說明狀況。</p></details>
+      <details><summary>營業時間？</summary><p>週三至週日 10:00–19:00，週一、週二公休。實際以店家公告為準。</p></details>
+      <details><summary>好停車嗎？</summary><p>附近有無障礙停車位；一般停車建議來電詢問。</p></details>
+    </div>
+  </div>
+</section>
+
+<svg class="strand" viewBox="0 0 1120 22" preserveAspectRatio="none" aria-hidden="true"><path d="M0 11 C 140 -4, 280 26, 420 11 S 700 -4, 840 11 S 1050 24, 1120 11" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55"/></svg>
+<section id="visit" data-ch="來店資訊" style="padding-top:56px">
+  <div class="wrap">
+    <p class="ch"><i>08</i>來店資訊</p>
+    <h2>來店資訊</h2>
+    <p class="lead">臺中市東區大公街 10 號（郵遞區號 40150）。</p>
+    <div class="visit">
+      <div style="display:grid;gap:12px;align-content:start">
+        <div class="shop">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="1"><th>週一</th><td class="off">公休</td></tr>
+            <tr data-d="2"><th>週二</th><td class="off">公休</td></tr>
+            <tr data-d="3"><th>週三</th><td>10:00–19:00</td></tr>
+            <tr data-d="4"><th>週四</th><td>10:00–19:00</td></tr>
+            <tr data-d="5"><th>週五</th><td>10:00–19:00</td></tr>
+            <tr data-d="6"><th>週六</th><td>10:00–19:00</td></tr>
+            <tr data-d="0"><th>週日</th><td>10:00–19:00</td></tr>
+          </table>
+          <p class="src" style="margin-top:6px">建議先來電預約。實際以店家公告為準。</p>
+        </div>
+        <ul class="ways">
+          <li><b>開車</b><span>導航「艾琪瑞絲工作室」，附近有無障礙停車位</span></li>
+          <li><b>電話</b><span><a href="tel:0422256767">04-2225-6767</a></span></li>
+        </ul>
+        <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E7%90%AA%E7%91%9E%E7%B5%B2%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%85%AC%E8%A1%9710%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="艾琪瑞絲工作室地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E8%89%BE%E7%90%AA%E7%91%9E%E7%B5%B2%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%85%AC%E8%A1%9710%E8%99%9F&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">艾</span><span><b>艾琪瑞絲工作室</b><small>假髮專賣・手工訂製</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>40150 臺中市東區大公街 10 號</div>
+      <div><h4>預約專線</h4><a href="tel:0422256767">04-2225-6767</a><br>週三至週日 10:00–19:00</div>
+      <div><h4>Google 地圖</h4><a href="https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E7%90%AA%E7%91%9E%E7%B5%B2%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%85%AC%E8%A1%9710%E8%99%9F" target="_blank" rel="noopener">艾琪瑞絲工作室</a></div>
+    </div>
+    <p class="credit">假髮與髮片為外觀造型用品。<br>
+    網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn ink" href="tel:0422256767">打電話預約</a>
+  <a class="btn rose" href="https://www.google.com/maps/search/?api=1&query=%E8%89%BE%E7%90%AA%E7%91%9E%E7%B5%B2%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%E8%87%BA%E4%B8%AD%E5%B8%82%E6%9D%B1%E5%8D%80%E5%A4%A7%E5%85%AC%E8%A1%9710%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// ── 預約詢問單：不送出任何資料
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>現在要預約請打 <a href="tel:0422256767">04-2225-6767</a>。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// ── 營業狀態（台灣時間）：週三～週日 10:00–19:00，週一、二公休
+const OPEN = [600, 1140], OFF = [1, 2];
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+const DN = ['週日','週一','週二','週三','週四','週五','週六'];
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function nextOpen(day, later) {
+  for (let k = later ? 1 : 0; k < 8; k++) { const d = (day + k) % 7; if (!OFF.includes(d)) return k === 0 ? '今天' : k === 1 ? '明天' : DN[d]; }
+}
+function status() {
+  const t = tw(), work = !OFF.includes(t.day), open = work && t.min >= OPEN[0] && t.min < OPEN[1];
+  const label = open ? '營業時段' : '休息中';
+  const txt = open ? `今天 ${hm(OPEN[1])} 打烊` : (work && t.min < OPEN[0]) ? `今天 ${hm(OPEN[0])} 開門` : `${nextOpen(t.day, true)} ${hm(OPEN[0])} 開門`;
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt;
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+status(); setInterval(status, 60000);
+
+// ── 章節分頁列亮燈＋進度條＋服務分類亮燈
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+// ── 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+<!-- 電腦版：可左右滑的相簿加箭頭＋滑鼠拖曳（手機不受影響） -->
+<style>
+@media (hover:hover) and (pointer:fine){
+  .sx{position:relative}
+  .sx-b{position:absolute;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#222;box-shadow:0 2px 10px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;z-index:3}
+  .sx-b:focus-visible{outline:2px solid #222;outline-offset:2px}
+  .sx-b.l{left:8px}.sx-b.r{right:8px}
+  .sx-b[disabled]{opacity:0;pointer-events:none}
+  .sx>[aria-label]{cursor:grab}
+  .sx>.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+}
+</style>
+<script>
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.querySelectorAll('[aria-label*="左右滑"]:not(.slides)').forEach(function (s) {
+  var w = document.createElement('div'); w.className = 'sx'; s.parentNode.insertBefore(w, s); w.appendChild(s);
+  var mk = function (c, t, d) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sx-b ' + c; b.textContent = t; b.setAttribute('aria-label', d < 0 ? '往左看' : '往右看');
+    b.onclick = function () { s.scrollBy({ left: d * s.clientWidth * 0.8, behavior: 'smooth' }); }; w.appendChild(b); return b; };
+  var l = mk('l', '‹', -1), r = mk('r', '›', 1);
+  var upd = function () { var y = s.offsetTop + s.offsetHeight / 2 + 'px'; l.style.top = r.style.top = y;
+    l.disabled = s.scrollLeft < 4; r.disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; };
+  s.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); addEventListener('load', upd); upd();
+  var x0 = null, sl0 = 0, moved = false;
+  s.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button) return; x0 = e.clientX; sl0 = s.scrollLeft; moved = false; });
+  s.addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0;
+    if (!moved && Math.abs(d) > 5) { moved = true; s.classList.add('drag'); s.setPointerCapture(e.pointerId); } if (moved) s.scrollLeft = sl0 - d; });
+  var end = function () { if (x0 === null) return; x0 = null; if (moved) { var p = s.scrollLeft; s.classList.remove('drag'); s.scrollLeft = p; } };
+  s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
+  s.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  s.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  var h = w.nextElementSibling; if (h && h.classList.contains('hint')) h.textContent = h.textContent.replace('左右滑', '按箭頭或拖曳');
+});
+</script>
+</body>
+</html>

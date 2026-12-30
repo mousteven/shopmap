@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>翔鶴水果坊｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="台中南區健康市場裡的水果專賣店。批發零售、水果禮盒、水果切盤，台中十個區可外送。每天 08:00–22:00。">
+<meta name="theme-color" content="#173B40">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23173B40'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23E3C98F' font-family='serif'%3E%E9%B6%B4%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"GroceryStore","name":"翔鶴水果坊","telephone":"+886-982-171-489","address":{"@type":"PostalAddress","streetAddress":"忠明南路1118-5號","addressLocality":"南區","addressRegion":"台中市","addressCountry":"TW"},"openingHours":"Mo-Su 08:00-22:00"}</script>
+<style>
+:root{--ink:#173B40;--ink2:#0F2A2E;--gold:#B8955A;--gold2:#E3C98F;--red:#D2452F;--leaf:#4C7A3A;--paper:#F7F2E8;--line:#E4DCCB;--mute:#6D6A62;--text:#28302F;
+  --serif:'Noto Serif TC',serif;--num:'Fraunces','Noto Serif TC',serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:900;line-height:1.3;letter-spacing:.03em}
+h2{font-size:clamp(28px,6.8vw,44px);color:var(--ink)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--num);font-weight:500;font-variant-numeric:lining-nums tabular-nums}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+figure{position:relative}
+
+.plat{background:var(--ink2);color:#e6dfd0;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.plat a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mk{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--gold2);font:900 20px/1 var(--serif);box-shadow:inset 0 0 0 2px var(--ink),inset 0 0 0 3px var(--gold)}
+.brand b{font:900 19px var(--serif);letter-spacing:.14em;color:var(--ink)}
+.brand small{display:block;font:500 11px var(--sans);letter-spacing:.2em;color:var(--mute)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--text)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--red);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(247,242,232,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#6a6862;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--red);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--gold);margin-bottom:12px;letter-spacing:.08em}
+.ch i{font:500 15px var(--num);font-style:normal;border:1.5px solid currentColor;border-radius:99px;padding:0 9px}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#454a48}
+
+/* 金線分隔：招牌上的雙金線 */
+.gl{width:min(1120px,calc(100% - 40px));margin:0 auto;height:5px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);opacity:.7}
+
+/* 首屏輪播 */
+.hero{padding:0;background:var(--ink);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:48svh;min-height:300px;max-height:580px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(0,0,0,.5);padding:3px 10px;border-radius:99px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--gold2)}
+.arrow{display:none}
+.heroText{padding:24px 0 34px}
+.heroText .k{font-size:14px;letter-spacing:.14em;color:var(--gold2)}
+.heroText h1{font-size:clamp(32px,8.4vw,64px);margin-top:6px;line-height:1.35}
+.heroText .sub{margin-top:12px;font-size:16px;opacity:.9;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.red{background:var(--red);color:#fff}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:#cfd6d3}
+
+/* 關於 */
+.story{display:grid;gap:30px}
+.motto{font:900 clamp(21px,5vw,28px)/1.6 var(--serif);margin-top:16px;color:var(--ink)}
+.facts{list-style:none;display:grid;gap:12px}
+.facts li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.facts i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--gold2);font:900 18px var(--serif);font-style:normal}
+.facts h3{font-size:18px}
+.facts p{font-size:15px;color:#4d5250}
+.album{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:30px -20px 0;padding:0 20px}
+.album::-webkit-scrollbar{display:none}
+.album figure{flex:0 0 66%;scroll-snap-align:start;border-radius:14px;overflow:hidden}
+.album img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.album p{position:absolute;left:10px;bottom:10px;font-size:13px;color:#fff;background:rgba(0,0,0,.5);padding:2px 9px;border-radius:99px}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* 商品 */
+#products{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#FFFFFF;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--paper);color:#4d5250}
+.cats a.on{background:var(--ink);color:#fff}
+.cat{padding-top:34px;scroll-margin-top:110px}
+.cat h3{font-size:24px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border-radius:14px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h4{font-size:16px;line-height:1.35;font-family:var(--serif);font-weight:900;color:var(--ink)}
+.card p{font-size:13.5px;line-height:1.55;color:#585d5b}
+.card .pr{margin-top:auto;font-size:12.5px;font-weight:700;color:var(--red)}
+.card.big{grid-column:span 2}
+.card.big img{aspect-ratio:16/10}
+.card.big h4{font-size:20px}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #DCD3C3;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13.5px}
+.rows .p{font-size:13.5px;font-weight:700;color:var(--red);white-space:nowrap}
+.askp{margin-top:10px;font-size:15px;color:var(--mute)}
+.askp a{white-space:nowrap;color:var(--ink);font-weight:700}
+
+/* 外送區域 */
+.zone{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.zone span{font-size:14px;font-weight:600;padding:4px 12px;border-radius:99px;background:#EAF0E6;color:var(--leaf)}
+
+/* 訂購 */
+#order{background:var(--ink);color:#e6ece9}
+#order h2{color:#fff}
+#order .lead{color:#c9d3cf}
+.ways3{display:grid;gap:10px;margin-top:24px}
+.way{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;text-decoration:none}
+.way i{font:500 20px var(--num);font-style:normal;color:var(--gold2);width:28px;text-align:center}
+.way b{display:block;color:#fff}
+.way span{font-size:13.5px;color:#b5c1bd}
+.way em{font-style:normal;font-size:14px;color:var(--gold2);white-space:nowrap}
+.form{margin-top:22px;background:var(--paper);color:var(--text);border-radius:18px;padding:22px}
+.form h3{font-size:22px;color:var(--ink)}
+.form form{display:grid;gap:12px;margin-top:14px}
+.form label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.form input,.form select,.form textarea{font:16px var(--sans);padding:11px 12px;border:1px solid #d6cdbc;border-radius:10px;background:#fff;width:100%;color:var(--text)}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .msg{display:none;background:#EAF0E6;border-radius:12px;padding:14px;font-size:15px}
+.form .msg.on{display:block}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time{font:500 14px/1.2 var(--num);color:#fff;background:var(--ink);border-radius:10px;padding:8px 10px;text-align:center;min-width:64px}
+.news time b{display:block;font-size:22px;color:var(--gold2);font-weight:500}
+.news h3{font-size:18px}
+.news p{font-size:15px;color:#4d5250;margin-top:2px}
+
+/* 評價 */
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:3px solid var(--red);padding:2px 0 2px 16px}
+.say q{font:700 19px/1.6 var(--serif);quotes:"「" "」";color:var(--ink)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;font-size:12.5px;color:var(--mute);line-height:1.4}
+.score b{display:block;font:500 34px/1.1 var(--num);color:var(--ink);margin-bottom:4px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:500 28px var(--num);color:var(--red);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4d5250;font-size:16px}
+
+/* 來店 */
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#4d5250}
+.shop td{font:500 18px var(--num);padding:4px 0}
+.shop tr.me th,.shop tr.me td{color:var(--red)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:#fff;background:var(--red);border-radius:5px;padding:0 5px;margin-left:6px}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#e7e1d4;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--leaf)}
+
+footer{background:var(--ink2);color:#a9b3b0;font-size:14px;padding:44px 0 40px}
+footer .brand{margin-bottom:14px}
+footer .brand b{color:#fff}
+footer .brand small{color:#8d9895}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#d6dedb}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #23413f;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(247,242,232,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--ink);color:var(--gold2);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(80svh,740px);max-height:none}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,42,46,.9) 0,rgba(15,42,46,.55) 38%,rgba(15,42,46,0) 66%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 72px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:440px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(80svh,740px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .album figure{flex-basis:30%}
+  .album{margin:30px 0 0;padding:0}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .card.big img{aspect-ratio:2/1}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .orderwrap{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:start}
+  .form{margin-top:0;padding:30px}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .say{grid-template-columns:repeat(3,1fr);gap:28px}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+<!--dsk--><style id="dsk">
+.dsk,.dskopen{display:none}
+@media(min-width:1024px){
+section{padding-top:40px;padding-bottom:40px}
+.slide{height:min(64svh,580px)}
+html:not(.dskoff) .dsk{display:flex;flex-direction:column;gap:14px;position:fixed;top:0;left:0;bottom:0;width:280px;padding:22px 20px;background:var(--ink2);color:#e6ece9;overflow:auto;z-index:45}
+html:not(.dskoff) :is(.plat,main,body>footer){margin-left:280px}
+html:not(.dskoff) :is(.nav,.tabbar){display:none}
+html:not(.dskoff) .bar{left:280px}
+html:not(.dskoff) .catbar{top:0px}
+.dsk .bn{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.dsk .bn .mk{width:54px;height:54px;font-size:28px}
+.dsk .bn b{font-size:20px;line-height:1.3;color:#fff;display:block;letter-spacing:.12em}
+.dsk .bn small{font-size:11px;letter-spacing:.16em;opacity:.75}
+.dsk p{font-size:14.5px;line-height:1.6;margin:0}
+.dsk .go{display:flex;align-items:center;justify-content:center;height:44px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none}
+.dsk .go.l{background:#06C755;color:#fff}.dsk .go.t{background:#fff;color:#222}
+.dsk dl{display:grid;grid-template-columns:3em 1fr;gap:6px 8px;font-size:14px;margin:0;border-top:1px solid rgba(255,255,255,.18);padding-top:12px}
+.dsk dt{opacity:.7}.dsk dd{margin:0}
+.dsk nav{display:grid;gap:2px;border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
+.dsk nav a{color:inherit;text-decoration:none;padding:6px 10px;border-radius:8px;font-size:15px}
+.dsk nav a:hover,.dsk nav a.on{background:rgba(255,255,255,.12);color:#fff}
+.dsk .x{align-self:flex-end;margin-top:auto;background:none;border:1px solid rgba(255,255,255,.3);color:inherit;border-radius:99px;padding:6px 14px;font-size:13px;cursor:pointer}
+html.dskoff .dskopen{display:block;position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:45;writing-mode:vertical-rl;background:var(--ink2);color:#fff;border:0;border-radius:0 12px 12px 0;padding:16px 9px;font-size:14px;font-weight:700;letter-spacing:.2em;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+}
+</style><!--/dsk--></head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mk" aria-hidden="true">鶴</span><span><b>翔鶴水果坊</b><small>台中南區・健康市場</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時間</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#about">關於我們</a><a href="#products">商品</a><a href="#order">外送訂購</a><a href="#news">最新消息</a><a href="#reviews">顧客評價</a><a href="#faq">常見問題</a><a href="#visit">來店資訊</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<!--dsk-->
+<aside class="dsk" aria-label="店家資訊">
+<a class="bn" href="#top"><span class="mk" aria-hidden="true">鶴</span><span><b>翔鶴水果坊</b><small>台中南區・健康市場</small></span></a>
+<p>健康市場裡的水果專賣店，批發零售、水果禮盒，台中十個區可外送。</p>
+<a class="go l" href="https://line.me/ti/g2/o4cSzMWCc4oe-b3r9kJQyWY5ACvA_mW-XG0PAQ" target="_blank" rel="noopener">加入 LINE 社群</a>
+<a class="go t" href="tel:0982171489">打電話 0982-171-489</a>
+<dl><dt>時間</dt><dd>每天 08:00–22:00</dd><dt>地址</dt><dd>台中市南區忠明南路1118-5號（健康市場內）</dd></dl>
+<nav><a href="#top">首頁</a><a href="#about">關於我們</a><a href="#products">商品</a><a href="#order">外送訂購</a><a href="#news">最新消息</a><a href="#reviews">顧客評價</a><a href="#faq">常見問題</a><a href="#visit">來店資訊</a></nav>
+<button class="x" type="button" data-dsk>‹ 收起</button>
+</aside>
+<button class="dskopen" type="button" data-dsk>店家資訊</button>
+<script>(()=>{const h=document.documentElement,k='dskoff';try{localStorage[k]&&h.classList.add(k)}catch(e){}document.querySelectorAll('[data-dsk]').forEach(b=>b.onclick=()=>{h.classList.toggle(k);try{localStorage[k]=h.classList.contains(k)?1:''}catch(e){}});const n=[...document.querySelectorAll('.dsk nav a')];addEventListener('scroll',()=>{let c=n[0];for(const a of n){const s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<120)c=a}n.forEach(a=>a.classList.toggle('on',a===c))},{passive:true})})()</script>
+<!--/dsk-->
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="店裡的照片，可以左右滑">
+    <figure class="slide"><img src="img/front.jpg" alt="翔鶴水果坊深藍色招牌，店門口排滿西瓜和鳳梨" style="object-position:50% 45%"><p>深藍招牌，就在健康市場裡</p></figure>
+    <figure class="slide"><img src="img/watermelon.jpg" alt="一整堆圓滾滾的西瓜" loading="lazy" style="object-position:50% 55%"><p>西瓜整顆買，也能買切片</p></figure>
+    <figure class="slide"><img src="img/pineapple.jpg" alt="帶葉的牛奶鳳梨並排" loading="lazy"><p>牛奶鳳梨</p></figure>
+    <figure class="slide"><img src="img/sugarapple.jpg" alt="套著白色網套的台東釋迦" loading="lazy" style="object-position:50% 40%"><p>台東釋迦</p></figure>
+    <figure class="slide"><img src="img/giftbox.jpg" alt="水梨和葡萄裝在紙箱裡" loading="lazy"><p>水果禮盒</p></figure>
+    <figure class="slide"><img src="img/papaya.jpg" alt="套網的木瓜和堆成小山的橘子" loading="lazy"><p>木瓜、橘子按斤秤</p></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button><button aria-label="第 6 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">果物專賣店　·　批發零售　·　水果禮盒</p>
+    <h1>南區水果行，<br>台中十區可外送</h1>
+    <p class="sub">台中南區健康市場裡的翔鶴水果坊。當季水果、進口水果、禮盒、切盤，打一通電話就能送到家。</p>
+    <div class="cta">
+      <a class="btn red" href="tel:0982171489">打電話訂水果</a>
+      <a class="btn ghost" href="#products">看店裡的水果</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時間</span></span><span id="todayTxt">每天 08:00–22:00</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="about" data-ch="關於我們">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>關於我們</p>
+      <h2>關於我們</h2>
+      <p class="motto">果物專賣店<br>批發零售・水果禮盒</p>
+      <p class="lead">翔鶴水果坊在台中南區的健康市場裡，深藍色招牌、雙金線，一眼就認得。西瓜、鳳梨一路排到走道邊，國產當季水果和進口水果都有。每天早上 8 點開到晚上 10 點。</p>
+    </div>
+    <ul class="facts">
+      <li><i>批</i><div><h3>批發零售都做</h3><p>買一顆、買一箱都可以，量大可以直接談批發。</p></div></li>
+      <li><i>禮</i><div><h3>水果禮盒</h3><p>送禮用的水果禮盒，內容和預算打電話討論。</p></div></li>
+      <li><i>切</i><div><h3>水果切盤</h3><p>開會、聚餐要的水果切盤可以預訂。</p></div></li>
+      <li><i>送</i><div><h3>台中外送・宅配</h3><p>南區、中區、北區、東區、西區、南屯、西屯、北屯、大里、烏日都能外送，也有宅配和團購。</p></div></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <div class="album" aria-label="相簿，可以左右滑">
+      <figure><img src="img/front.jpg" alt="店面招牌與水果陳列" loading="lazy" style="object-position:30% 50%"><p>店面</p></figure>
+      <figure><img src="img/watermelon.jpg" alt="西瓜" loading="lazy"><p>西瓜</p></figure>
+      <figure><img src="img/pear.jpg" alt="網袋包好的水梨" loading="lazy"><p>水梨</p></figure>
+      <figure><img src="img/tomato.jpg" alt="一盒盒小番茄" loading="lazy"><p>小番茄</p></figure>
+      <figure><img src="img/peach.jpg" alt="美國空運水蜜桃" loading="lazy"><p>水蜜桃</p></figure>
+      <figure><img src="img/kiwi.jpg" alt="黃金奇異果" loading="lazy"><p>奇異果</p></figure>
+    </div>
+    <p class="hint">← 左右滑看更多</p>
+  </div>
+</section>
+
+<section id="products" data-ch="商品">
+  <div class="wrap">
+    <p class="ch"><i>03</i>商品</p>
+    <h2>商品</h2>
+    <p class="lead">水果跟著季節走，每天到貨不同。水果價格現場標示，外送、禮盒、切盤請來電詢價。</p>
+    <p class="askp">想知道今天有什麼：<a href="tel:0982171489">0982-171-489</a></p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c0">當季水果</a><a href="#c1">進口水果</a><a href="#c2">禮盒・切盤</a><a href="#c3">外送・宅配</a></nav></div>
+
+    <div class="cat" id="c0">
+      <h3>當季水果<small>國產・按顆或按斤</small></h3>
+      <div class="cards">
+        <article class="card big"><figure><img src="img/watermelon.jpg" alt="西瓜" loading="lazy" style="object-position:50% 55%"></figure>
+          <div class="b"><h4>西瓜</h4><p>整顆買或買切片，切片可以現場幫忙去皮。</p><span class="pr">現場標價</span></div></article>
+        <article class="card"><figure><img src="img/pineapple.jpg" alt="牛奶鳳梨" loading="lazy"></figure>
+          <div class="b"><h4>牛奶鳳梨</h4><p>帶葉整顆，一整排擺在店門口。</p><span class="pr">現場標價</span></div></article>
+        <article class="card"><figure><img src="img/sugarapple.jpg" alt="台東釋迦" loading="lazy"></figure>
+          <div class="b"><h4>台東釋迦</h4><p>每顆套著網套，挑的時候輕拿輕放。</p><span class="pr">現場標價</span></div></article>
+        <article class="card"><figure><img src="img/papaya.jpg" alt="木瓜與橘子" loading="lazy"></figure>
+          <div class="b"><h4>木瓜・橘子</h4><p>木瓜套網、橘子堆成小山，按斤秤。</p><span class="pr">現場標價</span></div></article>
+        <article class="card"><figure><img src="img/pear.jpg" alt="水梨" loading="lazy"></figure>
+          <div class="b"><h4>水梨</h4><p>一顆顆用網袋包好，按斤秤。</p><span class="pr">現場標價</span></div></article>
+        <article class="card"><figure><img src="img/tomato.jpg" alt="盒裝小番茄" loading="lazy"></figure>
+          <div class="b"><h4>小番茄</h4><p>一盒一盒裝好，拿了就走。</p><span class="pr">現場標價</span></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">大湖草莓<small>3 號，一籃約 1500g</small></span><span class="p">現場標價</span></li>
+        <li><span class="n">龍眼<small>一份約 600g</small></span><span class="p">現場標價</span></li>
+        <li><span class="n">楊桃・芭樂・香蕉<small>當季到貨</small></span><span class="p">現場標價</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c1">
+      <h3>進口水果<small>空運・進口</small></h3>
+      <div class="cards">
+        <article class="card"><figure><img src="img/peach.jpg" alt="美國空運水蜜桃" loading="lazy"></figure>
+          <div class="b"><h4>美國空運水蜜桃</h4><p>空運到貨，一顆顆排在盒裡。</p><span class="pr">現場標價</span></div></article>
+        <article class="card"><figure><img src="img/kiwi.jpg" alt="Zespri 黃金奇異果" loading="lazy"></figure>
+          <div class="b"><h4>黃金奇異果</h4><p>貼著 Zespri 標籤的黃金奇異果。</p><span class="pr">現場標價</span></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">紐西蘭蜂蜜香梨<small>精裝盒，約 1000g</small></span><span class="p">現場標價</span></li>
+        <li><span class="n">智利黑蜜李<small>3 個一份</small></span><span class="p">現場標價</span></li>
+        <li><span class="n">麝香葡萄<small>一份約 850g</small></span><span class="p">現場標價</span></li>
+        <li><span class="n">進口葡萄・蘋果<small>依到貨品項</small></span><span class="p">現場標價</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c2">
+      <h3>禮盒・切盤</h3>
+      <div class="cards">
+        <article class="card big"><figure><img src="img/giftbox.jpg" alt="水梨與葡萄裝箱" loading="lazy"></figure>
+          <div class="b"><h4>水果禮盒</h4><p>送禮用的水果禮盒，內容和預算來電討論。</p><span class="pr">請來電</span></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">水果切盤<small>開會、聚餐</small></span><span class="p">請來電</span></li>
+        <li><span class="n">團購<small>LINE 社群揪團</small></span><span class="p">請來電</span></li>
+        <li><span class="n">批發<small>量大可談</small></span><span class="p">請來電</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c3">
+      <h3>外送・宅配</h3>
+      <p class="lead" style="font-size:16px">台中這十個區可以外送，打 <a href="tel:0982171489" style="font-weight:700">0982-171-489</a> 訂。</p>
+      <div class="zone"><span>南區</span><span>中區</span><span>北區</span><span>東區</span><span>西區</span><span>南屯區</span><span>西屯區</span><span>北屯區</span><span>大里區</span><span>烏日區</span></div>
+      <ul class="rows">
+        <li><span class="n">台中外送<small>上面十個區</small></span><span class="p">請來電</span></li>
+        <li><span class="n">宅配水果<small>寄送地區與運費</small></span><span class="p">請來電</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="order" data-ch="外送訂購">
+  <div class="wrap orderwrap">
+    <div>
+      <p class="ch"><i>04</i>外送訂購</p>
+      <h2>預約／訂購</h2>
+      <p class="lead">外送、禮盒、切盤都可以先訂。三種方式：</p>
+      <div class="ways3">
+        <a class="way" href="tel:0982171489"><i>☏</i><span><b>電話訂購</b>0982-171-489・每天 08:00–22:00</span><em>撥打 ›</em></a>
+        <a class="way" href="https://line.me/ti/g2/o4cSzMWCc4oe-b3r9kJQyWY5ACvA_mW-XG0PAQ" target="_blank" rel="noopener"><i>L</i><span><b>LINE 社群</b>翔鶴水果坊 台中南區健康市場</span><em>加入 ›</em></a>
+        <a class="way" href="#visit"><i>店</i><span><b>到店挑選</b>健康市場內，忠明南路1118-5號</span><em>看地圖 ›</em></a>
+      </div>
+    </div>
+    <div class="form">
+      <h3>訂購詢問單</h3>
+      <form id="orderForm">
+        <div class="two">
+          <label>想訂什麼<select name="what" required>
+            <option value="">請選擇</option>
+            <option>外送水果</option><option>水果禮盒</option><option>水果切盤</option><option>宅配</option><option>團購・批發</option>
+          </select></label>
+          <label>送達區域<select name="area"><option>到店自取</option><option>南區</option><option>中區</option><option>北區</option><option>東區</option><option>西區</option><option>南屯區</option><option>西屯區</option><option>北屯區</option><option>大里區</option><option>烏日區</option><option>其他（宅配）</option></select></label>
+        </div>
+        <div class="two">
+          <label>日期<input name="date" type="date" required></label>
+          <label>預算<input name="budget" inputmode="numeric" placeholder="例：1000"></label>
+        </div>
+        <div class="two">
+          <label>怎麼稱呼<input name="name" required autocomplete="name"></label>
+          <label>電話<input name="tel" type="tel" required autocomplete="tel"></label>
+        </div>
+        <label>想要的水果、份量<textarea name="note" rows="2" placeholder="例：禮盒 2 盒，想要水梨和葡萄"></textarea></label>
+        <button class="btn ink" type="submit">送出訂購詢問</button>
+        <p class="msg" id="orderMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="最新消息">
+  <div class="wrap">
+    <p class="ch"><i>05</i>最新消息</p>
+    <h2>最新消息</h2>
+    <div class="news">
+      <article><time datetime="2027-01-01">2027<b>1/1</b></time><div><h3>元旦照常營業</h3><p>元旦預計 08:00–22:00 照常營業，實際以店家公告為準。</p></div></article>
+      <article><time>LINE</time><div><h3>LINE 社群</h3><p>加入「翔鶴水果坊 台中南區健康市場」，外送、團購、禮盒消息都在社群裡。</p></div></article>
+      <article><time>外送</time><div><h3>台中十區外送</h3><p>南區、中區、北區、東區、西區、南屯、西屯、北屯、大里、烏日，一通電話送到家。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" data-ch="顧客評價" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>06</i>顧客評價</p>
+    <h2>顧客評價</h2>
+    <div class="say">
+      <blockquote><q>水果新鮮、品質好、老闆親切，價格也很實在。</q><cite>— 林○萱</cite></blockquote>
+      <blockquote><q>老闆兒子服務態度好，水果品質不錯，價格公道</q><cite>— 顧客</cite></blockquote>
+      <blockquote><q>水果很新鮮，種類也很豐富，服務也很親切，是在地好店家</q><cite>— 顧客</cite></blockquote>
+    </div>
+    <div class="score">
+      <div><b>4.0</b>Google 評分<br>（99 則，2026/12）</div>
+      <div><b>新鮮</b><br>種類多、價格實在</div>
+      <div><b>293</b>人加入<br>LINE 社群</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="常見問題" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>07</i>常見問題</p>
+    <h2>常見問題</h2>
+    <div class="faq">
+      <details><summary>可以外送嗎？送哪些區？</summary><p>可以。南區、中區、北區、東區、西區、南屯區、西屯區、北屯區、大里區、烏日區都能外送，打 0982-171-489 訂。</p></details>
+      <details><summary>外送要多少錢？有起送金額嗎？</summary><p>外送費和起送金額，訂的時候在電話裡直接問。</p></details>
+      <details><summary>有水果禮盒嗎？</summary><p>有。內容和預算可以先打電話討論。</p></details>
+      <details><summary>可以訂水果切盤嗎？</summary><p>可以，開會、聚餐都能訂，份量和價格請來電。</p></details>
+      <details><summary>可以宅配到外縣市嗎？</summary><p>有宅配水果服務，寄送地區與運費請來電確認。</p></details>
+      <details><summary>營業到幾點？</summary><p>每天 08:00–22:00。實際以店家公告為準。</p></details>
+      <details><summary>店在哪裡？好停車嗎？</summary><p>在台中南區健康市場裡，地址忠明南路1118-5號。隔壁就有全聯忠明南站的收費停車場。</p></details>
+      <details><summary>怎麼知道最近有什麼水果？</summary><p>加入 LINE 社群「翔鶴水果坊 台中南區健康市場」，或直接打電話問今天到什麼。</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="gl" aria-hidden="true"></div>
+<section id="visit" data-ch="來店資訊" style="padding-top:56px">
+  <div class="wrap">
+    <p class="ch"><i>08</i>來店資訊</p>
+    <h2>來店資訊</h2>
+    <p class="lead">台中市南區忠明南路 1118-5 號，健康市場裡。找深藍底、白字的「翔鶴水果坊」招牌。</p>
+    <div class="visit">
+      <div style="display:grid;gap:12px;align-content:start">
+        <div class="shop">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="1"><th>週一</th><td>08:00–22:00</td></tr>
+            <tr data-d="2"><th>週二</th><td>08:00–22:00</td></tr>
+            <tr data-d="3"><th>週三</th><td>08:00–22:00</td></tr>
+            <tr data-d="4"><th>週四</th><td>08:00–22:00</td></tr>
+            <tr data-d="5"><th>週五</th><td>08:00–22:00</td></tr>
+            <tr data-d="6"><th>週六</th><td>08:00–22:00</td></tr>
+            <tr data-d="0"><th>週日</th><td>08:00–22:00</td></tr>
+          </table>
+          <p class="note">實際以店家公告為準。</p>
+        </div>
+        <ul class="ways">
+          <li><b>開車</b><span>導航「翔鶴水果坊」，隔壁有城市車旅 全聯忠明南站收費停車場（忠明南路1118之1號）</span></li>
+          <li><b>位置</b><span>健康市場內，忠明南路上</span></li>
+        </ul>
+        <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E7%BF%94%E9%B6%B4%E6%B0%B4%E6%9E%9C%E5%9D%8A%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BF%A0%E6%98%8E%E5%8D%97%E8%B7%AF1118-5%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="翔鶴水果坊地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E7%BF%94%E9%B6%B4%E6%B0%B4%E6%9E%9C%E5%9D%8A%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BF%A0%E6%98%8E%E5%8D%97%E8%B7%AF1118-5%E8%99%9F&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mk" aria-hidden="true">鶴</span><span><b>翔鶴水果坊</b><small>台中南區・健康市場</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>台中市南區忠明南路 1118-5 號（健康市場內）</div>
+      <div><h4>電話</h4><a href="tel:0982171489">0982-171-489</a><br>每天 08:00–22:00</div>
+      <div><h4>LINE 社群</h4><a href="https://line.me/ti/g2/o4cSzMWCc4oe-b3r9kJQyWY5ACvA_mW-XG0PAQ" target="_blank" rel="noopener">翔鶴水果坊 台中南區健康市場</a></div>
+    </div>
+    <p class="credit">網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn ink" href="tel:0982171489">打電話</a>
+  <a class="btn red" href="https://www.google.com/maps/search/?api=1&query=%E7%BF%94%E9%B6%B4%E6%B0%B4%E6%9E%9C%E5%9D%8A%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BF%A0%E6%98%8E%E5%8D%97%E8%B7%AF1118-5%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+
+// ── 訂購詢問單：目前不會送出任何資料
+document.getElementById('orderForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = document.getElementById('orderMsg');
+  m.innerHTML = '線上送單功能即將開放，這次資料沒有送出。<br>現在要訂請打 <a href="tel:0982171489">0982-171-489</a>。';
+  m.classList.add('on');
+});
+
+// ── 首屏輪播
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// ── 營業狀態（台灣時間）：每天 08:00–22:00
+const OPEN = [480, 1320];
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), open = t.min >= OPEN[0] && t.min < OPEN[1];
+  const label = open ? '營業時段' : '休息中';
+  const txt = open ? `今天 ${hm(OPEN[1])} 收` : t.min < OPEN[0] ? `今天 ${hm(OPEN[0])} 開` : `明天 ${hm(OPEN[0])} 開`;
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt + '・實際以店家公告為準';
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+status(); setInterval(status, 60000);
+
+// ── 章節分頁列亮燈＋進度條＋商品分類亮燈
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+// ── 橫向列：滑到最右邊就拿掉淡出和箭頭
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+<!-- 電腦版：可左右滑的相簿加箭頭＋滑鼠拖曳（手機不受影響） -->
+<style>
+@media (hover:hover) and (pointer:fine){
+  .sx{position:relative}
+  .sx-b{position:absolute;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#222;box-shadow:0 2px 10px rgba(0,0,0,.2);font-size:24px;line-height:1;cursor:pointer;z-index:3}
+  .sx-b:focus-visible{outline:2px solid #222;outline-offset:2px}
+  .sx-b.l{left:8px}.sx-b.r{right:8px}
+  .sx-b[disabled]{opacity:0;pointer-events:none}
+  .sx>[aria-label]{cursor:grab}
+  .sx>.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+}
+</style>
+<script>
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) document.querySelectorAll('[aria-label*="左右滑"]:not(.slides)').forEach(function (s) {
+  var w = document.createElement('div'); w.className = 'sx'; s.parentNode.insertBefore(w, s); w.appendChild(s);
+  var mk = function (c, t, d) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sx-b ' + c; b.textContent = t; b.setAttribute('aria-label', d < 0 ? '往左看' : '往右看');
+    b.onclick = function () { s.scrollBy({ left: d * s.clientWidth * 0.8, behavior: 'smooth' }); }; w.appendChild(b); return b; };
+  var l = mk('l', '‹', -1), r = mk('r', '›', 1);
+  var upd = function () { var y = s.offsetTop + s.offsetHeight / 2 + 'px'; l.style.top = r.style.top = y;
+    l.disabled = s.scrollLeft < 4; r.disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; };
+  s.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); addEventListener('load', upd); upd();
+  var x0 = null, sl0 = 0, moved = false;
+  s.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button) return; x0 = e.clientX; sl0 = s.scrollLeft; moved = false; });
+  s.addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0;
+    if (!moved && Math.abs(d) > 5) { moved = true; s.classList.add('drag'); s.setPointerCapture(e.pointerId); } if (moved) s.scrollLeft = sl0 - d; });
+  var end = function () { if (x0 === null) return; x0 = null; if (moved) { var p = s.scrollLeft; s.classList.remove('drag'); s.scrollLeft = p; } };
+  s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
+  s.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  s.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  var h = w.nextElementSibling; if (h && h.classList.contains('hint')) h.textContent = h.textContent.replace('左右滑', '按箭頭或拖曳');
+});
+</script>
+</body>
+</html>
