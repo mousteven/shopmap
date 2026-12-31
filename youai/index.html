@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>友愛通訊｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="台中西屯大墩路的通訊行。新機選購、續約、手機檢測、保護貼與手機配件。">
+<meta name="theme-color" content="#0E2A47">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230E2A47%22/%3E%3Ctext x=%2232%22 y=%2244%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2236%22 text-anchor=%22middle%22 fill=%22%23FF6B3D%22%3E友%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"友愛通訊","address":{"@type":"PostalAddress","streetAddress":"大墩路930號","addressLocality":"西屯區","addressRegion":"台中市","addressCountry":"TW"},"geo":{"@type":"GeoCoordinates","latitude":24.1575179,"longitude":120.6512043}}</script>
+<style>
+:root{--ink:#0E2A47;--ink2:#16395F;--o:#FF6B3D;--sky:#E8F1FA;--paper:#F5F8FB;--line:#DCE5EE;--mute:#62707F;--text:#1E2A38;
+  --head:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;--num:'Outfit','Noto Sans TC',sans-serif;
+  --sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:900;line-height:1.3;letter-spacing:.02em}
+h2{font-size:clamp(28px,6.6vw,40px);color:var(--ink)}
+.wrap{width:min(1080px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--num);font-weight:800;font-variant-numeric:lining-nums tabular-nums}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+
+.plat{background:#071A2E;color:#cfdae6;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.plat a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--ink);font:900 22px/1 var(--head);color:var(--o)}
+.brand>span>b{font:900 19px var(--head);letter-spacing:.06em;color:var(--ink)}
+.brand small{display:block;font:500 11px var(--sans);letter-spacing:.14em;color:var(--mute)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9aa5b1}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--o);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(245,248,251,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#6b7886;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--o);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:68px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--ink2);margin-bottom:12px;letter-spacing:.08em}
+.ch i{font:800 15px/1 var(--num);background:var(--o);color:#fff;border-radius:99px;padding:5px 11px 4px;font-style:normal}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.2}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#44515f}
+
+.hero{padding:0;background:var(--ink);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:250px;display:flex;flex-direction:column;justify-content:center;padding:0 24px 22px;overflow:hidden}
+.slide::before{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;border:34px solid rgba(255,255,255,.06)}
+.slide::after{content:"";position:absolute;right:30px;bottom:-90px;width:200px;height:200px;border-radius:50%;background:rgba(255,107,61,.16)}
+.slide:nth-child(1){background:linear-gradient(135deg,#0E2A47,#1B4A7A)}
+.slide:nth-child(2){background:linear-gradient(135deg,#16395F,#0E2A47 70%)}
+.slide:nth-child(3){background:linear-gradient(135deg,#0A2038,#17406B)}
+.slide small{font-size:14px;letter-spacing:.16em;color:var(--o);font-weight:700;position:relative;z-index:1}
+.slide b{font:900 clamp(30px,8.4vw,52px)/1.25 var(--head);margin-top:6px;position:relative;z-index:1;max-width:12em}
+.slide span{font-size:15px;opacity:.85;margin-top:8px;position:relative;z-index:1}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.45);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--o)}
+.arrow{display:none}
+.heroText{padding:22px 0 34px}
+.heroText .k{font-size:14px;letter-spacing:.12em;color:var(--o);font-weight:700}
+.heroText h1{font-size:clamp(27px,7.2vw,52px);margin-top:6px}
+.heroText h1 em{font-style:normal;color:#fff;background:var(--o);padding:0 .18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.heroText .sub{margin-top:12px;font-size:16px;opacity:.9;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.o{background:var(--o);color:#fff}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);font-size:15px;flex-wrap:wrap}
+.today a{margin-left:auto;font-size:14px;color:#cfdae6}
+
+.story{display:grid;gap:28px}
+.motto{font:900 clamp(20px,4.8vw,26px)/1.6 var(--head);margin-top:16px;color:var(--ink);border-left:5px solid var(--o);padding-left:14px}
+.facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.facts li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.facts b{display:block;font:800 26px/1.2 var(--num);color:var(--ink)}
+.facts span{font-size:14px;color:#55626f}
+.facts li.wide{grid-column:span 2}
+
+#goods{background:#fff}
+.cards{display:grid;gap:12px;margin-top:26px}
+.card{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:18px 18px 16px;position:relative}
+.card i{font:800 14px var(--num);font-style:normal;color:var(--o);letter-spacing:.1em}
+.card h3{font-size:20px;color:var(--ink);margin:2px 0 4px}
+.card p{font-size:15px;color:#4a5866}
+.card .price{display:inline-block;margin-top:10px;font:700 14px var(--sans);color:var(--ink2);background:var(--sky);border-radius:99px;padding:2px 12px}
+.pnote{margin-top:14px;font-size:14px;color:var(--mute)}
+
+.ways3{display:grid;gap:10px;margin-top:24px}
+.way{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none}
+.way i{font:800 20px var(--num);font-style:normal;color:var(--o);width:28px;text-align:center}
+.way b{display:block;color:var(--ink)}
+.way span{font-size:13.5px;color:var(--mute)}
+.way em{font-style:normal;font-size:14px;color:var(--ink2);font-weight:700;white-space:nowrap}
+.order{margin-top:22px;background:#fff;border:1px solid var(--line);border-top:6px solid var(--o);border-radius:18px;padding:22px}
+.order h3{font-size:22px;color:var(--ink)}
+.order form{display:grid;gap:12px;margin-top:14px}
+.order label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.order input,.order select,.order textarea{font:16px var(--sans);padding:11px 12px;border:1px solid #cfd9e3;border-radius:10px;background:#fff;width:100%;color:var(--text)}
+.order .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.order .msg{display:none;background:#FFF0E8;border-radius:12px;padding:14px;font-size:15px}
+.order .msg.on{display:block}
+
+.say{display:grid;gap:18px;margin-top:24px}
+.say blockquote{border-left:4px solid var(--o);padding:2px 0 2px 16px}
+.say q{font:700 18px/1.65 var(--head);quotes:"「" "」";color:var(--ink)}
+.say cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px}
+.score{display:grid;grid-template-columns:1fr;gap:10px;margin-top:26px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center;font-size:13px;color:var(--mute);line-height:1.4}
+.score b{display:block;font:800 42px/1.1 var(--num);color:var(--ink);margin-bottom:4px}
+
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:600 28px var(--num);color:var(--o);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4a5866;font-size:16px}
+
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#4a5866}
+.shop td{font:700 18px var(--num);padding:4px 0}
+.shop tr.me th,.shop tr.me td{color:var(--o)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:#fff;background:var(--o);border-radius:5px;padding:0 5px;margin-left:6px}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#dfe7ef;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--ink2)}
+
+footer{background:#071A2E;color:#9fb0c1;font-size:14px;padding:44px 0 40px}
+footer .brand{margin-bottom:14px}
+footer .brand>span>b{color:#fff}
+footer .brand small{color:#8499ad}
+footer .brand .mark{background:#16395F}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#d6e1ec}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #1c3250;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(245,248,251,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--ink);color:var(--o);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .slide{height:360px;padding:0 max(40px,calc((100% - 1080px)/2))}
+  .arrow{display:grid;place-items:center;position:absolute;top:156px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:96px}.arrow.next{right:40px}
+  .story{grid-template-columns:1.1fr 1fr;gap:60px;align-items:start}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .askwrap{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:start}
+  .order{margin-top:0;padding:30px}
+  .say{grid-template-columns:repeat(3,1fr);gap:28px}
+  .score{grid-template-columns:repeat(2,minmax(0,260px))}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">友</span><span><b>友愛通訊</b><small>手機・續約・配件</small></span></a>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#about">關於我們</a><a href="#goods">服務項目</a><a href="#ask">聯絡</a><a href="#faq">常見問題</a><a href="#visit">來店資訊</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="友愛通訊簡介，可以左右滑">
+    <figure class="slide"><small>台中西屯・大墩路</small><b>友愛通訊</b><span>新機選購、續約、手機檢測與配件</span></figure>
+    <figure class="slide"><small>服務項目</small><b>新機選購、續約、手機檢測</b><span>保護貼、手機殼與通訊配件也可以詢問</span></figure>
+    <figure class="slide"><small>來店資訊</small><b>西屯區大墩路930號</b><span>營業時間請洽店家</span></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中市西屯區大墩路930號</p>
+    <h1>西屯大墩路的通訊行，<br><em>新機選購與手機配件</em></h1>
+    <p class="sub">新機選購、續約、手機檢測、保護貼與手機配件。細節與價格請洽店家。</p>
+    <div class="cta">
+      <a class="btn o" href="https://www.facebook.com/uimobilestore/" target="_blank" rel="noopener">Facebook 粉絲專頁</a>
+      <a class="btn ghost" href="#goods">看服務項目</a>
+    </div>
+    <p class="today"><span>營業時間請洽店家</span><a href="#visit">來店資訊</a></p>
+  </div>
+</section>
+
+<section id="about" data-ch="關於我們">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>01</i>關於我們</p>
+      <h2>關於我們</h2>
+      <p class="motto">新機、續約、配件，<br>一家通訊行處理。</p>
+      <p class="lead">友愛通訊位在台中西屯大墩路，新機選購、續約、手機檢測、保護貼與通訊配件，都可以到店詢問。</p>
+    </div>
+    <ul class="facts">
+      <li><b class="num">大墩路</b><span>930號</span></li>
+      <li><b class="num">營業時間</b><span>請洽店家</span></li>
+      <li class="wide"><b class="num">Facebook</b><span>友愛通訊 粉絲專頁</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="goods" data-ch="服務項目">
+  <div class="wrap">
+    <p class="ch"><i>02</i>服務項目</p>
+    <h2>服務項目</h2>
+    <p class="lead">每一項都可以到店詢問，依機型與方案報價。</p>
+    <div class="cards">
+      <article class="card"><i>01</i><h3>新機選購</h3><p>新機選購，現場詢問機型。</p><span class="price">價格請洽店家</span></article>
+      <article class="card"><i>02</i><h3>續約</h3><p>手機續約，辦理前先詢問方案內容。</p><span class="price">價格請洽店家</span></article>
+      <article class="card"><i>03</i><h3>手機檢測</h3><p>手機使用上遇到狀況，可以先到店檢測。</p><span class="price">價格請洽店家</span></article>
+      <article class="card"><i>04</i><h3>手機週邊配件</h3><p>保護貼、手機殼、耳機與通訊配件。</p><span class="price">價格請洽店家</span></article>
+    </div>
+    <p class="pnote">品項與現貨會變動，指定機型或配件請先洽店家確認。</p>
+  </div>
+</section>
+
+<section id="ask" data-ch="聯絡">
+  <div class="wrap">
+    <p class="ch"><i>03</i>聯絡</p>
+    <h2>聯絡店家</h2>
+    <p class="lead">想問機型、方案或配件，可以從 Facebook 粉絲專頁聯絡，或用 Google 地圖找到店面。</p>
+    <div class="ways3">
+      <a class="way" href="https://www.facebook.com/uimobilestore/" target="_blank" rel="noopener"><i>f</i><div><b>Facebook 粉絲專頁</b><span>友愛通訊</span></div><em>前往</em></a>
+      <a class="way" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%8B%E6%84%9B%E9%80%9A%E8%A8%8A%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E8%B7%AF930%E8%99%9F" target="_blank" rel="noopener"><i>◎</i><div><b>Google 地圖</b><span>導航到店</span></div><em>開啟</em></a>
+      <a class="way" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%8B%E6%84%9B%E9%80%9A%E8%A8%8A%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E8%B7%AF930%E8%99%9F" target="_blank" rel="noopener"><i>★</i><div><b>Google 評價</b><span>在 Google 地圖查看</span></div><em>查看</em></a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="常見問題" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>04</i>常見問題</p>
+    <h2>常見問題</h2>
+    <div class="faq">
+      <details><summary>營業時間是？</summary><p>請洽店家。</p></details>
+      <details><summary>在哪裡？</summary><p>台中市西屯區大墩路 930 號，頁面最下方有地圖與導航按鈕。</p></details>
+      <details><summary>可以辦續約嗎？</summary><p>可以到店詢問，方案與合約內容請洽店家。</p></details>
+      <details><summary>手機使用上遇到狀況可以拿去看嗎？</summary><p>可以先到店檢測，實際處理項目與費用請洽店家。</p></details>
+      <details><summary>有哪些手機週邊配件？</summary><p>保護貼、手機殼、耳機與通訊配件，現貨請洽店家。</p></details>
+      <details><summary>價格怎麼問？</summary><p>機型、方案與各項目價格請洽店家，也可以從 Facebook 粉絲專頁聯絡。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" data-ch="來店資訊" style="padding-top:56px">
+  <div class="wrap">
+    <p class="ch"><i>05</i>來店資訊</p>
+    <h2>來店資訊</h2>
+    <p class="lead">台中市西屯區大墩路 930 號。</p>
+    <div class="visit">
+      <div style="display:grid;gap:12px;align-content:start">
+        <ul class="ways">
+          <li><b>地址</b><span>台中市西屯區大墩路930號</span></li>
+          <li><b>時間</b><span>營業時間請洽店家</span></li>
+          <li><b>導航</b><span>Google 地圖搜尋「友愛通訊」</span></li>
+          <li><b>粉專</b><span><a href="https://www.facebook.com/uimobilestore/" target="_blank" rel="noopener">Facebook 友愛通訊</a></span></li>
+        </ul>
+        <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%8B%E6%84%9B%E9%80%9A%E8%A8%8A%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E8%B7%AF930%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+      </div>
+      <div class="map"><iframe title="友愛通訊地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E5%8F%8B%E6%84%9B%E9%80%9A%E8%A8%8A%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E8%B7%AF930%E8%99%9F&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">友</span><span><b>友愛通訊</b><small>手機・續約・配件</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>台中市西屯區大墩路 930 號<br>營業時間請洽店家</div>
+      <div><h4>Facebook</h4><a href="https://www.facebook.com/uimobilestore/" target="_blank" rel="noopener">友愛通訊 粉絲專頁</a></div>
+    </div>
+    <p class="credit">網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn ink" href="https://www.facebook.com/uimobilestore/" target="_blank" rel="noopener">Facebook</a>
+  <a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%8B%E6%84%9B%E9%80%9A%E8%A8%8A%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E5%A4%A7%E5%A2%A9%E8%B7%AF930%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
+}, {passive: true});
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+tabs.addEventListener('scroll', () => ends(tabs), {passive: true}); ends(tabs);
+addEventListener('resize', () => ends(tabs));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>
