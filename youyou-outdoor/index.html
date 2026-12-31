@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>悠遊戶外｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="悠遊戶外 Camp Plus 露營用品專賣。帳篷、天幕、露營桌椅、野炊用具、戶外照明、儲能電源，台中太平、新竹芎林、新北新莊實體門市。">
+<meta name="theme-color" content="#2B2420">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2B2420;--bark:#5E4A3B;--tan:#C6B49A;--moss:#3F6B4A;--rust:#B5532A;--paper:#F5F0E6;--line:#E0D6C3;--mute:#6E6458;--text:#2E2924;
+  --head:'Noto Sans TC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;--num:'Oswald','Noto Sans TC',sans-serif;
+  --sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:900;line-height:1.3;letter-spacing:.02em}
+h2{font-size:clamp(28px,6.6vw,42px);color:var(--ink)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--num);font-weight:700;font-variant-numeric:lining-nums tabular-nums}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+
+.plat{background:#1b1714;color:#e6e0d3;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.plat a{color:#fff;font-weight:700;text-decoration:none}
+
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{flex:none;width:42px;height:42px;border-radius:50%;object-fit:cover}
+.brand>span>b{font:900 19px var(--head);letter-spacing:.08em;color:var(--ink)}
+.brand small{display:block;font:500 11px var(--sans);letter-spacing:.14em;color:var(--mute)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap;color:var(--text)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--rust);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(245,240,230,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:600;color:#756a5d;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--rust);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+
+section{padding:72px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--bark);margin-bottom:12px;letter-spacing:.08em}
+.ch i{font:700 17px/1 var(--num);font-style:normal;background:var(--bark);color:#fff;border-radius:6px;padding:5px 9px 4px}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.25}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#4a4238}
+.ridge{height:16px;background:var(--ink);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 16'%3E%3Cpath d='M0 16 12 4l8 8 8-10 10 14 10-8z'/%3E%3C/svg%3E") 0 0/48px 16px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 16'%3E%3Cpath d='M0 16 12 4l8 8 8-10 10 14 10-8z'/%3E%3C/svg%3E") 0 0/48px 16px repeat-x;opacity:.85}
+
+/* 首屏 */
+.hero{padding:0;background:var(--ink);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:46svh;min-height:260px;max-height:520px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide p{position:absolute;left:14px;bottom:30px;font-size:13px;background:rgba(0,0,0,.55);padding:3px 10px;border-radius:99px}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--tan)}
+.arrow{display:none}
+.heroText{padding:24px 0 34px}
+.heroText .k{font-size:14px;letter-spacing:.12em;color:var(--tan);font-weight:700}
+.heroText h1{font-size:clamp(27px,7vw,56px);margin-top:6px;line-height:1.3}
+.heroText h1 em{font-style:normal;color:var(--ink);background:var(--tan);padding:0 .18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.heroText .sub{margin-top:12px;font-size:16px;opacity:.92;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.tan{background:var(--tan);color:var(--ink)}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.moss{background:var(--moss);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.today{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:15px}
+.today a{margin-left:auto;font-size:14px;color:#d9d0c0}
+
+/* 關於 */
+.story{display:grid;gap:30px}
+.motto{font:900 clamp(20px,4.8vw,26px)/1.6 var(--head);margin-top:16px;color:var(--ink);border-left:5px solid var(--tan);padding-left:14px}
+.motto small{display:block;font:500 14px/1.6 var(--sans);color:var(--mute);margin-top:6px}
+.facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.facts li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.facts b{display:block;font:700 32px/1.1 var(--num);color:var(--bark)}
+.facts span{font-size:14px;color:#5a5046}
+.facts li.wide{grid-column:span 2}
+.two{display:grid;gap:12px;margin-top:30px}
+.two article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;border-top:5px solid var(--moss)}
+.two h3{font-size:19px}
+.two p{font-size:15.5px;color:#4a4238;margin-top:4px}
+
+/* 商品 */
+#goods{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#fff;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--paper);color:#5a5046}
+.cats a.on{background:var(--ink);color:var(--tan)}
+.cat{padding-top:34px;scroll-margin-top:110px}
+.cat h3{font-size:24px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cat h3 small{font:500 13.5px var(--sans);color:var(--mute)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border-radius:14px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column;text-decoration:none}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h4{font-size:15.5px;line-height:1.35}
+.card h4 small{display:block;font:400 12.5px var(--sans);color:var(--mute);margin-top:2px}
+.card p{font-size:13.5px;line-height:1.55;color:#5c5247}
+.card .price{font:700 22px/1 var(--num);color:var(--rust);margin-top:auto;padding-top:4px}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #d6cab4;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13px}
+.rows .p{font:700 20px var(--num);color:var(--rust);white-space:nowrap}
+.pnote{margin-top:12px;font-size:14px;color:var(--mute)}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;list-style:none}
+.brands li{background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:14.5px;font-weight:600;color:var(--bark)}
+
+/* 服務 */
+#service{background:var(--ink);color:#e9e3d6}
+#service h2{color:#fff}
+#service .ch{color:var(--tan)}
+#service .ch i{background:var(--tan);color:var(--ink)}
+#service .lead{color:#cdc5b5}
+.svc{display:grid;gap:12px;margin-top:24px}
+.svc article{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:18px;position:relative;overflow:hidden}
+.svc article::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--tan)}
+.svc h3{font-size:19px;color:#fff;margin:2px 0 4px}
+.svc p{font-size:15px;color:#cdc5b5}
+.svc a{color:var(--tan)}
+
+/* 消息 */
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time{font:700 15px/1.2 var(--num);color:#fff;background:var(--bark);border-radius:10px;padding:8px 10px;text-align:center;min-width:64px}
+.news time b{display:block;font-size:26px;color:var(--tan)}
+.news h3{font-size:18px}
+.news p{font-size:15px;color:#4d443a;margin-top:2px}
+
+/* 問答 */
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:8px;font:500 30px var(--num);color:var(--rust);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4d443a;font-size:16px}
+
+/* 來店 */
+.bsw{display:flex;gap:8px;margin-top:22px;overflow-x:auto;scrollbar-width:none}
+.bsw::-webkit-scrollbar{display:none}
+.bsw button{flex:1 0 auto;min-height:48px;padding:0 18px;border-radius:12px;border:2px solid var(--line);background:#fff;font-weight:700;font-size:16px;cursor:pointer;color:var(--bark)}
+.bsw button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--tan)}
+.bp{margin-top:16px}
+.js .bp[hidden]{display:none}
+.bp+.bp{margin-top:34px}
+.js .bp+.bp{margin-top:16px}
+.visit{display:grid;gap:14px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.shop h3 .pill{font-family:var(--sans)}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:600;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#4d443a}
+.shop td{font:600 19px var(--num);padding:4px 0;letter-spacing:.02em}
+.shop tr.me th,.shop tr.me td{color:var(--rust)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:var(--ink);background:var(--tan);border-radius:5px;padding:0 5px;margin-left:6px}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#e7dfcf;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--bark)}
+.go2{display:flex;flex-wrap:wrap;gap:10px}
+.go2 .btn{flex:1 1 150px}
+
+footer{background:#17120f;color:#ada594;font-size:14px;padding:44px 0 40px}
+footer .brand{margin-bottom:14px}
+footer .brand>span>b{color:#fff}
+footer .brand small{color:#948b7b}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#ddd5c4}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #2c2620;font-size:12.5px;line-height:1.7}
+
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(245,240,230,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--ink);color:var(--tan);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(80svh,700px);max-height:none;display:flex;justify-content:flex-end;background:var(--ink)}
+  .slide img{width:58%}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0,var(--ink) 42%,rgba(43,36,32,0) 56%)}
+  .slide p{left:auto;right:20px;bottom:56px;z-index:1}
+  .heroText{align-self:end;z-index:2;padding:0 0 72px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .heroText h1{max-width:14em}
+  .today{max-width:520px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(80svh,700px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1.1fr 1fr;gap:60px;align-items:start}
+  .two{grid-template-columns:1fr 1fr}
+  .catbar{margin:26px 0 0}
+  .cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .rows{columns:2;column-gap:56px}
+  .rows li{break-inside:avoid}
+  .svc{grid-template-columns:repeat(3,1fr)}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}
+  .news time{justify-self:start}
+  .faq{columns:2;column-gap:48px;border-top:0}
+  .faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.2fr 1.2fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img class="mark" src="img/logo.jpg" alt="" width="42" height="42"><span><b>悠遊戶外</b><small>CAMP PLUS 露營用品專賣</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時段</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#about">關於我們</a><a href="#goods">商品</a><a href="#service">服務項目</a><a href="#news">最新消息</a><a href="#faq">常見問題</a><a href="#visit">來店資訊</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="商品照片，可以左右滑">
+    <figure class="slide"><img src="img/h_table.jpg" alt="黑色五單位折疊桌與收納袋、置物配件" style="object-position:50% 50%"><p>萩游之魂 五單位折疊桌</p></figure>
+    <figure class="slide"><img src="img/h_heater.jpg" alt="白色 ALADDIN 煤油暖爐" style="object-position:50% 50%"><p>ALADDIN 煤油暖爐</p></figure>
+    <figure class="slide"><img src="img/h_igt.jpg" alt="IGT 單位桌面上放置爐具與烤網" style="object-position:50% 40%"><p>IGT 單位桌</p></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中太平　·　新竹芎林　·　新北新莊</p>
+    <h1>露營戶外用品專賣，<br><em>台中・新竹・新北門市</em></h1>
+    <p class="sub">帳篷、天幕、露營桌椅、野炊用具、戶外照明、儲能電源、保暖用品，門市提供實體體驗與專人諮詢。</p>
+    <div class="cta">
+      <a class="btn tan" href="#visit">選門市・看地址</a>
+      <a class="btn ghost" href="#goods">看商品</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2"><i></i><span>營業時段</span></span><span id="todayTxt">太平旗艦店 12:00–21:30</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+<div class="ridge" aria-hidden="true"></div>
+
+<section id="about" data-ch="關於我們">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>01</i>關於我們</p>
+      <h2>關於我們</h2>
+      <p class="motto">悠遊戶外——裝備你的每一場風景，也陪你走得更遠。<small>— 悠遊戶外</small></p>
+      <p class="lead">悠遊戶外創立於 2012 年，起點是一位工程師為家人打造理想的天幕，從車庫手作起家，一步步發展成專業的戶外通路品牌。實用與品質至上，涵蓋露營、登山、親子戶外與生活選品。</p>
+    </div>
+    <ul class="facts">
+      <li><b class="num">2012</b><span>創立</span></li>
+      <li><b class="num">200+</b><span>個國內外品牌</span></li>
+      <li class="wide"><b class="num">6,000+</b><span>項戶外商品</span></li>
+    </ul>
+  </div>
+  <div class="wrap two">
+    <article><h3>線上購物</h3><p>官方網站與蝦皮商城都能選購，即時出貨。</p></article>
+    <article><h3>線下門市</h3><p>門市提供實體體驗、專人諮詢與售後支援。</p></article>
+  </div>
+</section>
+
+<section id="goods" data-ch="商品">
+  <div class="wrap">
+    <p class="ch"><i>02</i>商品</p>
+    <h2>商品</h2>
+    <p class="lead">從帳篷到電源、從野炊到保暖，常用的露營裝備都在這裡。各門市現貨不同，指定商品請先來電。</p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c0">商品分類</a><a href="#c1">精選商品</a><a href="#c2">品牌</a></nav></div>
+
+    <div class="cat" id="c0">
+      <h3>商品分類<small>點圖看官方網站完整品項</small></h3>
+      <div class="cards">
+        <a class="card" href="https://www.campplus168.com/collections/%E2%9B%BA-%E5%85%A8%E7%B3%BB%E5%88%97%E5%B8%B3%E7%AF%B7" target="_blank" rel="noopener"><img src="img/tent.jpg" alt="帳篷與天幕分類" loading="lazy"><div class="b"><h4>帳篷／天幕<small>全系列帳篷</small></h4></div></a>
+        <a class="card" href="https://www.campplus168.com/collections/%E6%88%B6%E5%A4%96%E5%84%B2%E8%83%BD%E2%96%B6%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90%EF%BD%9C%E5%A4%AA%E9%99%BD%E8%83%BD%E7%89%88%EF%BD%9C%E9%9B%BB%E6%B1%A0%E9%85%8D%E4%BB%B6" target="_blank" rel="noopener"><img src="img/power.jpg" alt="戶外電源分類" loading="lazy"><div class="b"><h4>戶外電源<small>行動電源｜太陽能版｜電池配件</small></h4></div></a>
+        <a class="card" href="https://www.campplus168.com/collections/%E2%9D%84%E5%86%AC%E5%AD%A3%E4%BF%9D%E6%9A%96%E7%86%B1%E9%8A%B7%E5%B0%88%E5%8D%80%F0%9F%94%A5" target="_blank" rel="noopener"><img src="img/season.jpg" alt="季節商品分類" loading="lazy"><div class="b"><h4>季節商品<small>冬季保暖熱銷專區</small></h4></div></a>
+        <a class="card" href="https://www.campplus168.com/collections/%E2%96%B6%E5%BA%8A%E5%A2%8A%EF%BD%9C%E8%A1%8C%E8%BB%8D%E5%BA%8A%EF%BD%9C%E5%B9%AB%E6%B5%A6" target="_blank" rel="noopener"><img src="img/bedding.jpg" alt="戶外寢具分類" loading="lazy"><div class="b"><h4>戶外寢具<small>床墊｜行軍床｜幫浦</small></h4></div></a>
+        <a class="card" href="https://www.campplus168.com/collections/%F0%9F%94%A5-%E9%87%8E%E7%82%8A%E7%94%A8%E5%85%B7%E2%96%B6%E7%84%9A%E7%81%AB%E5%8F%B0%EF%BD%9C%E7%88%90%E5%85%B7%E5%99%B4%E6%A7%8D%EF%BD%9C%E7%9B%B8%E9%97%9C%E9%85%8D%E4%BB%B6" target="_blank" rel="noopener"><img src="img/cook.jpg" alt="爐具與餐廚分類" loading="lazy"><div class="b"><h4>爐具／餐廚<small>焚火台｜爐具噴槍｜相關配件</small></h4></div></a>
+        <a class="card" href="https://www.campplus168.com/collections/%E2%98%80-%E6%88%B6%E5%A4%96%E7%85%A7%E6%98%8E%E2%96%B6%E7%87%88%E5%85%B7%EF%BD%9C%E7%87%88%E6%9E%B6%EF%BD%9C%E7%87%AD%E7%87%88%EF%BD%9C%E9%85%8D%E4%BB%B6" target="_blank" rel="noopener"><img src="img/light.jpg" alt="露營燈具分類" loading="lazy"><div class="b"><h4>露營燈具<small>燈具｜燈架｜燭燈｜配件</small></h4></div></a>
+        <a class="card" href="https://www.campplus168.com/collections/%F0%9F%94%B9%E9%9C%B2%E7%87%9F%E6%A1%8C%E2%96%B6%E6%8A%98%E7%96%8A%E6%A1%8C%EF%BD%9C%E7%B3%BB%E7%B5%B1%E6%A1%8C%EF%BD%9C%E5%B0%8F%E6%A1%8C%EF%BD%9C%E9%82%8A%E6%A1%8C" target="_blank" rel="noopener"><img src="img/furniture.jpg" alt="戶外傢俱分類" loading="lazy"><div class="b"><h4>戶外傢俱<small>折疊桌｜系統桌｜小桌｜邊桌</small></h4></div></a>
+        <a class="card" href="https://www.campplus168.com/collections/%E2%9A%A1-%E8%A6%96%E8%81%BD%E5%A8%9B%E6%A8%82%E9%9B%BB%E5%99%A8%E2%96%B6%E6%8A%95%E5%BD%B1%E6%A9%9F%EF%BD%9C%E5%96%87%E5%8F%AD%EF%BD%9C%E5%BB%B6%E9%95%B7%E7%B7%9A%EF%BD%9C%E5%B0%8F%E9%9B%BB%E5%99%A8" target="_blank" rel="noopener"><img src="img/av.jpg" alt="視聽娛樂分類" loading="lazy"><div class="b"><h4>視聽娛樂<small>投影機｜喇叭｜延長線｜小電器</small></h4></div></a>
+      </div>
+    </div>
+
+    <div class="cat" id="c1">
+      <h3>精選商品<small>價格以門市與官網標示為準</small></h3>
+      <div class="cards">
+        <article class="card"><img src="img/p_chair.jpg" alt="萩凹豆戰術月亮椅" loading="lazy"><div class="b"><h4>萩凹豆 戰術月亮椅<small>Chill outdoor</small></h4><p>折疊椅，露營、登山都能用。</p><p class="price">NT$396 起</p></div></article>
+        <article class="card"><img src="img/p_table.jpg" alt="萩凹豆 萩游之魂 五單位折疊桌 2.0" loading="lazy"><div class="b"><h4>萩游之魂 五單位折疊桌 2.0<small>Chill outdoor</small></h4><p>IGT 五單位折疊桌。</p><p class="price">NT$2,380 起</p></div></article>
+        <article class="card"><img src="img/p_box.jpg" alt="THOR 53L 收納箱" loading="lazy"><div class="b"><h4>THOR 收納箱 53L<small>多色可選</small></h4><p>PP 材質、防水、可堆疊。</p><p class="price">NT$1,680 起</p></div></article>
+        <article class="card"><img src="img/p_cart.jpg" alt="HULKEN 浩肯包 2.0 折疊多輪推車" loading="lazy"><div class="b"><h4>HULKEN 浩肯包 2.0<small>折疊多輪推車</small></h4><p>折疊多輪推車、大型購物推車。</p><p class="price">NT$3,280 起</p></div></article>
+      </div>
+      <ul class="rows">
+        <li><span class="n">DIA DAMO 迪達蒙 氣密真空拉鍊收納袋<small>帳篷收納袋、真空壓縮</small></span><span class="p">NT$1,990 起</span></li>
+        <li><span class="n">艾比酷 雙槽雙溫控車用冰箱<small>LG-D36／D50／D60，冷藏冷凍</small></span><span class="p">NT$12,800 起</span></li>
+        <li><span class="n">ENERCENTRIK 能源方舟 1200<small>戶外行動電源</small></span><span class="p">NT$16,900 起</span></li>
+        <li><span class="n">EcoFlow Delta 3（EFD330）<small>戶外儲能電源</small></span><span class="p">NT$19,990 起</span></li>
+        <li><span class="n">ENERCENTRIK 能源方舟 2400<small>戶外行動電源</small></span><span class="p">NT$39,800 起</span></li>
+        <li><span class="n">EcoFlow DELTA 3 Max（EFDT3-M）<small>戶外儲能電源</small></span><span class="p">NT$42,490 起</span></li>
+      </ul>
+      <p class="pnote">庫存與價格會變動，要買哪一項請先打電話到想去的門市問現貨。</p>
+    </div>
+
+    <div class="cat" id="c2">
+      <h3>品牌<small>超過 200 個國內外品牌，以下是其中一部分</small></h3>
+      <ul class="brands">
+        <li>EcoFlow</li><li>ENERCENTRIK 能源方舟</li><li>ALADDIN 阿拉丁</li><li>ADAMOUTDOOR</li><li>DIA DAMO 迪達蒙</li><li>Chill outdoor 萩凹豆</li><li>MB 露營狂</li><li>THOR</li><li>HULKEN</li><li>艾比酷</li><li>G-Plus</li><li>emirai</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="service" data-ch="服務項目">
+  <div class="wrap">
+    <p class="ch"><i>03</i>服務項目</p>
+    <h2>服務項目</h2>
+    <p class="lead">逛門市之外，這些事也能找悠遊戶外。</p>
+    <div class="svc">
+      <article><h3>實體展示、專人諮詢</h3><p>門市提供實體體驗、專人諮詢與售後支援。</p></article>
+      <article><h3>售後支援</h3><p>門市提供售後支援。</p></article>
+      <article><h3>線上客服</h3><p>電話 <a href="tel:036237436">03-6237436</a>，9:00–18:00；LINE 搜尋 @wzp1714n。</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="news" data-ch="最新消息">
+  <div class="wrap">
+    <p class="ch"><i>04</i>最新消息</p>
+    <h2>最新消息</h2>
+    <div class="news">
+      <article><time datetime="2026-12-31">2026<b>12/31</b></time><div><h3>元旦門市限定優惠 1/1–1/17</h3><p>單筆消費滿 $3,000 現折 $300，滿 $6,000 現折 $600，累計無上限。露營裝備出清專區 3 折起，售完為止。</p></div></article>
+      <article><time datetime="2026-12-18">2026<b>12/18</b></time><div><h3>能源方舟 1800 新品預購</h3><p>ENERCENTRIK 能源方舟 1800 搭載 1536Wh（約 1.5 度電）容量，最高 1800W AC 輸出，新品預購有專屬優惠。</p></div></article>
+      <article><time datetime="2026-12-16">2026<b>12/16</b></time><div><h3>黑設 HT-11 電暖器到貨</h3><p>新竹芎林、台中太平旗艦、新北新莊皆有現貨，歡迎到店看實機。機身小巧，可左右擺頭，提供四段功率及 2 小時、4 小時定時。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="常見問題" style="padding-top:20px">
+  <div class="wrap">
+    <p class="ch"><i>05</i>常見問題</p>
+    <h2>常見問題</h2>
+    <div class="faq">
+      <details><summary>有哪幾間門市？</summary><p>台中太平旗艦店（台中市太平區環中東路三段561號）、新竹芎林店（新竹縣芎林鄉文德路26號）、新北新莊店（新北市新莊區瓊林南路103巷8弄5號）。</p></details>
+      <details><summary>營業時間是幾點？</summary><p>太平旗艦店每天 12:00–21:30；芎林店週一至週五 10:30–20:30、週六日 10:00–20:00；新莊店每天 12:00–21:00。過年過節可能調整，實際以店家公告為準。</p></details>
+      <details><summary>可以先到門市看商品嗎？</summary><p>門市提供實體體驗與專人諮詢，商品涵蓋露營、登山、親子戶外。</p></details>
+      <details><summary>有哪些商品類別？</summary><p>帳篷／天幕、戶外電源、保暖用品、床墊與行軍床、野炊用具與爐具、露營燈具、露營桌椅、視聽娛樂電器等。</p></details>
+      <details><summary>可以網路購買嗎？</summary><p>可以。官方網站與蝦皮商城都有賣場，線上客服電話 03-6237436（9:00–18:00）。</p></details>
+      <details><summary>想買的商品，門市有現貨嗎？</summary><p>各門市現貨不同，請先打電話給想去的門市確認：太平 04-3702-1600、芎林 03-512-0110、新莊 02-2202-2185。</p></details>
+      <details><summary>優惠活動在哪裡看？</summary><p>最新的門市優惠會公告在 Facebook 粉絲專頁與 Instagram，也可以到「最新消息」查看。</p></details>
+      <details><summary>停車方便嗎？</summary><p>停車資訊請洽各門市。</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="ridge" aria-hidden="true"></div>
+<section id="visit" data-ch="來店資訊" style="padding-top:56px">
+  <div class="wrap">
+    <p class="ch"><i>06</i>來店資訊</p>
+    <h2>來店資訊</h2>
+    <p class="lead">選一間門市，看地址、營業時間與導航。</p>
+    <div class="bsw" id="bsw" role="tablist" aria-label="選擇門市">
+      <button type="button" role="tab" data-b="tp" aria-selected="true">太平旗艦店</button>
+      <button type="button" role="tab" data-b="xl" aria-selected="false">芎林店</button>
+      <button type="button" role="tab" data-b="xz" aria-selected="false">新莊店</button>
+    </div>
+
+    <div class="bp" id="b-tp" role="tabpanel">
+      <div class="visit">
+        <div style="display:grid;gap:12px;align-content:start">
+          <div class="shop">
+            <h3>太平旗艦店 營業時間 <span class="pill" data-pill><i></i><span></span></span></h3>
+            <table aria-label="太平旗艦店營業時間">
+              <tr data-d="1"><th>週一</th><td>12:00–21:30</td></tr>
+              <tr data-d="2"><th>週二</th><td>12:00–21:30</td></tr>
+              <tr data-d="3"><th>週三</th><td>12:00–21:30</td></tr>
+              <tr data-d="4"><th>週四</th><td>12:00–21:30</td></tr>
+              <tr data-d="5"><th>週五</th><td>12:00–21:30</td></tr>
+              <tr data-d="6"><th>週六</th><td>12:00–21:30</td></tr>
+              <tr data-d="0"><th>週日</th><td>12:00–21:30</td></tr>
+            </table>
+            <p class="note" style="margin-top:6px">節日時段可能調整，實際以店家公告為準。</p>
+          </div>
+          <ul class="ways">
+            <li><b>地址</b><span>台中市太平區環中東路三段561號</span></li>
+            <li><b>電話</b><span><a href="tel:0437021600">04-3702-1600</a></span></li>
+            <li><b>LINE</b><span>@176qhupa</span></li>
+            <li><b>停車</b><span>請洽店家</span></li>
+          </ul>
+          <div class="go2"><a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96%20%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%B9%B3%E6%97%97%E8%89%A6%E5%BA%97%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80%E7%92%B0%E4%B8%AD%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B5561%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a><a class="btn moss" href="https://www.google.com/maps/place/%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96+%E9%9C%B2%E7%87%9F%E7%94%A8%E5%93%81%E5%B0%88%E8%B3%A3%E5%BA%97+%E5%8F%B0%E4%B8%AD%E8%88%AA%E6%AF%8D%E6%97%97%E8%89%A6%E5%BA%97/@24.1499587,120.7151695,17z/data=!3m1!4b1!4m6!3m5!1s0x34693d1d72b8079b:0x99419a6466e5a432!8m2!3d24.1499587!4d120.7151695!16s%2Fg%2F11svcc8ljg?hl=zh-TW" target="_blank" rel="noopener">Google 評價</a></div>
+        </div>
+        <div class="map"><iframe title="悠遊戶外太平旗艦店地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96%20%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%B9%B3%E6%97%97%E8%89%A6%E5%BA%97%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80%E7%92%B0%E4%B8%AD%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B5561%E8%99%9F&z=17&output=embed"></iframe></div>
+      </div>
+    </div>
+
+    <div class="bp" id="b-xl" role="tabpanel">
+      <div class="visit">
+        <div style="display:grid;gap:12px;align-content:start">
+          <div class="shop">
+            <h3>芎林店 營業時間 <span class="pill" data-pill><i></i><span></span></span></h3>
+            <table aria-label="芎林店營業時間">
+              <tr data-d="1"><th>週一</th><td>10:30–20:30</td></tr>
+              <tr data-d="2"><th>週二</th><td>10:30–20:30</td></tr>
+              <tr data-d="3"><th>週三</th><td>10:30–20:30</td></tr>
+              <tr data-d="4"><th>週四</th><td>10:30–20:30</td></tr>
+              <tr data-d="5"><th>週五</th><td>10:30–20:30</td></tr>
+              <tr data-d="6"><th>週六</th><td>10:00–20:00</td></tr>
+              <tr data-d="0"><th>週日</th><td>10:00–20:00</td></tr>
+            </table>
+            <p class="note" style="margin-top:6px">節日時段可能調整，實際以店家公告為準。</p>
+          </div>
+          <ul class="ways">
+            <li><b>地址</b><span>新竹縣芎林鄉文德路26號</span></li>
+            <li><b>電話</b><span><a href="tel:035120110">03-512-0110</a></span></li>
+            <li><b>LINE</b><span>@363oqhmx</span></li>
+            <li><b>停車</b><span>請洽店家</span></li>
+          </ul>
+          <div class="go2"><a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96%20%E8%8A%8E%E6%9E%97%E6%97%97%E8%89%A6%E5%BA%97%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E6%96%87%E5%BE%B7%E8%B7%AF26%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a><a class="btn moss" href="https://www.google.com/maps/place/%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96%E8%8A%8E%E6%9E%97%E6%97%97%E8%89%A6%E5%BA%97/@24.7761036,121.0758641,17z/data=!3m1!4b1!4m6!3m5!1s0x34683755c09d5d97:0x69df38b34cdc692f!8m2!3d24.7761036!4d121.0758641!16s%2Fg%2F11qntrh74l?hl=zh-TW" target="_blank" rel="noopener">Google 評價</a></div>
+        </div>
+        <div class="map"><iframe title="悠遊戶外芎林店地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96%20%E8%8A%8E%E6%9E%97%E6%97%97%E8%89%A6%E5%BA%97%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%8A%8E%E6%9E%97%E9%84%89%E6%96%87%E5%BE%B7%E8%B7%AF26%E8%99%9F&z=17&output=embed"></iframe></div>
+      </div>
+    </div>
+
+    <div class="bp" id="b-xz" role="tabpanel">
+      <div class="visit">
+        <div style="display:grid;gap:12px;align-content:start">
+          <div class="shop">
+            <h3>新莊店 營業時間 <span class="pill" data-pill><i></i><span></span></span></h3>
+            <table aria-label="新莊店營業時間">
+              <tr data-d="1"><th>週一</th><td>12:00–21:00</td></tr>
+              <tr data-d="2"><th>週二</th><td>12:00–21:00</td></tr>
+              <tr data-d="3"><th>週三</th><td>12:00–21:00</td></tr>
+              <tr data-d="4"><th>週四</th><td>12:00–21:00</td></tr>
+              <tr data-d="5"><th>週五</th><td>12:00–21:00</td></tr>
+              <tr data-d="6"><th>週六</th><td>12:00–21:00</td></tr>
+              <tr data-d="0"><th>週日</th><td>12:00–21:00</td></tr>
+            </table>
+            <p class="note" style="margin-top:6px">節日時段可能調整，實際以店家公告為準。</p>
+          </div>
+          <ul class="ways">
+            <li><b>地址</b><span>新北市新莊區瓊林南路103巷8弄5號</span></li>
+            <li><b>電話</b><span><a href="tel:0222022185">02-2202-2185</a></span></li>
+            <li><b>LINE</b><span>@464yvzch</span></li>
+            <li><b>停車</b><span>請洽店家</span></li>
+          </ul>
+          <div class="go2"><a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96%20%E6%96%B0%E8%8E%8A%E9%96%80%E5%B8%82%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E7%93%8A%E6%9E%97%E5%8D%97%E8%B7%AF103%E5%B7%B78%E5%BC%945%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a><a class="btn moss" href="https://www.google.com/maps/place/%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96+%E6%96%B0%E8%8E%8A%E9%96%80%E5%B8%82/@25.0116678,121.4352838,17z/data=!3m1!4b1!4m6!3m5!1s0x34681dac5edeed9f:0x3414f7e37e46bca9!8m2!3d25.0116678!4d121.4352838!16s%2Fg%2F11sc25dl23?hl=zh-TW" target="_blank" rel="noopener">Google 評價</a></div>
+        </div>
+        <div class="map"><iframe title="悠遊戶外新莊店地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96%20%E6%96%B0%E8%8E%8A%E9%96%80%E5%B8%82%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E8%8E%8A%E5%8D%80%E7%93%8A%E6%9E%97%E5%8D%97%E8%B7%AF103%E5%B7%B78%E5%BC%945%E8%99%9F&z=17&output=embed"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img class="mark" src="img/logo.jpg" alt="" width="42" height="42"><span><b>悠遊戶外</b><small>CAMP PLUS 露營用品專賣</small></span></a>
+    <div class="cols">
+      <div><h4>門市</h4>太平旗艦店：台中市太平區環中東路三段561號<br>芎林店：新竹縣芎林鄉文德路26號<br>新莊店：新北市新莊區瓊林南路103巷8弄5號</div>
+      <div><h4>電話</h4>太平 <a href="tel:0437021600">04-3702-1600</a><br>芎林 <a href="tel:035120110">03-512-0110</a><br>新莊 <a href="tel:0222022185">02-2202-2185</a></div>
+      <div><h4>粉專・網路商店</h4><a href="https://www.facebook.com/campplusforyou" target="_blank" rel="noopener">Facebook 粉絲專頁</a><br><a href="https://www.instagram.com/campplus_tw/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.campplus168.com/" target="_blank" rel="noopener">官方網站</a>・<a href="http://mall.shopee.tw/ezcamper" target="_blank" rel="noopener">蝦皮商城</a></div>
+    </div>
+    <p class="credit">網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn ink" id="dockTel" href="tel:0437021600">打電話・太平</a>
+  <a class="btn tan" id="dockNav" href="https://www.google.com/maps/search/?api=1&query=%E6%82%A0%E9%81%8A%E6%88%B6%E5%A4%96%20%E5%8F%B0%E4%B8%AD%E5%A4%AA%E5%B9%B3%E6%97%97%E8%89%A6%E5%BA%97%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%A4%AA%E5%B9%B3%E5%8D%80%E7%92%B0%E4%B8%AD%E6%9D%B1%E8%B7%AF%E4%B8%89%E6%AE%B5561%E8%99%9F" target="_blank" rel="noopener">導航・太平</a>
+</nav>
+
+<script>
+document.documentElement.classList.add('js');
+const $ = id => document.getElementById(id);
+const cats = $('cats');
+
+// 門市資料與營業時間（分鐘；0=週日…6=週六）
+const BR = {
+  tp: {name: '太平旗艦店', short: '太平', tel: 'tel:0437021600', nav: $('b-tp').querySelector('.go2 a').href, hrs: d => [720, 1290]},
+  xl: {name: '芎林店', short: '芎林', tel: 'tel:035120110', nav: $('b-xl').querySelector('.go2 a').href, hrs: d => d === 0 || d === 6 ? [600, 1200] : [630, 1230]},
+  xz: {name: '新莊店', short: '新莊', tel: 'tel:0222022185', nav: $('b-xz').querySelector('.go2 a').href, hrs: d => [720, 1260]}
+};
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+let cur = 'tp';
+function status() {
+  const t = tw(), b = BR[cur], [o, c] = b.hrs(t.day), open = t.min >= o && t.min < c;
+  const label = open ? '營業時段' : '休息中';
+  const txt = open ? `今天 ${hm(c)} 打烊` : t.min < o ? `今天 ${hm(o)} 開` : `明天 ${hm(b.hrs((t.day + 1) % 7)[0])} 開`;
+  ['pill', 'pill2'].forEach(id => { const p = $(id); p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  document.querySelectorAll('[data-pill]').forEach(p => { p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  $('todayTxt').textContent = `${b.name}・${txt}・實際以店家公告為準`;
+  document.querySelectorAll('.bp table tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+function pick(k) {
+  cur = k;
+  document.querySelectorAll('#bsw button').forEach(x => x.setAttribute('aria-selected', x.dataset.b === k));
+  Object.keys(BR).forEach(x => $('b-' + x).hidden = x !== k);
+  $('dockTel').href = BR[k].tel; $('dockTel').textContent = '打電話・' + BR[k].short;
+  $('dockNav').href = BR[k].nav; $('dockNav').textContent = '導航・' + BR[k].short;
+  status();
+}
+$('bsw').addEventListener('click', e => { const b = e.target.closest('button'); if (b) pick(b.dataset.b); });
+pick('tp'); setInterval(status, 60000);
+
+// 首屏輪播
+const sl = $('slides'), dots = $('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+$('prev').onclick = () => { auto = false; go(idx - 1); };
+$('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots);
+
+// 章節分頁列亮燈＋進度條＋商品分類亮燈
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = $('tabs');
+const bar = $('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  const g = $('goods').getBoundingClientRect(); if (g.bottom < 160) c = -1;
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+$('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+<!-- 電腦版：滑鼠拖曳輪播 -->
+<style>
+@media (hover:hover) and (pointer:fine){ .slides{cursor:grab} }
+</style>
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>萊茂企業 TREEWALKER 露營用品門市｜台灣店家地圖 SHOP MAP</title>
+<meta name="description" content="台中潭子的 TREEWALKER 露營用品門市，自有品牌工廠直營，另有日本 Belmont、LALPHA、KAKURI 選物。">
+<meta name="theme-color" content="#1E2D23">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1E2D23;--pine:#3F6B3A;--ora:#E8771D;--ora2:#F4A259;--paper:#F4F1E8;--line:#DDD7C6;--mute:#6C6A60;--text:#25282A;
+  --head:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;--num:'Barlow Condensed','Noto Sans TC',sans-serif;--sans:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:46px;-webkit-text-size-adjust:100%}
+body{font:17px/1.75 var(--sans);color:var(--text);background:var(--paper);padding-bottom:84px}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--head);font-weight:900;line-height:1.3;letter-spacing:.02em}
+h2{font-size:clamp(28px,6.8vw,42px);color:var(--ink)}
+.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.num{font-family:var(--num);font-weight:700;font-variant-numeric:lining-nums tabular-nums}
+:focus-visible{outline:3px solid var(--ora);outline-offset:3px}
+.src{font-size:13px;color:var(--mute);margin-top:10px}
+.plat{background:#111a14;color:#e6e2d4;font-size:12.5px;line-height:1.5;padding:7px 14px;text-align:center}
+.plat a{color:#fff;font-weight:700;text-decoration:none}
+.nav{background:var(--paper)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:10px;object-fit:cover;background:#000}
+.brand b{font:900 18px var(--head);letter-spacing:.06em;display:block;line-height:1.2}
+.brand small{display:block;font:500 11px var(--sans);letter-spacing:.14em;color:var(--mute)}
+.nav .pill{margin-left:auto}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap}
+.pill i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.pill.on i{background:#1fbf5a;box-shadow:0 0 0 3px rgba(31,191,90,.2)}
+.bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--ora);transform-origin:0 50%;transform:scaleX(0);z-index:40}
+.tabbar{position:sticky;top:0;z-index:20;height:46px;background:rgba(244,241,232,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:100%}
+.tabs::-webkit-scrollbar{display:none}
+.more{display:none}
+.tabs a{flex:none;position:relative;padding:10px 12px;line-height:24px;font-size:15px;font-weight:700;color:#6c6a66;text-decoration:none;white-space:nowrap}
+.tabs a::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px;background:var(--ora);transform:scaleX(0);transition:transform .25s}
+.tabs a.on{color:var(--ink)}
+.tabs a.on::after{transform:none}
+section{padding:68px 0}
+.ch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--pine);margin-bottom:12px;letter-spacing:.08em}
+.ch i{font:700 16px var(--num);font-style:normal;border:1.5px solid currentColor;border-radius:6px;padding:0 8px}
+.ch::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35}
+.lead{font-size:17px;max-width:34em;margin-top:12px;color:#45464a}
+.hero{padding:0;background:var(--ink);color:#fff;position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;height:40svh;min-height:260px;max-height:560px}
+.slide img{width:100%;height:100%;object-fit:cover}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:7px;pointer-events:none;z-index:3}
+.dots button{pointer-events:auto;width:8px;height:8px;border-radius:99px;border:0;background:rgba(255,255,255,.55);cursor:pointer;transition:.25s;padding:0}
+.dots button[aria-current=true]{width:22px;background:var(--ora2)}
+.arrow{display:none}
+.heroText{padding:24px 0 34px}
+.heroText .k{font-size:14px;letter-spacing:.1em;color:var(--ora2)}
+.heroText h1{font-size:clamp(28px,7.4vw,56px);margin-top:6px;line-height:1.35}
+.heroText .sub{margin-top:12px;font-size:16px;opacity:.9;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.ora{background:var(--ora);color:#fff}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn.line{background:#06C755;color:#fff}
+.today{display:flex;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:15px;flex-wrap:wrap}
+.today a{margin-left:auto;font-size:14px;color:#d3cfc6}
+.story{display:grid;gap:30px}
+.motto{font:900 clamp(22px,5.4vw,30px)/1.5 var(--head);margin-top:16px;color:var(--ink)}
+.motto small{display:block;font:700 15px/1.6 var(--num);letter-spacing:.14em;color:var(--pine);margin-top:6px}
+.three{display:grid;gap:12px}
+.three div{background:#fff;border:1px solid var(--line);border-left:5px solid var(--ora);border-radius:12px;padding:14px 16px}
+.three b{display:block;font:900 18px var(--head);color:var(--ink)}
+.three span{font-size:15.5px;color:#4d4e52}
+#products{background:#fff}
+.catbar{position:sticky;top:45px;z-index:6;background:#fff;margin:26px -20px 0;border-bottom:1px solid var(--line)}
+.cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 20px}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;font-size:15px;font-weight:700;text-decoration:none;padding:7px 14px;border-radius:99px;background:var(--paper);color:#4d4e52}
+.cats a.on{background:var(--ink);color:#fff}
+.cat{padding-top:34px;scroll-margin-top:110px}
+.cat h3{font-size:23px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border-radius:14px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column;border:1px solid var(--line)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;background:#fff}
+.card .b{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h4{font-size:15.5px;line-height:1.4}
+.card p{font-size:13.5px;line-height:1.55;color:#5a5b5f;flex:1}
+.card .pr.ask{font:700 15px var(--sans);color:var(--mute)}
+.card .pr{font:700 24px/1 var(--num);color:var(--ora);margin-top:4px}
+.rows{list-style:none;margin-top:10px}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed #D5CDB9;font-size:16px}
+.rows .n{flex:1}
+.rows .n small{display:block;color:var(--mute);font-size:13px}
+.rows .p{font:700 21px var(--num);color:var(--ora);white-space:nowrap}
+.rows .p.ask{font:700 14px var(--sans);color:var(--mute)}
+.news{display:grid;gap:12px;margin-top:24px}
+.news article{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.news time{font:700 15px/1.2 var(--num);color:#fff;background:var(--ink);border-radius:10px;padding:8px 10px;text-align:center;min-width:64px}
+.news time b{display:block;font-size:26px;color:var(--ora2)}
+.news h3{font-size:18px}
+.news p{font-size:15px;color:#4d4e52;margin-top:2px}
+#faq{background:#fff}
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 34px 16px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font:500 28px var(--num);color:var(--ora);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 18px;color:#4d4e52;font-size:16px}
+.visit{display:grid;gap:14px;margin-top:24px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.shop h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.shop table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}
+.shop th{text-align:left;font-weight:700;white-space:nowrap;padding:4px 14px 4px 0;width:1%;color:#4d4e52}
+.shop td{font:700 20px var(--num);padding:4px 0}
+.shop tr.me th,.shop tr.me td{color:var(--ora)}
+.shop tr.me th::after{content:"今天";font-size:11px;color:#fff;background:var(--ora);border-radius:5px;padding:0 5px;margin-left:6px}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#e7e1d4;aspect-ratio:4/3}
+.map iframe{width:100%;height:100%;border:0}
+.ways{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:2px 18px}
+.ways li{display:grid;grid-template-columns:3.4em 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.ways li:first-child{border-top:0}
+.ways b{color:var(--pine)}
+footer{background:#111a14;color:#a9a69f;font-size:14px;padding:44px 0 40px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .brand small{color:#8d897f}
+footer .cols{display:grid;gap:18px}
+footer h4{color:#fff;font-size:14px;margin-bottom:4px}
+footer a{color:#d6d1c6}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid #2a352d;font-size:12.5px;line-height:1.7}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(244,241,232,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{height:54px;width:100%}
+@media (max-width:859px){
+  .tabs,.cats{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+  .tabs.end,.cats.end{-webkit-mask-image:none;mask-image:none}
+  .more{display:grid;place-items:center;position:absolute;right:8px;top:9px;width:28px;height:28px;border-radius:50%;border:0;background:var(--ink);color:var(--ora2);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.18);animation:nudge 1.6s ease-in-out 1s 2}
+  .tabs.end+.more{display:none}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+}
+@media (min-width:860px){
+  body{padding-bottom:0}
+  .dock{display:none}
+  .hero{display:grid}
+  .slides,.heroText{grid-area:1/1}
+  .slide{height:min(72svh,640px)}
+  .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,32,24,.9) 0,rgba(20,32,24,.6) 40%,rgba(20,32,24,.05) 70%)}
+  .heroText{align-self:end;z-index:2;padding:0 0 72px;pointer-events:none}
+  .heroText .cta,.heroText .today{pointer-events:auto}
+  .today{max-width:440px}
+  .arrow{display:grid;place-items:center;position:absolute;top:calc(min(72svh,640px)/2 - 24px);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:var(--ink);font-size:24px;cursor:pointer;z-index:3}
+  .arrow.prev{right:136px}.arrow.next{right:80px}
+  .story{grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .catbar{margin:26px 0 0}.cats{padding:10px 0}
+  .cards{grid-template-columns:repeat(4,1fr);gap:16px}
+  .rows{columns:2;column-gap:56px}.rows li{break-inside:avoid}
+  .news{grid-template-columns:repeat(3,1fr)}
+  .news article{grid-template-columns:1fr}.news time{justify-self:start}
+  .faq{columns:2;column-gap:48px;border-top:0}.faq details{break-inside:avoid}
+  .visit{grid-template-columns:1fr 1fr;align-items:stretch}
+  .visit .map{aspect-ratio:auto;min-height:440px}
+  footer .cols{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs a::after{transition:none}.more{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="plat"><a href="/">← 台灣店家地圖 SHOP MAP</a></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>萊茂企業</b><small>TREEWALKER 露營用品門市</small></span></a>
+    <span class="pill" id="pill"><i></i><span>營業時段</span></span>
+  </div>
+</header>
+<div class="tabbar">
+  <nav class="tabs wrap" id="tabs" aria-label="章節"><a href="#top">首頁</a><a href="#story">關於我們</a><a href="#products">商品</a><a href="#news">最新消息</a><a href="#faq">常見問題</a><a href="#visit">來店資訊</a></nav>
+  <button class="more" id="more" aria-label="看更多章節">›</button>
+</div>
+<main>
+<section class="hero" id="top" data-ch="首頁">
+  <div class="slides" id="slides" aria-roledescription="輪播" aria-label="商品與營地照片，可以左右滑">
+    <figure class="slide"><img src="img/h1.jpg" alt="湖邊的帳篷與天幕營地"></figure>
+    <figure class="slide"><img src="img/h2.jpg" alt="夜裡的帳篷與營火"></figure>
+    <figure class="slide"><img src="img/h3.jpg" alt="日系戶外炊具"></figure>
+    <figure class="slide"><img src="img/h4.jpg" alt="折疊燒烤焚火台"></figure>
+    <figure class="slide"><img src="img/h5.jpg" alt="不鏽鋼露營杯與營燈"></figure>
+    <figure class="slide"><img src="img/h6.jpg" alt="日本製營槌"></figure>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="上一張">‹</button><button class="arrow next" id="nextBtn" aria-label="下一張">›</button>
+  <div class="dots" id="dots"><button aria-label="第 1 張"></button><button aria-label="第 2 張"></button><button aria-label="第 3 張"></button><button aria-label="第 4 張"></button><button aria-label="第 5 張"></button><button aria-label="第 6 張"></button></div>
+  <div class="wrap heroText">
+    <p class="k">台中潭子　·　露營用品門市</p>
+    <h1>TREEWALKER 露營用品<br>自有品牌工廠直營</h1>
+    <p class="sub">客廳帳、旋轉椅等自有商品，加上日本 Belmont、LALPHA、KAKURI 選物，到門市現場看、現場聊。</p>
+    <div class="cta">
+      <a class="btn line" href="https://lin.ee/9NloruZ" target="_blank" rel="noopener">加 LINE 好友</a>
+      <a class="btn ghost" href="#products">看商品</a>
+    </div>
+    <p class="today"><span class="pill" id="pill2" style="color:#222"><i></i><span>營業時段</span></span><span id="todayTxt">平日 08:30–17:30</span><a href="#visit">營業時間</a></p>
+  </div>
+</section>
+
+<section id="story" data-ch="關於我們">
+  <div class="wrap story">
+    <div>
+      <p class="ch"><i>02</i>關於我們</p>
+      <h2>關於我們</h2>
+      <p class="motto">看見的不只是風景。<small>WALK YOUR OWN PATH.</small></p>
+      <p class="lead">TREEWALKER 是台灣戶外品牌，自有品牌工廠直營，另有日系選物。</p>
+      <p class="lead">門市在台中潭子大富路，露營用品、客廳帳與運動用品都可以在這裡看。</p>
+    </div>
+    <div class="three">
+      <div><b>自有商品</b><span>工廠直營，價格不繞路。</span></div>
+      <div><b>日系選品</b><span>Belmont、LALPHA、KAKURI。</span></div>
+      <div><b>現場交流</b><span>聊你的用法，找到真正需要的那一件。</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="products" data-ch="商品">
+  <div class="wrap">
+    <p class="ch"><i>03</i>商品</p>
+    <h2>商品</h2>
+    <p class="lead">以下為部分商品與售價，其他品項與庫存請洽店家。</p>
+    <div class="catbar"><nav class="cats" id="cats" aria-label="商品分類"><a href="#c1">自有品牌</a><a href="#c2">日本選物</a><a href="#c3">電力與冷藏</a><a href="#c4">風扇與空調</a><a href="#c5">爐具炊事</a><a href="#c6">照明與影音</a></nav></div>
+
+    <div class="cat" id="c1">
+      <h3>TREEWALKER 自有品牌</h3>
+      <div class="cards">
+        <div class="card"><img src="img/c-chair.jpg" alt="TREEWALKER 咻咻旋轉椅" loading="lazy"><div class="b"><h4>咻咻旋轉椅</h4><p>&nbsp;</p><span class="pr ask">價格請洽店家</span></div></div>
+      </div>
+      <ul class="rows">
+        <li><span class="n">咻咻高背旋轉椅</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">月沙黑膠客廳帳</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">Outdoor monster 系列</span><span class="p ask">價格請洽店家</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c2">
+      <h3>日本選物</h3>
+      <ul class="rows">
+        <li><span class="n">KAKURI 森．楔 營槌<small>日本製</small></span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">KAKUREGA 角利 岩紋深口不鏽鋼露營杯（紫韻）</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">BELMONT HIGATAMI 折疊燒烤焚火台</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">BELMONT 鈦製深型雪拉杯</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">BELMONT 304 不鏽鋼方型水壺 2.8L</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">LALPHA 三層不鏽鋼荷蘭鍋 8 吋</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">LALPHA 不鏽鋼不沾鍋組</span><span class="p ask">價格請洽店家</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c3">
+      <h3>電力與冷藏</h3>
+      <div class="cards">
+        <div class="card"><img src="img/c-eco.jpg" alt="EcoFlow DELTA 3 Max Plus 儲能電源" loading="lazy"><div class="b"><h4>EcoFlow DELTA 3 Max Plus 儲能電源</h4><p>&nbsp;</p><span class="pr">NT$ 51,990</span></div></div>
+        <div class="card"><img src="img/c-kusa.jpg" alt="SANSUI 山水 KUSA 手提行動冰箱 20L" loading="lazy"><div class="b"><h4>SANSUI 山水 KUSA 手提行動冰箱 20L</h4><p>便攜式手提冰箱。</p><span class="pr">NT$ 9,990</span></div></div>
+      </div>
+      <ul class="rows">
+        <li><span class="n">EcoFlow DELTA 3 Max 儲能電源（2048Wh）</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">EcoFlow RIVER 2 Pro 儲能電源</span><span class="p">NT$ 16,990</span></li>
+        <li><span class="n">SANSUI 冰航號 雙槽雙控溫行動冰箱<small>40L、56L</small></span><span class="p">NT$ 11,800 起</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c4">
+      <h3>風扇與空調</h3>
+      <div class="cards">
+        <div class="card"><img src="img/c-ac.jpg" alt="SANSUI 山水移動式空調 SAC700" loading="lazy"><div class="b"><h4>SANSUI 山水 移動式空調 SAC700</h4><p>&nbsp;</p><span class="pr">NT$ 13,800</span></div></div>
+        <div class="card"><img src="img/c-fan.jpg" alt="ATMAX AI 冰霧製冷小風扇" loading="lazy"><div class="b"><h4>ATMAX AI 冰霧製冷小風扇</h4><p>&nbsp;</p><span class="pr ask">價格請洽店家</span></div></div>
+      </div>
+      <ul class="rows">
+        <li><span class="n">SANSUI 疾風擺頭渦輪扇 SZF-88G／66D</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">Pro Kamping 領航家 ZERO G 強力渦輪循環扇（附收納袋）</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">樂活不露 6 吋小鋼炮風扇</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">ADAM 無線超薄充電式萬用扇</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">Pro Kamping 領航家 自動擺頭陶瓷電暖器 PK-201</span><span class="p ask">價格請洽店家</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c5">
+      <h3>爐具炊事</h3>
+      <ul class="rows">
+        <li><span class="n">Pro Kamping 領航家 雙焰防風黑武士卡式爐 PK-4100III</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">Pro Kamping 領航家 暴焱爐－黑焱版</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">Pro Kamping 領航家 坦克爐第二代 X4100II</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">Pro Kamping 領航家 黑釜陶瓷電子鍋</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">Pro Kamping 領航家 Bellrock color 9 套鍋</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">Pro Kamping 領航家 韓國進口碳鋼 28CM 炒鍋</span><span class="p ask">價格請洽店家</span></li>
+      </ul>
+    </div>
+
+    <div class="cat" id="c6">
+      <h3>照明與影音</h3>
+      <ul class="rows">
+        <li><span class="n">YABER 月映 L1Pro 全角度雲台投影機</span><span class="p ask">價格請洽店家</span></li>
+        <li><span class="n">樂活不露 黑域光塔 LED 燈 LED-01</span><span class="p ask">價格請洽店家</span></li>
+      </ul>
+    </div>
+    <p class="src">售價以門市現場為準。</p>
+  </div>
+</section>
+
+<section id="news" data-ch="最新消息">
+  <div class="wrap">
+    <p class="ch"><i>04</i>最新消息</p>
+    <h2>最新消息</h2>
+    <div class="news">
+      <article><time datetime="2026-12-11">2026<b>12/11</b></time><div><h3>交換禮物選物</h3><p>500 到 2,000 元，十組日本選物已配好，包含 Belmont、LALPHA、KAKUREGA。</p></div></article>
+      <article><time datetime="2026-12-14">2026<b>12/14</b></time><div><h3>冬天露營保暖</h3><p>樂活坦克電暖爐，小體積大暖流，放在帳內加速溫度上升。</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" data-ch="常見問題">
+  <div class="wrap">
+    <p class="ch"><i>05</i>常見問題</p>
+    <h2>常見問題</h2>
+    <div class="faq">
+      <details><summary>門市的營業時間？</summary><p>平日 08:30–17:30，假日 09:00–17:30。國定假日是否營業請洽店家。</p></details>
+      <details><summary>門市在哪裡？</summary><p>台中市潭子區大富路一段 80-9 號。</p></details>
+      <details><summary>門市有哪些品牌？</summary><p>自有品牌 TREEWALKER，以及日本 Belmont、LALPHA、KAKURI，另有 SANSUI 山水、EcoFlow、Pro Kamping 領航家、樂活不露、ADAM 等品牌。</p></details>
+      <details><summary>可以線上購買嗎？</summary><p>可以，官網 www.i2stw.com 設有線上商店。</p></details>
+      <details><summary>商品壞了可以維修嗎？</summary><p>TREEWALKER 自有品牌商品由原廠直營維修，其他品牌請先用 LINE 詢問。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" data-ch="來店資訊">
+  <div class="wrap">
+    <p class="ch"><i>06</i>來店資訊</p>
+    <h2>來店資訊</h2>
+    <p class="lead">台中市潭子區大富路一段 80-9 號。</p>
+    <div class="visit">
+      <div style="display:grid;gap:12px;align-content:start">
+        <div class="shop">
+          <h3>營業時間 <span class="pill" id="pill3"><i></i><span></span></span></h3>
+          <table id="hours" aria-label="營業時間">
+            <tr data-d="1"><th>週一</th><td>08:30–17:30</td></tr>
+            <tr data-d="2"><th>週二</th><td>08:30–17:30</td></tr>
+            <tr data-d="3"><th>週三</th><td>08:30–17:30</td></tr>
+            <tr data-d="4"><th>週四</th><td>08:30–17:30</td></tr>
+            <tr data-d="5"><th>週五</th><td>08:30–17:30</td></tr>
+            <tr data-d="6"><th>週六</th><td>09:00–17:30</td></tr>
+            <tr data-d="0"><th>週日</th><td>09:00–17:30</td></tr>
+          </table>
+          <p class="src" style="margin-top:6px">實際以店家公告為準。</p>
+        </div>
+        <ul class="ways">
+          <li><b>開車</b><span>導航「TREEWALKER(萊茂)露營運動生活體驗館」或上方地址。</span></li>
+          <li><b>聯絡</b><span>請用 LINE 加好友詢問。</span></li>
+        </ul>
+        <a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=%E6%BD%AD%E5%AD%90%E5%8D%80%E5%A4%A7%E5%AF%8C%E8%B7%AF%E4%B8%80%E6%AE%B580-9%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=TREEWALKER+%E8%90%8A%E8%8C%82+%E9%9C%B2%E7%87%9F%E9%81%8B%E5%8B%95%E7%94%9F%E6%B4%BB%E9%AB%94%E9%A9%97%E9%A4%A8+%E6%BD%AD%E5%AD%90" target="_blank" rel="noopener" style="background:#fff;color:var(--ink);border:1px solid var(--line)">看 Google 地圖</a>
+      </div>
+      <div class="map"><iframe title="萊茂企業 TREEWALKER 地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%E5%8F%B0%E4%B8%AD%E5%B8%82%E6%BD%AD%E5%AD%90%E5%8D%80%E5%A4%A7%E5%AF%8C%E8%B7%AF%E4%B8%80%E6%AE%B580-9%E8%99%9F&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>萊茂企業</b><small>TREEWALKER 露營用品門市</small></span></a>
+    <div class="cols">
+      <div><h4>地址</h4>台中市潭子區大富路一段 80-9 號</div>
+      <div><h4>聯絡</h4>LINE：<a href="https://lin.ee/9NloruZ" target="_blank" rel="noopener">加入好友</a></div>
+      <div><h4>網站與社群</h4><a href="https://www.i2stw.com/" target="_blank" rel="noopener">官網線上商店</a><br><a href="https://www.instagram.com/treewalker.2011/" target="_blank" rel="noopener">Instagram @treewalker.2011</a></div>
+    </div>
+    <p class="credit">萊茂企業有限公司<br>網頁製作：台灣店家地圖 SHOP MAP</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="快速聯絡">
+  <a class="btn line" href="https://lin.ee/9NloruZ" target="_blank" rel="noopener">LINE 詢問</a>
+  <a class="btn ora" href="https://www.google.com/maps/search/?api=1&query=%E6%BD%AD%E5%AD%90%E5%8D%80%E5%A4%A7%E5%AF%8C%E8%B7%AF%E4%B8%80%E6%AE%B580-9%E8%99%9F" target="_blank" rel="noopener">導航</a>
+</nav>
+
+<script>
+const cats = document.getElementById('cats');
+const sl = document.getElementById('slides'), dots = document.getElementById('dots'), n = sl.children.length;
+let idx = 0, auto = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go = i => sl.scrollTo({left: ((i + n) % n) * sl.clientWidth, behavior: 'smooth'});
+const mark = () => { idx = Math.round(sl.scrollLeft / sl.clientWidth); [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === idx)); };
+sl.addEventListener('scroll', () => requestAnimationFrame(mark), {passive: true}); mark();
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { auto = false; go([...dots.children].indexOf(b)); } });
+document.getElementById('prev').onclick = () => { auto = false; go(idx - 1); };
+document.getElementById('nextBtn').onclick = () => { auto = false; go(idx + 1); };
+['pointerdown', 'touchstart', 'wheel'].forEach(t => sl.addEventListener(t, () => auto = false, {passive: true}));
+setInterval(() => auto && go(idx + 1), 5000);
+const placeDots = () => dots.style.top = (sl.offsetTop + sl.clientHeight - 20) + 'px';
+placeDots(); addEventListener('resize', placeDots); addEventListener('load', placeDots);
+
+// 營業狀態（台灣時間）：週一至週五 08:30–17:30，週六日 09:00–17:30
+const OPEN = d => [(d === 0 || d === 6) ? 540 : 510, 1050];
+const hm = m => `${String(m / 60 | 0).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+function tw() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei', hour: '2-digit', minute: '2-digit', weekday: 'short', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  return {day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min: +p.hour * 60 + +p.minute};
+}
+function status() {
+  const t = tw(), o = OPEN(t.day), open = t.min >= o[0] && t.min < o[1];
+  const label = open ? '營業時段' : '非營業時段';
+  const tm = OPEN((t.day + 1) % 7)[0];
+  const txt = open ? `今天 ${hm(o[1])} 結束` : t.min < o[0] ? `今天 ${hm(o[0])} 開始` : `明天 ${hm(tm)} 開始`;
+  ['pill', 'pill2', 'pill3'].forEach(id => { const p = document.getElementById(id); p.classList.toggle('on', open); p.lastElementChild.textContent = label; });
+  document.getElementById('todayTxt').textContent = txt + '・實際以店家公告為準';
+  document.querySelectorAll('#hours tr').forEach(r => r.classList.toggle('me', r.dataset.d === String(t.day)));
+}
+status(); setInterval(status, 60000);
+
+const secs = [...document.querySelectorAll('main > section[data-ch]')], tabs = document.getElementById('tabs');
+const bar = document.getElementById('bar'), links = [...tabs.querySelectorAll('a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const i = secs.indexOf(e.target);
+  links.forEach((a, j) => a.classList.toggle('on', j === i));
+  tabs.scrollTo({left: links[i].offsetLeft - tabs.clientWidth / 2 + links[i].clientWidth / 2, behavior: 'smooth'});
+}), {rootMargin: '-45% 0px -54% 0px'});
+secs.forEach(s => io.observe(s));
+const catLinks = [...cats.querySelectorAll('a')], catSecs = catLinks.map(a => document.querySelector(a.getAttribute('href')));
+addEventListener('scroll', () => {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let c = -1; catSecs.forEach((s, i) => { if (s.getBoundingClientRect().top < 160) c = i; });
+  const pr = document.getElementById('products').getBoundingClientRect();
+  if (pr.bottom < 120) c = -1;
+  catLinks.forEach((a, i) => a.classList.toggle('on', i === c));
+  if (c >= 0) { const a = catLinks[c]; cats.scrollLeft = a.offsetLeft - cats.clientWidth / 2 + a.clientWidth / 2; }
+}, {passive: true});
+const ends = el => el.classList.toggle('end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4);
+[tabs, cats].forEach(el => { el.addEventListener('scroll', () => ends(el), {passive: true}); ends(el); });
+addEventListener('resize', () => [tabs, cats].forEach(ends));
+document.getElementById('more').onclick = () => tabs.scrollBy({left: tabs.clientWidth * .6, behavior: 'smooth'});
+</script>
+</body>
+</html>
